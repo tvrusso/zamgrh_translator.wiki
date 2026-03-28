@@ -63,6 +63,9 @@ The dictionary is a JSON array of entry objects. Each entry represents a single 
 | interj   | interjection   |
 | aux      | auxiliary verb |
 | pron     | pronoun        |
+| conj     | conjunction    |
+| prep     | preposition    |
+| det      | determiner     |
 
 **Example:**
 ```json
