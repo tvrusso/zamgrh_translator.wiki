@@ -1,19 +1,16 @@
 # Zamgrh Dictionary JSON Schema
 
-This document defines the structure of the Zamgrh dictionary used by the translator.
-
+This document defines the structure of the Zamgrh dictionary used by the translator.  
 The dictionary is a JSON array of entry objects. Each entry represents a single Zamgrh word and its associated linguistic data.
 
 ---
 
 ## Top-Level Structure
 
-```json
-[
-  { ...entry... },
-  { ...entry... }
-]
-```
+    [
+      { ...entry... },
+      { ...entry... }
+    ]
 
 - The root must be a **list (array)**.
 - Each item must be a valid **entry object**.
@@ -24,13 +21,11 @@ The dictionary is a JSON array of entry objects. Each entry represents a single 
 
 ### Required Fields
 
-```json
-{
-  "word": "string",
-  "pos": ["..."],
-  "english": [{ "gloss": "string", "weight": number }]
-}
-```
+    {
+      "word": "string",
+      "pos": ["..."],
+      "english": [{ "gloss": "string", "weight": number }]
+    }
 
 ---
 
@@ -43,9 +38,8 @@ The dictionary is a JSON array of entry objects. Each entry represents a single 
   - Should only use allowed Zamgrh characters: `z a m g r h n b !`
 
 **Example:**
-```json
-"word": "bra!n"
-```
+
+    "word": "bra!n"
 
 ---
 
@@ -68,9 +62,8 @@ The dictionary is a JSON array of entry objects. Each entry represents a single 
 | det      | determiner     |
 
 **Example:**
-```json
-"pos": ["noun"]
-```
+
+    "pos": ["noun"]
 
 ---
 
@@ -81,23 +74,20 @@ The dictionary is a JSON array of entry objects. Each entry represents a single 
 
 Each object must contain:
 
-```json
-{
-  "gloss": "string",
-  "weight": number
-}
-```
+    {
+      "gloss": "string",
+      "weight": number
+    }
 
-- `gloss`: English translation
+- `gloss`: English translation  
 - `weight`: relative importance (0.0–1.0)
 
 **Example:**
-```json
-"english": [
-  { "gloss": "eat", "weight": 1.0 },
-  { "gloss": "devour", "weight": 0.8 }
-]
-```
+
+    "english": [
+      { "gloss": "eat", "weight": 1.0 },
+      { "gloss": "devour", "weight": 0.8 }
+    ]
 
 ---
 
@@ -105,52 +95,85 @@ Each object must contain:
 
 ---
 
+### `source`
+
+- **Type:** string  
+- **Description:** Indicates the origin and reliability of the entry  
+
+**Allowed values:**
+
+| Value              | Meaning |
+|--------------------|--------|
+| `canon`            | From canonical reference material (authoritative source) |
+| `observed`         | Seen in actual usage (e.g., gameplay/chat), appears well-formed |
+| `observed_variant` | Seen in usage but likely a misspelling, stylistic variant, or noisy form |
+| `normalized`       | Cleaned or standardized form derived from observed input |
+| `inferred`         | Constructed or hypothesized to fill gaps in the language |
+| `group_standard`   | Explicitly chosen preferred form among alternatives |
+
+**Notes:**
+- This field is intended to support future decisions about translation quality, filtering, and normalization.
+- When in doubt, prefer the most conservative accurate label (e.g., `observed_variant` over `canon`).
+
+**Examples:**
+
+    "source": "canon"
+
+    "source": "observed_variant"
+
+---
+
+### `confidence`
+
+- **Type:** number (0.0–1.0)  
+- **Description:** Confidence in correctness or interpretation  
+
+**Example:**
+
+    "confidence": 0.9
+
+---
+
 ### `phonetic`
 
 Provides pronunciation guidance.
 
-```json
-"phonetic": {
-  "approx": "string",
-  "syllables": ["..."]
-}
-```
+    "phonetic": {
+      "approx": "string",
+      "syllables": ["..."]
+    }
 
-- `approx`: English-like approximation
-- `syllables`: syllable breakdown
+- `approx`: English-like approximation  
+- `syllables`: syllable breakdown  
 
 **Example:**
-```json
-"phonetic": {
-  "approx": "gonna",
-  "syllables": ["gan", "na"]
-}
-```
+
+    "phonetic": {
+      "approx": "gonna",
+      "syllables": ["gan", "na"]
+    }
 
 ---
 
 ### `examples`
 
-- **Type:** array of example objects
+- **Type:** array of example objects  
 
-```json
-"examples": [
-  {
-    "zamgrh": "string",
-    "english": "string"
-  }
-]
-```
+    "examples": [
+      {
+        "zamgrh": "string",
+        "english": "string"
+      }
+    ]
 
 **Example:**
-```json
-"examples": [
-  {
-    "zamgrh": "Mah ganna nam bra!n.",
-    "english": "I will eat a brain."
-  }
-]
-```
+
+    "examples": [
+      {
+        "zamgrh": "Mah ganna nam bra!n.",
+        "english": "I will eat a brain."
+      }
+    ]
 
 ---
 
@@ -158,11 +181,9 @@ Provides pronunciation guidance.
 
 Describes tone or contextual usage.
 
-```json
-"usage": {
-  "tone": ["..."]
-}
-```
+    "usage": {
+      "tone": ["..."]
+    }
 
 Common tone values:
 - `neutral`
@@ -173,115 +194,85 @@ Common tone values:
 - `refusal`
 
 **Example:**
-```json
-"usage": {
-  "tone": ["aggressive"]
-}
-```
+
+    "usage": {
+      "tone": ["aggressive"]
+    }
 
 ---
 
 ### `synonyms`
 
 - **Type:** array of strings  
-- Lists equivalent Zamgrh words
+- Lists equivalent Zamgrh words  
 
-```json
-"synonyms": ["nam"]
-```
+    "synonyms": ["nam"]
 
 ---
 
 ### `preferred`
 
 - **Type:** boolean  
-- Indicates preferred word among synonyms
+- Indicates preferred word among synonyms  
 
-```json
-"preferred": true
-```
-
----
-
-### `source`
-
-- **Type:** string  
-- Indicates origin of the entry
-
-Suggested values:
-- `canon`
-- `group_standard`
-- `inferred`
-
----
-
-### `confidence`
-
-- **Type:** number (0.0–1.0)  
-- Confidence in correctness
-
-```json
-"confidence": 0.9
-```
+    "preferred": true
 
 ---
 
 ### `notes`
 
 - **Type:** string  
-- Freeform human-readable notes
+- Freeform human-readable notes  
 
-```json
-"notes": "Used primarily in aggressive contexts."
-```
+    "notes": "Used primarily in aggressive contexts."
 
 ---
 
 ## Full Example Entry
 
-```json
-{
-  "word": "barg",
-  "pos": ["verb"],
-  "english": [
-    { "gloss": "eat", "weight": 1.0 },
-    { "gloss": "devour", "weight": 0.8 }
-  ],
-  "phonetic": {
-    "approx": "barg",
-    "syllables": ["barg"]
-  },
-  "examples": [
     {
-      "zamgrh": "Ma ganna barg harmanz!",
-      "english": "We will devour humans!"
+      "word": "barg",
+      "pos": ["verb"],
+      "english": [
+        { "gloss": "eat", "weight": 1.0 },
+        { "gloss": "devour", "weight": 0.8 }
+      ],
+      "phonetic": {
+        "approx": "barg",
+        "syllables": ["barg"]
+      },
+      "examples": [
+        {
+          "zamgrh": "Ma ganna barg harmanz!",
+          "english": "We will devour humans!"
+        }
+      ],
+      "synonyms": ["nam"],
+      "preferred": false,
+      "usage": {
+        "tone": ["aggressive"]
+      },
+      "source": "group_standard",
+      "confidence": 0.85,
+      "notes": "Stronger, more aggressive form of 'eat'."
     }
-  ],
-  "synonyms": ["nam"],
-  "preferred": false,
-  "usage": {
-    "tone": ["aggressive"]
-  },
-  "source": "group_standard",
-  "confidence": 0.85,
-  "notes": "Stronger, more aggressive form of 'eat'."
-}
-```
 
 ---
 
 ## Design Principles
 
-- **Human-readable**: easy to edit collaboratively
-- **Machine-readable**: strict structure for validation
-- **Extensible**: supports future features (grammar, phonetics, tone)
-- **Weighted meanings**: enables better reverse translation
+- **Human-readable**: easy to edit collaboratively  
+- **Machine-readable**: strict structure for validation  
+- **Extensible**: supports future features (grammar, phonetics, tone)  
+- **Traceable origins**: `source` enables tracking provenance and reliability  
+- **Weighted meanings**: enables better reverse translation  
 
 ---
 
 ## Future Extensions (Planned)
 
-- Grammar roles / argument structure
-- Conjugation or tense hints
-- Frequency data
-- Contextual translation rules
+- Grammar roles / argument structure  
+- Conjugation or tense hints  
+- Frequency data  
+- Contextual translation rules  
+- Source-aware translation preferences (e.g., prefer `canon` over `observed_variant`)
