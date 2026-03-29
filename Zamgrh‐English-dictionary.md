@@ -8,7 +8,7 @@ _Generated from dictionary JSON_
 
 **Part of speech:** noun
 
-**Meaning:** inn (1.00)
+**Meaning:** inn
 
 ---
 
@@ -16,7 +16,7 @@ _Generated from dictionary JSON_
 
 **Part of speech:** aux, verb
 
-**Meaning:** is (1.00)
+**Meaning:** is
 **Source:** group_standard
 **Confidence:** 0.90
 **Tone:** neutral
@@ -32,7 +32,7 @@ _Generated from dictionary JSON_
 
 **Part of speech:** pron
 
-**Meaning:** us (1.00)
+**Meaning:** us
 **Source:** group_standard
 **Confidence:** 0.90
 **Tone:** neutral
@@ -48,7 +48,7 @@ _Generated from dictionary JSON_
 
 **Part of speech:** conj
 
-**Meaning:** and (1.00)
+**Meaning:** and
 **Source:** canon
 **Confidence:** 0.90
 **Tone:** neutral
@@ -64,7 +64,7 @@ _Generated from dictionary JSON_
 
 **Part of speech:** conj
 
-**Meaning:** or (1.00)
+**Meaning:** or
 **Source:** canon
 **Confidence:** 0.90
 **Tone:** neutral
@@ -80,7 +80,7 @@ _Generated from dictionary JSON_
 
 **Part of speech:** prep
 
-**Meaning:** at the (1.00)
+**Meaning:** at the
 
 ---
 
@@ -88,7 +88,7 @@ _Generated from dictionary JSON_
 
 **Part of speech:** adj, interj
 
-**Meaning:** bad (1.00)
+**Meaning:** bad
 **Source:** group_standard
 **Confidence:** 0.90
 **Tone:** aggressive
@@ -104,7 +104,7 @@ _Generated from dictionary JSON_
 
 **Part of speech:** verb, noun
 
-**Meaning:** shoot (1.00), gunshot (0.80)
+**Meaning:** shoot, gunshot
 **Source:** group_standard
 **Confidence:** 0.90
 **Tone:** violent
@@ -120,7 +120,7 @@ _Generated from dictionary JSON_
 
 **Part of speech:** noun
 
-**Meaning:** headhunter (1.00)
+**Meaning:** headhunter
 **Source:** group_standard
 **Confidence:** 0.80
 **Tone:** hostile
@@ -136,7 +136,7 @@ _Generated from dictionary JSON_
 
 **Part of speech:** verb
 
-**Meaning:** eat (1.00), devour (0.80)
+**Meaning:** eat, devour
 **Source:** group_standard
 **Confidence:** 0.85
 **Synonyms:** nam
@@ -153,7 +153,7 @@ _Generated from dictionary JSON_
 
 **Part of speech:** noun
 
-**Meaning:** barricade (1.00)
+**Meaning:** barricade
 **Source:** group_standard
 **Confidence:** 0.90
 **Tone:** neutral
@@ -169,7 +169,7 @@ _Generated from dictionary JSON_
 
 **Part of speech:** noun
 
-**Meaning:** brain (1.00)
+**Meaning:** brain
 **Source:** canon
 **Confidence:** 1.00
 **Tone:** neutral, hungry
@@ -185,7 +185,7 @@ _Generated from dictionary JSON_
 
 **Part of speech:** noun
 
-**Meaning:** brains (1.00)
+**Meaning:** brains
 **Source:** canon
 **Confidence:** 1.00
 **Tone:** aggressive, hungry
@@ -201,7 +201,7 @@ _Generated from dictionary JSON_
 
 **Part of speech:** verb
 
-**Meaning:** give (1.00)
+**Meaning:** give
 **Source:** group_standard
 **Confidence:** 0.90
 **Tone:** command
@@ -217,7 +217,7 @@ _Generated from dictionary JSON_
 
 **Part of speech:** pron
 
-**Meaning:** you (1.00)
+**Meaning:** you
 **Source:** group_standard
 **Confidence:** 0.90
 **Tone:** neutral
@@ -233,7 +233,7 @@ _Generated from dictionary JSON_
 
 **Part of speech:** verb
 
-**Meaning:** come (1.00)
+**Meaning:** come
 **Source:** group_standard
 **Confidence:** 0.90
 **Tone:** neutral, imperative
@@ -249,7 +249,7 @@ _Generated from dictionary JSON_
 
 **Part of speech:** verb
 
-**Meaning:** speak (1.00), gab (0.60)
+**Meaning:** speak, gab
 **Source:** group_standard
 **Confidence:** 0.90
 **Tone:** neutral, informal
@@ -266,7 +266,7 @@ _Generated from dictionary JSON_
 
 **Part of speech:** pron
 
-**Meaning:** you (1.00)
+**Meaning:** you
 **Source:** group_standard
 **Confidence:** 0.90
 **Tone:** neutral
@@ -282,7 +282,7 @@ _Generated from dictionary JSON_
 
 **Part of speech:** aux, noun
 
-**Meaning:** will (1.00), can (0.90), gun (0.80)
+**Meaning:** will, can, gun
 **Source:** group_standard
 **Confidence:** 0.90
 **Tone:** neutral
@@ -299,7 +299,7 @@ _Generated from dictionary JSON_
 
 **Part of speech:** noun
 
-**Meaning:** group (1.00), gang (0.90)
+**Meaning:** group, gang
 **Source:** group_standard
 **Confidence:** 0.90
 **Tone:** neutral
@@ -315,7 +315,7 @@ _Generated from dictionary JSON_
 
 **Part of speech:** aux
 
-**Meaning:** going to (1.00), will (0.80)
+**Meaning:** going to, will
 **Source:** canon
 **Confidence:** 0.90
 **Tone:** neutral
@@ -331,7 +331,7 @@ _Generated from dictionary JSON_
 
 **Part of speech:** aux
 
-**Meaning:** going to (1.00)
+**Meaning:** going to
 **Source:** group_standard
 **Confidence:** 0.90
 **Tone:** neutral, future
@@ -347,7 +347,7 @@ _Generated from dictionary JSON_
 
 **Part of speech:** verb
 
-**Meaning:** come (1.00)
+**Meaning:** come
 **Source:** canon
 **Confidence:** 0.90
 **Tone:** neutral
@@ -363,7 +363,7 @@ _Generated from dictionary JSON_
 
 **Part of speech:** adv
 
-**Meaning:** here (1.00)
+**Meaning:** here
 **Source:** canon
 **Confidence:** 0.90
 **Tone:** neutral
@@ -379,7 +379,7 @@ _Generated from dictionary JSON_
 
 **Part of speech:** verb, aux
 
-**Meaning:** help (1.00), have (0.80)
+**Meaning:** help, have
 **Source:** group_standard
 **Confidence:** 0.90
 **Tone:** neutral
@@ -396,7 +396,7 @@ _Generated from dictionary JSON_
 
 **Part of speech:** adj
 
-**Meaning:** happy (1.00)
+**Meaning:** happy
 **Source:** group_standard
 **Confidence:** 0.85
 **Tone:** positive
@@ -412,7 +412,7 @@ _Generated from dictionary JSON_
 
 **Part of speech:** noun
 
-**Meaning:** human (1.00)
+**Meaning:** human
 **Source:** canon
 **Confidence:** 0.95
 **Tone:** neutral, predatory
@@ -428,7 +428,7 @@ _Generated from dictionary JSON_
 
 **Part of speech:** interj
 
-**Meaning:** hello (1.00)
+**Meaning:** hello
 **Source:** group_standard
 **Confidence:** 0.90
 **Tone:** neutral, greeting
@@ -444,7 +444,7 @@ _Generated from dictionary JSON_
 
 **Part of speech:** aux, verb
 
-**Meaning:** have (1.00), has (1.00)
+**Meaning:** have, has
 **Source:** canon
 **Confidence:** 0.90
 **Tone:** neutral
@@ -460,7 +460,7 @@ _Generated from dictionary JSON_
 
 **Part of speech:** prep
 
-**Meaning:** with (1.00)
+**Meaning:** with
 **Source:** group_standard
 **Confidence:** 0.90
 **Tone:** neutral
@@ -476,7 +476,7 @@ _Generated from dictionary JSON_
 
 **Part of speech:** pron
 
-**Meaning:** we (1.00), us (1.00)
+**Meaning:** we, us
 **Source:** canon
 **Confidence:** 0.95
 **Tone:** neutral
@@ -492,7 +492,7 @@ _Generated from dictionary JSON_
 
 **Part of speech:** verb
 
-**Meaning:** make (1.00)
+**Meaning:** make
 **Source:** group_standard
 **Confidence:** 0.85
 **Tone:** neutral
@@ -508,7 +508,7 @@ _Generated from dictionary JSON_
 
 **Part of speech:** pron, det
 
-**Meaning:** I (1.00), me (1.00), my (1.00)
+**Meaning:** I, me, my
 **Source:** canon
 **Confidence:** 1.00
 **Tone:** neutral
@@ -524,7 +524,7 @@ _Generated from dictionary JSON_
 
 **Part of speech:** aux
 
-**Meaning:** must (1.00)
+**Meaning:** must
 **Source:** group_standard
 **Confidence:** 0.90
 **Tone:** urgent
@@ -540,7 +540,7 @@ _Generated from dictionary JSON_
 
 **Part of speech:** adj, interj
 
-**Meaning:** nice (1.00)
+**Meaning:** nice
 **Source:** group_standard
 **Confidence:** 0.90
 **Tone:** positive, informal
@@ -557,7 +557,7 @@ _Generated from dictionary JSON_
 
 **Part of speech:** adv, aux, interj
 
-**Meaning:** not (1.00), no (0.90)
+**Meaning:** not, no
 **Source:** canon
 **Confidence:** 1.00
 **Tone:** neutral, refusal
@@ -574,7 +574,7 @@ _Generated from dictionary JSON_
 
 **Part of speech:** adj
 
-**Meaning:** away (1.00), not here (0.50)
+**Meaning:** away, not here
 **Source:** canon
 **Confidence:** 0.90
 **Tone:** neutral
@@ -590,7 +590,7 @@ _Generated from dictionary JSON_
 
 **Part of speech:** noun, verb
 
-**Meaning:** eat (1.00), food (1.00)
+**Meaning:** eat, food
 **Source:** group_standard
 **Confidence:** 0.90
 **Synonyms:** barg
@@ -608,7 +608,7 @@ _Generated from dictionary JSON_
 
 **Part of speech:** noun
 
-**Meaning:** nurse (1.00)
+**Meaning:** nurse
 **Source:** group_standard
 **Confidence:** 0.90
 **Tone:** neutral
@@ -624,7 +624,7 @@ _Generated from dictionary JSON_
 
 **Part of speech:** noun
 
-**Meaning:** room (1.00), place (0.80)
+**Meaning:** room, place
 **Source:** group_standard
 **Confidence:** 0.90
 **Tone:** neutral
@@ -640,7 +640,7 @@ _Generated from dictionary JSON_
 
 **Part of speech:** verb
 
-**Meaning:** go (1.00), run (0.80)
+**Meaning:** go, run
 **Source:** canon
 **Confidence:** 0.90
 **Tone:** neutral
@@ -656,7 +656,7 @@ _Generated from dictionary JSON_
 
 **Part of speech:** verb
 
-**Meaning:** report (1.00)
+**Meaning:** report
 **Source:** group_standard
 **Confidence:** 0.80
 **Tone:** neutral
@@ -672,7 +672,7 @@ _Generated from dictionary JSON_
 
 **Part of speech:** det
 
-**Meaning:** the (1.00)
+**Meaning:** the
 **Source:** group_standard
 **Confidence:** 0.90
 **Synonyms:** zah
@@ -689,7 +689,7 @@ _Generated from dictionary JSON_
 
 **Part of speech:** prep
 
-**Meaning:** to (1.00)
+**Meaning:** to
 **Source:** group_standard
 **Confidence:** 0.90
 **Tone:** neutral
@@ -705,7 +705,7 @@ _Generated from dictionary JSON_
 
 **Part of speech:** det
 
-**Meaning:** the (1.00)
+**Meaning:** the
 **Source:** group_standard
 **Confidence:** 0.90
 **Synonyms:** za
@@ -722,7 +722,7 @@ _Generated from dictionary JSON_
 
 **Part of speech:** pron
 
-**Meaning:** them (1.00)
+**Meaning:** them
 **Source:** group_standard
 **Confidence:** 0.90
 **Tone:** neutral
@@ -738,7 +738,7 @@ _Generated from dictionary JSON_
 
 **Part of speech:** noun
 
-**Meaning:** zombie (1.00)
+**Meaning:** zombie
 **Source:** canon
 **Confidence:** 1.00
 **Tone:** neutral
@@ -754,7 +754,7 @@ _Generated from dictionary JSON_
 
 **Part of speech:** noun
 
-**Meaning:** serum (1.00)
+**Meaning:** serum
 **Source:** group_standard
 **Confidence:** 0.85
 **Tone:** urgent
@@ -770,7 +770,7 @@ _Generated from dictionary JSON_
 
 **Part of speech:** verb
 
-**Meaning:** smash (1.00)
+**Meaning:** smash
 **Source:** group_standard
 **Confidence:** 0.90
 **Tone:** aggressive
@@ -786,7 +786,7 @@ _Generated from dictionary JSON_
 
 **Part of speech:** noun
 
-**Meaning:** doctor (1.00)
+**Meaning:** doctor
 **Source:** group_standard
 **Confidence:** 0.90
 **Tone:** neutral
@@ -802,7 +802,7 @@ _Generated from dictionary JSON_
 
 **Part of speech:** verb
 
-**Meaning:** trust (1.00)
+**Meaning:** trust
 **Source:** group_standard
 **Confidence:** 0.85
 **Tone:** deceptive
