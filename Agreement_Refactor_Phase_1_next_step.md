@@ -357,3 +357,102 @@ But don’t touch that yet — get this layer stable first.
 ---
 
 If you want, next I can help you extend this to correctly handle “group of zombies” without turning this into a full parser.
+
+Nice stopping point — this is exactly the kind of “few remaining failures = clear next targets” state you want before pausing.
+
+## 👍 Where you are (quick read)
+You’ve successfully:
+- Fixed object-vs-subject confusion ("zombie eating brains")
+- Built a robust backward scan
+- Centralized subject detection cleanly
+
+The remaining failures are not bugs in your scan anymore — they’re missing linguistic rules.
+
+---
+
+## 🧠 What the remaining failures represent
+
+### 1. "A pack of dogs bark"
+Problem: head noun vs object of "of"
+- Current: picks "dogs" (plural) ❌
+- Correct: should pick "pack" (singular)
+
+---
+
+### 2. "The zombie and the human eats brains"
+Problem: compound subjects
+- Two singular nouns joined by "and" → plural subject
+- Current system sees only "human" → singular ❌
+
+---
+
+### 3. "Brains and blood is tasty"
+Same issue: compound subject → plural
+
+---
+
+## 🎯 Next Step
+
+### Step 4 — Improve subject classification (not detection)
+
+Your find_subject_head is now good enough.
+
+Next layer:
+Interpret the subject structure, not just find a word.
+
+---
+
+## 🧩 Substep 4A — Handle "of" phrases
+
+Goal:
+    [head noun] of [other noun]
+
+Rule:
+    If pattern is "X of Y" → subject = X
+
+Minimal implementation:
+- If candidate noun is preceded by "of", skip it
+- Continue scanning to find the true head noun
+
+---
+
+## 🧩 Substep 4B — Detect compound subjects
+
+Goal:
+    noun AND noun → plural subject
+
+Strategy:
+- If "and" appears before the verb in the subject region:
+    → treat subject as plural
+
+---
+
+## 🧩 Substep 4C — Upgrade classify_subject
+
+Extend logic:
+
+    def classify_subject(context, subject_word):
+        if context["has_and"]:
+            return False  # plural
+
+        if context["is_of_phrase"]:
+            subject_word = context["of_head"]
+
+        ...
+
+---
+
+## 🪜 Suggested order
+
+1. Fix "of" phrases
+2. Fix compound subjects ("and")
+3. Then refine plural heuristics if needed
+
+---
+
+## 💬 Summary
+
+You are done with parsing structure.
+
+Next phase:
+Interpret that structure correctly.
