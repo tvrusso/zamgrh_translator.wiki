@@ -1,0 +1,2928 @@
+== Note ==
+This page was taken directly from the Urban Dead wiki and imported into Github.
+
+Some formatting and all wiki links are broken.  To get the original, go to the original page at https://wiki.urbandead.com/index.php/Guides:kiZombie-English_Dictionary
+
+== Intro ==
+
+This page is intended as a practical tool for immediate translations between English and [[zamgrh|<span style='color: #999'>zamgrh</span>]]. To learn the full implications of various words, use the [[Guides:The Zombie Lexicon|<span style='color: #999'>Lexicon</span>]]. For a phrasebook of zombie speech you can use in different places and situations, check out Babble Rabble's [[Babble_Rabble/Babble_Bible|<span style='color: #999'>Babble Bible</span>]
+{{TOCright}}
+<div style='max-width: 1024px; margin: 0 auto;'>
+
+{| align="right"
+| __TOC__
+|}
+'''Zamgrh - Harmangrh gab bag''' habganna haz mannah mannah zambahz gab.  Brang mahr gab, brahzzaz!
+
+To find a specific word here, use your browser's find function, generally by pressing Ctrl-F.
+
+Note that some zombies disregard use of "!" as a vowel, but words that use it are listed for the general purpose.
+<!--
+
+
+
+* * * * * * * * * * Editor's Guide * * * * * * * * * *
+
+When you add a new word, try to use the same format as the rest of the dictionary.
+
+Don't add unnecessary words, such as those which already have a translation. If there's already a word for something, don't add another. Ideally, all zombies should speak a very uniform, and thus easily understood language.
+
+Try to keep this page similar to the lexicon, so that zombies won't find that one goes against what they've learned in the other.
+
+Try not to take words from languages other than English, unless the word is very well known, such as Bonjour.
+
+If there isn't a word for something, especially something in-game, please, add one.
+
+
+
+
+
+-->
+=A=
+
+==A!==
+<span id="A!m">'''A!m'''</span> (''noun'')
+# Aim
+# Chance to hit. (''Babah zambahz haz -!!-!!!!!- '''a!m'''.'' - Young zombies have 25% chance to hit.)
+
+<span id="A!rbagz">'''A!rbagz'''</span> (''noun'') (also '''Aarbagz''')
+# Airbags.
+
+<span id="A!rmrh">'''A!rmrh'''</span> (also '''Aarmrh''') (''noun'')
+# Breath. (Life-air)
+
+<span id="A!rmrh">'''A!rmrh'''</span> (''verb'')
+# To breathe.
+
+==Aa==
+
+<span id="Aaah">'''Aaah'''</span> (''interjection'')
+# Oh.  ('''''Aaah''' mah gaz!'')
+
+<span id="Aabz">'''Aabz'''</span> (''interjection'')
+# Oops. ('''''Aabz!''' Mah zambah haz zmazh zah ganarazharh!'' - Oops! I smazhed the generator!)
+
+<span id="Abzah">'''Abzah'''</span> (''prounoun'')
+# Myself.
+# Yourself. (singular or plural)
+# Himself.
+# Herself.
+# Itself.
+# Ourselves.
+# Themselves.
+
+==Ab==
+
+<span id="AB">'''AB'''</span> (''noun'')
+# [[AP]].
+
+<span id="Abah">'''Abah'''</span> (''preposition'')
+# About.
+
+<span id="Abar">'''Abarh'''</span> (''noun'')
+# All.
+
+<span id="Abargamz">'''Abargamz'''</span> (''adverb'')
+# Always.
+
+<span id="Abara">'''Abara'''</span> (''adjective'')
+# Every.
+
+<span id="Abarahaarh">'''Abarahaarh'''</span> (''adverb'')
+# Everywhere.
+
+<span id="Abarannah">'''Abarannah'''</span> (''pronoun'')
+# Everyone.
+
+<span id="Abargargazz">'''Abargargazz'''</span> (''noun'')
+# Everybody.
+
+<span id="Abaz">'''Abaz'''</span> (''verb'')
+# To humble.
+# To debase.
+# To degrade.
+
+<span id="Abaz">'''Abaz'''</span> (''adjective'')
+# Humble.
+
+<span id="Abb">'''Abb'''</span> (''noun'')
+# [[wiktionary:abb#English|Abb]].
+# Yarn.
+
+<span id="Abban">'''Abban'''</span> (''verb'')
+# To open.
+# To breach.
+
+<span id="Abban">'''Abban'''</span> (''noun'')
+# Open.
+# Breach.
+# Door.
+
+<span id="Abbaram">'''Abbaram'''</span> (''preposition'')
+# Over.
+# Covering. (''Na-ahnna n!gh '''abbaram''' mah zambah'' 'Out of the night that covers me')
+
+<span id="Abbarh">'''Abbarh'''</span> (''preposition'')
+# Over.
+
+<span id="Abhraaga">'''Abhraaga'''</span> (''noun'')
+# Africa.
+
+<span id="ABG">'''ABG'''</span> (''noun'')
+# Alphabet.
+# Letter.
+
+<span id="Abragababra">'''Abragababra'''</span> (''interjection'')
+# Abracadabra.
+
+<span id="Abzag">'''Abzag'''</span> (''adjective'')
+# Upset.
+# Offended.
+
+<span id="Abzag">'''Abzag'''</span> (''verb'')
+# To upset.
+# To offended.
+
+<span id="Abzarb">'''Abzarb'''</span> (''verb'')
+# To absorb.
+# To drink.  '''''Abzarb''' braag!''
+
+<span id="Abzarbbarn">'''Abzarbbarn'''</span> (''noun'')
+# [[Pub]]. (drink-building)
+
+==Ag==
+
+<span id="Aga-az">'''Aga-az'''</span> (''adjective'')
+# Holy.  (from Greek ''Agios'')
+# Sacred.
+
+<span id="Aga!n">'''Aga!n'''</span> (''adverb'')
+# Again.
+
+<span id="Ag!ng">'''Ag!ng'''</span> (''noun'')
+# Aging.
+
+<span id="Ag!zm">'''Ag!zm'''</span> (''noun'')
+# Ageism.
+
+<span id="Agharh">'''Agharh'''</span> (''adjective'')
+# Other.
+
+<span id="Agan!z!ng">'''Agan!z!ng'''</span> (''adjective'')
+# Agonizing.
+
+<span id="Agrarh!ian">'''Agrarh!an'''</span> (''adjective'')
+# Agrarian.
+# Rural.
+
+<span id="Agrarh!ian!zm">'''Agrarh!an!zm'''</span> (''noun'')
+# Agrarianism.
+
+<span id="Agz">'''Agz'''</span> (''noun'')
+# [[Axe]]. (''Mah zambah habganna an '''agz'''!'')
+# The letter X.
+
+<span id="Agzabah">'''Agzabah'''</span> (''noun'')
+# October
+
+<span id="Agzahra">'''Agzahra'''</span> (''adverb'')
+# Exactly.
+
+<span id="Agzang">'''Agzang'''</span> (''noun'')
+# Deed.
+# Action.
+# Behavior.
+
+<span id="Agzang">'''Agzang'''</span> (''verb'')
+# To do.
+# To act.
+# To practice.
+
+<span id="Agzbarn">'''Agzbarn'''</span> (''noun'')
+# [[Fire Station]]. (Axe-building)
+
+<span id="Agzbra!n">'''Agzbra!n'''</span> (''verb'')
+# To explain.
+
+<span id="Agzg">'''Agzg'''</span> (''verb'')
+# To ask.
+
+<span id="Agzrah">'''Agzrah'''</span> (''noun'')
+# X-ray.
+
+==Ah==
+
+<span id="Ah">'''Ah'''</span> (''preposition'')
+# Of.
+
+<span id="Ahbgrag">'''Ahbgrag''' (''noun'')
+# Upgrade.
+# [[News|Update]].
+
+<span id="Ahhh">'''Ahhhh'''</span> (''interjection'')
+# Yes.
+
+<span id="Ahmran">'''Ahmran'''</span> (''verb'')
+# To become.
+
+<span id="Ahn">'''Ahn'''</span> (''preposition'')
+# To.
+# In.
+
+<span id="Ahn!nn">'''Ahn!nn'''</span> (''preposition'')
+# Within.
+
+<span id="Ahnna">'''Ahnna'''</span> (''preposition'')
+# Into.
+
+<span id="Ahn-na-ahn">'''Ahn-na-ahn'''</span> (''preposition'')
+# Between.
+
+<span id="Aham">'''Aham'''</span> (''interjection'')
+# Ahem.
+
+<span id="Ahnran">'''Ahnran'''</span> (''verb'') see also '''Grahm'''
+# To come.
+
+<span id="Ahnzgaarh">'''Ahnzgaarh'''</span> (''adverb'')
+# Instead of.
+
+<span id="Ahrh!man">'''Ahrh!man'''</span> (''noun'')
+# [http://en.wikipedia.org/wiki/Angra_Mainyu Ahrhiman].
+
+<span id="Anamahz">'''Anamah'''</span> (''noun'')
+# Animal.
+
+==Am==
+
+<span id="Am">'''Am'''</span> (''verb'')
+# To be.
+
+<span id="Aman">'''Aman'''</span> (''interjection'')
+# Amen.
+
+<span id="Amaz!ng">'''Amaz!ng'''</span> (''adjective'')
+# Amazing.
+
+<span id="Ambarga">'''Ambarga'''</span> (''noun'')
+# Embargo.
+
+<span id="Ambraz">'''Ambraz'''</span> (''verb'')
+# To embrace.
+# To accept.
+
+<span id="Amarh">'''Amarh'''</span> (''verb'')
+# To love.  (''G-Zaz nah '''amarh''' harmanz. G-Zaz '''amarh''' zambahz!'')
+
+<span id="Ambrang">'''Ambrang'''</span> (''verb'')
+# To follow.
+# To believe.
+
+<span id="Ambrang">'''Ambrang'''</span> (''noun'')
+# Belief.
+
+<span id="Ambrangam">'''Ambrangam'''</span> (''noun'')
+# Follower. (''Mazzaham-am am barhahbra!n g!az gab mah '''ambrangamz''' amarh mah nabrazzaz.'')
+
+<span id="Ammmm">'''Ammmm'''</span> (''interjection'')
+# Ummmm.
+
+==An==
+
+<span id="An">'''An'''</span> (''article'')
+# A. (''Grab '''an''' azzbag.'')
+
+<span id="An">'''An'''</span> (''conjunction'')
+# And.
+
+<span id="An!m">'''An!m'''</span> (''noun'')
+# Soul.
+# Spirit.
+
+<span id="An!m!zm">'''An!m!zm'''</span> (''noun'')
+# Animism.
+
+<span id="Anaam">'''Anaam'''</span> (''adjective'')
+# Unique.
+
+<span id="Anazah">'''Anazarh'''</span> (''noun'')
+# Another.
+
+<span id="Anazambah">'''Anazambah'''</span> (''pronoun'')
+# Anyone.
+
+<span id="Anazang">'''Anazang'''</span> (''noun'')
+# Anything.
+
+<span id="Ang!na">'''Ang!na'''</span> (''noun'')
+# Heart attack.
+
+<span id="Ang!rb!ranz">'''Ang!rb!ranz'''</span> (''noun'')
+# [[Interference]].
+
+<span id="Angrah">'''Angrah'''</span> (''adjective'')
+# Angry.
+
+<span id="Anh">'''Anh'''</span> (''conjunction'')
+# And.
+
+<span id="Anmrh">'''Anmrh'''</span> (''noun'')
+# Unlife.
+# Undeath.
+# Zombification.
+
+<span id="Ann">'''Ann'''</span> (''preposition'')
+# On.
+
+<span id="Annagamz">'''Annagamz'''</span> (''interjection'')
+# Any time!
+
+<span id="Annarazhan">'''Annarazhan'''</span> (''adjective'')
+# Interesting.
+
+<span id="Annarnazhannarh">'''Annarnazhannarh'''</span> (''adjective'')
+# International.
+
+<span id="Anragz">'''Anragz'''</span> (''adverb'')
+# Joyfully.
+# Happily.
+
+<span id="Anrah">'''Anrah'''</span> (''adverb'')
+# Only.
+
+==Ar==
+
+===Ara===
+<span id="Arab">'''Arab'''</span> (''noun'')
+# Arab.
+
+<span id="Aragh">'''Aragh'''</span> (''adverb'')
+# Alright.
+# All right.
+
+<span id="Aranzh">'''Aranzh'''</span> (''noun'')
+# Orange. (color)
+# Orange. (fruit)
+
+<span id="Arahn">'''Arahn'''</span> (''preposition'')
+# Around.
+
+<span id="Arahn Gah Bragh">'''Arahn Gah Bragh'''</span> (''phrase'')
+# Erin Go Bragh, i.e. "Ireland forever."  For Irish zombies.
+
+===Arg===
+
+<span id="Argaharh">'''Argaharh'''</span> (''noun'')
+# Alcohol.
+
+<span id="Arghazzm">'''Arghazzm'''</span> (''noun'')
+# Orgasm.
+
+===Arh===
+<span id="Arh">'''Arh'''</span> (''conjunction'')
+# Or.
+
+===Arm===
+
+<span id="Arm">'''Arm'''</span> (''noun'')
+# Arm.
+
+<span id="Armahbarn">'''Armahbarn'''</span> (''noun'')
+# [[Fort]].
+
+<span id="Armahman">'''Armahman'''</span> (''noun'')
+# [[Military|Soldier]].
+
+===Arn===
+
+<span id="Arn">'''Arn'''</span> (''verb'')
+# To own.
+# To control.
+
+<span id="Arr">'''Arrh'''</span> (''adjective'')
+# Old.
+
+<span id="Arra!gn">'''Arra!gn'''</span> (''verb'')
+# To call someone before a court to answer for an indictment.
+# To accuse someone of wrongdoing.
+
+<span id="Arragzang">'''Arragzang'''</span> (''noun'')
+# Tradition.
+
+<span id="Arrah">'''Arrah'''</span> (''adjective'')
+# Early.
+
+<span id="Arrang">'''Arrang'''</span> (''noun'')
+# Along.
+# With.
+# Alongside. (''Barg bra!nz '''arrang''' mah zambah.'' - Eat brains alongside me.)
+
+===Arz===
+
+<span id="Arza">'''Arza'''</span> (''adverb'')
+# Also.
+# Too.
+
+<span id="Arzhahm">'''Arzhahm'''</span> (''adjective'')
+# Awesome.
+
+==Az==
+
+<span id="Az">'''Az'''</span> (''conjunction'')
+# As.
+
+<span id="Az">'''Az'''</span> (''noun'')
+# East.
+
+<span id="Azgha!b">'''Azgha!b'''</span> (''noun'')
+# [[Escape (event)|Escape]].
+
+<span id="Azgaban">'''Azgaban'''</span> (''noun'')
+# Prison.
+# [[Shackleville]].
+
+<span id="Azgama">'''Azgama'''</span> (''noun'')
+# Inuit.
+# Eskimo.
+
+<span id="Az!an">'''Az!an'''</span> (''adjective'')
+# Asian.
+
+<span id="Azz">'''Azz'''</span> (''noun'')
+# Ass.
+
+<span id="Azzarh">'''Azzarh'''</span> (''preposition'')
+# Over. (''azzarh zaarh'', - over there)
+
+<span id="Azzbag">'''Azzbag'''</span> (''noun'')
+# Seat.  (''Grab an '''azzbag'''.'')
+# Cushion.
+
+<span id="Azzbangarh">'''Azzbangarh'''</span> (''noun'')
+# Sodomite.
+# Necrophiliac.
+# Zombie who rapes humans.
+
+<span id="Azzgraahn">'''Azzgraahn'''</span> (''noun'')
+# Assclown.
+
+<span id="Azz!gn">'''Azz!gn'''</span> (''verb'')
+# Assign.
+
+=B=
+
+==B!==
+
+<span id="B!g">'''B!g'''</span> (''noun'')
+# Pit.  (''Bragh ragh '''B!g''''' - 'Black as the Pit')
+
+<span id="B!g">'''B!g'''</span> (''adjective'')
+# Large.
+
+<span id="B!gbarn">'''B!gbarn'''</span> (''adjective'')
+# [[Large Building]].
+
+<span id="B!gam!z!ng">'''B!gam!z'''</span> (''noun'')
+# To commit bigamy.
+
+<span id="B!gharn">'''B!gharn'''</span> (''noun'')
+# [[Emergency Broadcast System]] (''Big radio'').
+
+<span id="B!mb">'''B!mb'''</span> (''adjective'')
+# Pimp.  (''Maarh '''b!mb''' hazz!'')
+
+<span id="B!rg">'''B!rg'''</span> (''noun'')
+# Bird.
+# Helicopter.
+# Airplane.
+
+<span id="B!rznah">'''B!rznah'''</span> (''noun'')
+# Birthday.
+
+==Ba==
+
+===Ba===
+
+<span id="Ba">'''Ba'''</span> (''preposition'')
+# By.
+
+<span id="Bag!nah">'''Bag!nah'''</span> (''noun'')
+# Vagina
+
+===Baa===
+
+<span id="Baa">'''Baa'''</span> (''noun'')
+# A sound made by sheep and [[Mrh Cows]].
+
+<span id="Baag">'''Baag'''</span> (''noun'')
+# [[Book]].
+
+<span id="Baagbarn">'''Baagbarn'''</span> (''noun'') 
+# [[Library#Library|Library]]. (book-building)
+
+<span id="Baaggrab">'''Baaggrab'''</span> (''verb'')
+# To read.  (''Mah zambah ghan '''baaggrab''' baagz. Mah zambah naghan '''baaggrab''' bra!nz.'')
+
+<span id="Baaggrabbarz">'''Baaggrabbar'''</span> (''noun'')
+# Literate. (book robber)
+
+<span id="Baaggrabz">'''Baaggrab'''</span> (''adjective'')
+# To study.
+
+<span id="Baaghazarz">'''Baaghazar'''</span> (''noun'')
+# Librarian.
+
+<span id="Baamarang">'''Baamarang'''</span> (''adverb'')
+# Later.
+
+<span id="Baamarang">'''Baamarang'''</span> (''noun'')
+# Boomerang.
+
+<span id="Baamarang">'''Baamarang'''</span> (''verb'')
+# To leave with the intention of returning later.
+
+<span id="Baamarangz">'''Baamarangz'''</span> (''verb'')
+# Gyros.
+
+<span id="Baarbaz">'''Baarbaz'''</span> (''noun'')
+# Dolphin.
+# Porpoise.
+# Purpose.
+
+<span id="Baarh">'''Baarh'''</span> (''noun'')
+# Pole.  (''za '''Baarh''' ahn '''Baarh''''' - 'from Pole to Pole')
+
+===Bab===
+
+<span id="Baba">'''Baba'''</span> (''noun'') 
+# Father.
+
+<span id="Babaghanaazh">'''Babaghanaazh'''</span> (''noun'')
+# [http://en.wikipedia.org/wiki/Baba_ganoush Baba ghanoush].  (''Mah zambah am nabra!nzbarg.  Mah zambah nah barg bra!nz.  Mah zambah barg '''babaghanaazh'''.'')
+
+<span id="Babah">'''Babah'''</span> (''noun'')
+# Baby.
+# Low-level player.
+
+<span id="Babba">'''Babba'''</span> (''noun'')
+# Lord.
+
+===Bag===
+
+<span id="Bag">'''Bag'''</span> (''adjective'')
+# Having or pertaining to doctors.  ''Harm '''bag''' man!''
+
+<span id="Bag">'''Bag'''</span> (''noun'')
+# Doctor's bag.
+# Collection, corpus, or database.
+
+<span id="Bagan">'''Bagan'''</span> (''verb'')
+# Begin. Has began.
+
+<span id="Baganz">'''Baganz'''</span> (''noun'')
+# [[Pagans]]
+
+<span id="Bagbagh">'''Bagbagh'''</span> (''adjective'')
+# Famous.
+
+<span id="Bagbarn">'''Bagbarn'''</span> (''noun'')
+# [[Hospital]].
+
+<span id="Baghgab">'''Baghgab'''</span> (''noun'')
+# Law.
+
+<span id="Baghz">'''Baghz'''</span> (''noun'')
+# Box.
+# Generic object.
+
+<span id="Baghzbarn">'''Baghzbarn'''</span> (''noun'')
+# [[Warehouse]]. (box-building)
+
+<span id="Bag man">'''Bag man'''</span> (''noun'')
+# [[Doctor#Doctor|Doctor]].
+
+===Bah===
+
+<span id="Bah">'''Bah'''</span> (''adjective'')
+# Bad. ('''''Bah''' harmanz!'')
+# Evil.
+
+<span id="Bah-a!r">'''Bah-a!r'''</span> (''noun'')
+# Malaria. 
+
+<span id="Bah-bah">'''Bah-bah'''</span> (''interjection'')
+# Goodbye.  ('''''Bah-bah''', mah zambah brazzaz. Mah zambah am ganna ganna zzzz.'')
+
+<span id="Bahbra!n">'''Bahbra!n'''</span> (''noun'')
+# Brain rot.
+# A zombie with brain rot. (''Mah zambah am an '''Bahbra!n'''. Gaa harmans na-ghan raabab mah zambah.'')
+
+<span id="Bah-hambag">'''Bah-hambag'''</span> (''interjection'')
+#Bah humbug. 
+
+<span id="Bahrang">'''Bahrang'''</span> (''adjective'')
+# Boring.
+
+<span id="Bahrn">'''Bahrn'''</span> (''verb'')
+# To burn.
+
+===Bam===
+
+<span id="Bamb">'''Bamb'''</span> (''noun'')
+# Explosive.
+
+<span id="Bam-mahbam">'''Bam-mahbam'''</span> (''noun'')
+# [[Suicide]].
+
+<span id="Bambg!n">'''Bambg!n'''</span> (''noun'')
+# [[Halloween#Pumpkins|Pumpkin]].
+
+===Ban===
+
+<span id="Banana">'''Banana'''</span> (''noun'')
+# [[Banana]].
+# Penis.
+
+<span id="Bananabranz">'''Bananabra!n'''</span> (''adjective'')
+# Stupid.
+# Foolish.
+# Crazy.
+# Ignorant.
+# Thoughtless.
+
+<span id="BananaRama">'''Bananarama'''</span> (''noun'')
+# Rape.
+# Sex.
+# Sect.
+
+<span id="BananaRaman">'''BananaRaman'''</span> (''adjective'')
+# [[Pagans|Heretical]].
+
+<span id="Banazhm!n">'''Banazhm!n'''</span> (''noun'')
+# Punishment.
+
+<span id="Bang">'''Bang'''</span> (''verb'')
+# To engage in sexual intercourse.
+
+<span id=Bang-bahrn>'''Bang-bahrn''' (''noun'')
+# [[Flare gun]].
+
+<span id="Bang bang">'''Bang-bang'''</span> (''adjective'')
+# Pertaining to killing.
+
+<span id="Bang bang">'''Bang-bang'''</span> (''verb'')
+# To kill.
+# To shoot.
+
+<span id="Bang bang">'''Bang-bang'''</span> (''noun'')
+# [[Firearms|Firearm]].
+
+<span id="Bang-bangbarn">'''Bang-bangbarn'''</span> (''noun'')
+# [[Police station#Police Department|Police station]]. (gun-building)
+
+<span id="Bangbangarh">'''Bangbangarh'''</span> (''noun'')
+# Shooter.
+
+<span id="Bang bang man">'''Bang bang man'''</span> (''noun'')
+# [[Zombie Hunter]].
+
+<span id="Bangbra!nz">'''Bangbra!nz'''</span> (''noun'')
+# Policy.
+
+<span id="Bang-mahbang">'''Bang-mahbang'''</span> (''verb'')
+# To masturbate.
+
+<span id="Ban!zh">'''Ban!zh'''</span> (''verb'')
+# Banish
+
+<span id="Ban-hammarh">'''Ban-hammarh'''</span> (''noun'')
+# Ban-hammer
+
+<span id="Banzaz">'''Banzaz'''</span> (''noun'')
+# Flowers.
+# Pansies.
+
+===Bar===
+
+<span id="Barb">'''Barb'''</span> (''noun'')
+# [[Knife]].
+# Thorn.
+# Point.
+# Joke.
+
+<span id="Barbarh">'''Barbarh'''</span> (''noun'')
+# Barber.
+
+<span id="Barh">'''Barh'''</span> (''noun'')
+# Bar.
+# [[Baseball bat]].
+# Stick.
+
+<span id="Baraz">'''Baraz'''</span> (''noun'')
+# Paris.
+
+<span id="Barbaga zaarz">'''Barbaga zaarz'''</span> (''noun'')
+# BBQ sauce.
+
+<span id="Barbarh!an">'''Barbarh!an'''</span> (''noun'')
+# Barbarian.
+
+<span id="Barg">'''Barg'''</span> (''verb'')
+# To eat.
+
+<span id="Bargbarg">'''Bargbarg'''</span> (''noun'')
+# Dog.
+
+<span id="Bargahnz">'''Bargahn'''</span> (''noun'')
+# Bargain.
+
+<span id="Barggrh">'''Barggrh'''</span> (''noun'')
+# [[Feeding groan]].
+
+<span id="Bargh">'''Bargh'''</span> (''verb'')
+# To barge.
+
+<span id="Barg z!ng">'''Barg z!ng'''</span> (''noun'')
+# Food. (eat-things)
+
+<span id="[[Barhah]]">'''[[Barhah]]'''</span> (''noun'')
+# Glory.
+# Bliss.
+# Nirvana.
+
+<span id="[[Barhahmaz]]">'''[[Barhahmaz]]'''</span> (''noun'')
+# Christmas.
+
+<span id="Barhahbarn">'''Barhahbarn'''</span> (''noun'')
+# [[Cathedral#Cathedral|Cathedral]]. (Barhah-building)
+
+<span id="Barhahbra!n">'''Barhahbra!n'''</span> (''noun'')
+# Religion.
+
+<span id="Barhahnzaahng">'''Barhahnzaahng'''</span>
+# Weltanschauung. The system of beliefs through which a zambah sees the world.
+
+<span id="Barhahrag">'''Barhahrag'''</span> (''noun'')
+# Relic.
+
+<span id="Barhahraz">'''Barhahraz'''</span> (''noun'')
+# Heaven. (Barhah-kingdom)
+
+<span id="Barn">'''Barn'''</span> (''noun'')
+# [[Building Types|Building]].
+# [[Building|Office Building]].
+# [[Barn]].
+
+<span id="Barnbarn">'''Barnbarn'''</span> (''noun'')
+# [[Farmhouse]].
+
+<span id="Barnaaz">'''Barnaaz'''</span> (''adjective'')
+# Bernaise. (sauce)
+
+<span id="Barragazh">'''Barragazh'''</span> (''noun'')
+# [[Barricades]].
+
+<span id="Barrag!ng">'''Barrag'''</span> (''verb'')
+# To barrage.
+
+===Baz===
+
+<span id="Bazaar">'''Bazaarh'''</span> (''noun'')
+# [[Mall]].
+
+<span id="Baza">'''Baza'''</span> (''adjectve'')
+# Busy.
+
+<span id="Bazg">'''Bazg'''</span> (''noun'')
+# Dusk.
+# Twilight.
+
+<span id="Bazg">'''Bazg'''</span> (''verb'')
+# To bask.
+
+<span id="Bazgha">'''Bazgha'''</span> (''noun'')
+# Easter.  (''from the Greek ''Pascha'')
+
+<span id="Bazhan">'''Bazhan'''</span> (''noun'')
+# Vision.
+
+<span id="Bazzang">'''Bazzang'''</span> (''interjection'')
+# A cry of defiance or joy.
+
+==Bg==
+
+<span id="Bgaz">'''Bgaz'''</span> (''conjunction'')
+# Because.
+
+==Bh==
+
+<span id="Bhang">'''Bhang'''</span> (''noun'')
+# [http://en.wikipedia.org/wiki/Bhang Bhang]
+
+<span id="Bhannam">'''Bhannam'''</span> (''noun'')
+# Phoneme.
+# Letter (alphabet).
+
+==Br==
+===Bra===
+
+<span id="Bra">'''Bra'''</span> (''noun'')
+# Bra.
+
+<span id="Braag">'''Braag'''</span> (''noun'')
+# Blood.  ''Abzarb '''braag'''!''
+
+<span id="Braagh">'''Braagh'''</span> (''adjective'')
+# Proud.
+
+<span id="Braagh">'''Braagh'''</span> (''noun'')
+# Pride.
+
+<span id="Braaghrah">'''Braaghrah'''</span> (''adverb'')
+# Proudly.
+
+<span id="Braagzga!nz">'''Braagzga!nz'''</span> (''noun'')
+# [[Bloodstains]]. 
+
+<span id="Braam">'''Braam'''</span> (''noun'')
+# Broom.
+
+<span id="Braambarh">'''Braambarh'''</span> (''noun'')
+# Broomstick.
+
+<span id="Braaz">'''Braaz'''</span> (''interjection'')
+# Please.  ('''''Braaz''' namrh mah zambah.'' - Please kill me.)
+
+<span id="Brabagz">'''Brabag'''</span> (''noun'')
+# Breast.
+
+<span id="Brabram">'''Brabram'''</span> (''noun'')
+# Problem.  (''Nah '''brabram'''!'')
+
+<span id="Brag">'''Brag'''</span> (''verb'')
+# To brag.
+
+<span id="Braggz">'''Braggz'''</span> (''noun'')
+# Bridge
+
+<span id="Bragh">'''Bragh'''</span> (''adjective'')
+# Black.
+
+<span id="Bragram">'''Bragram'''</span> (''noun'')
+# Programme.
+
+<span id="Brahman">'''Brahman'''</span> (''noun'')
+# The Hindu concept of the [http://en.wikipedia.org/wiki/Brahman supreme spirit].
+
+<span id="Brahm!n">'''Brahm!n'''</span> (''noun'')
+# A member of the highest caste.
+
+<span id="Brahngagah">'''Brahngagah'''</span> (''noun'')
+# Vendetta.
+
+<span id="Brahzzaz">'''Brahzzaz'''</span> (''noun'')
+# Comrades.
+
+<span id="Bran">'''Bran'''</span> (''noun'')
+# Bran.
+
+<span id="Brang">'''Brang'''</span> (''verb'')
+# To bring.  (''Grab zam, anh '''brang''' zam haarh!'')
+# To give.
+# To lead.
+
+<span id="Brar">'''Brar'''</span> (''verb'')
+# To play.
+
+<span id="Brarahz">'''Brarah'''</span> (''noun'')
+# Flower.
+
+<span id="Bra!nbag">'''Bra!nbag'''</span> (''noun'')
+# Head.
+# Hat.
+
+<span id="Bra!nbarn">'''Bra!nbarn'''</span>  (''noun'')
+# [[School]]. (brain-building)
+# University.
+
+<span id="Bra!nbarnang">'''Bra!nbarnang'''</span> (''noun'')
+# Learning.
+# Education.
+
+<span id="Bra!nb!rg">'''Bra!nb!rg'''</span> (''noun'')
+# Owl. (brain-bird)
+
+<span id="Bra!ngab">'''Bra!ngab'''</span> (''noun'')
+# Thought.
+
+<span id="Bra!ngab">'''Bra!ngab'''</span> (''verb'')
+# To think.
+
+<span id="Bra!ngrab">'''Bra!ngrab'''</span> (''verb'')
+# To know.
+# To understand.
+
+<span id="Bra!nz">'''Bra!nz'''</span>  (''noun'')
+# Brains.
+# Food.
+
+<span id="Bra!nzbarn">'''Bra!nzbarn'''</span>  (''noun'')
+# Restaurant. (food-building)	
+
+<span id="Bra!nz Rag">'''Bra!nz Rag'''</span> (''noun'')
+# [[Brain Rot]].
+
+<span id="Bra!z!ng">'''Bra!z!ng'''</span> (''noun'')
+# Braising. The act of cooking with low heat.
+ 	
+<span id="Brazzahz">'''Brazzah'''</span> (''noun'')
+# Brother.
+# Comrade.
+
+<span id="Brazzan">'''Brazzan'''</span> (''noun'')
+# Present.
+
+<span id="Brazza-habban">'''Brazza-habban'''</span> (''noun'')
+# Fraternization. (brother-having)
+
+===Brb===
+<span id="BRB">'''BRB'''</span> (''interjection'')
+# Be right back.
+
+===Brr===
+
+<span id="Brrrrh">'''Brrrrh'''</span> (''adjective'')
+# Cold.
+
+'''Brrrg!ng HARRRRR!!!' (''expletive'')
+# Bl@@dy Hell!
+# F***ing Hell!
+
+=G=
+
+==G!==
+
+<span id="G!az">'''G!az'''</span> (''pronoun'')
+# Which.
+
+<span id="G!b">'''G!b'''</span> (''verb'')
+# To kill. (from the gaming slang term "gib") (''Ah '''g!b''' abara harman Ah z.'')
+
+<span id="G!bz">'''G!bz'''</span> (''noun'')
+# Kills.  (''Mah zambah haz mannah '''g!bz'''.'')
+
+<span id="G!gagram">'''G!gagram'''</span> (''noun'')
+# One million kilograms.
+
+<span id="G!zz">'''G!zz'''</span> (''noun / verb'')
+# Kiss.  ('''''G!zz''' mah azz, harman!'')
+# Jizz. (semen)
+
+==G-==
+
+<span id="G-zazbarn">'''G-zazbarn'''</span> (''noun'')
+# [[Church]]. (Jesus-Building)
+
+==Ga==
+
+===Ga!===
+
+<span id="Ga!n">'''Ga!n'''</span> (''verb'')
+# To gain.
+# To join. ('''''Ga!n''' an gang an gaa am ganna ga!n.'' - Join a group and you will profit.)
+# To profit. (''Ga!n an gang an gaa am ganna '''ga!n'''.'' - Join a group and you will profit.)
+
+===Gaa===
+
+<span id="Gaa">'''Gaa'''</span> (''pronoun'')
+# You (singular). ('''''Gaa''' am gamma namrh, harman!'')
+
+<span id="Gaam">'''Gaam'''</span> (''noun'')
+# Game.
+
+<span id="Gaaz">'''Gaaz'''</span> (''noun'')
+# Cow.
+
+<span id="Gaazarz">'''Gaazarz'''</span> (''noun'')
+# The [http://en.wikipedia.org/wiki/Florida_Gators_basketball Florida Gators] basketball team.
+
+===Gab===
+
+<span id="Gab">'''Gab'''</span> (''noun'')
+# Language.
+# Text.
+# Talk.
+# Word.
+
+<span id="Gab">'''Gab'''</span> (''verb'')
+# To talk.  ''As in the zombie joke, "Gabbah gabbah, BANG!"''
+# To give.  ''G-Zaz '''gab''' gargazz.''
+
+<span id="Gabba">'''Gabba'''</span> (''noun'')
+# Chapter.
+# Gabber music.
+
+<span id="Gabbah gabbah">'''Gabbah gabbah'''</span> (''verb'')
+# To gobble up.  '''''Gabbah gabbah''' gargazz!''
+
+<span id="Gabbahgabbah">'''Gabbahgabbah'''</span> (''noun'')
+# Speech.
+
+<span id="Gabban">'''Gabban'''</span> (''noun'')
+# Discussion.
+
+<span id="Gabgab">'''Gabgab'''</span> (''noun'')
+# Language.
+
+===Gag===
+
+<span id="Gag">'''Gag'''</span> (''verb'')
+# To be quiet
+
+<span id="Gag">'''Gag'''</span> (''noun'')
+# Joke
+
+<span id="Gaga">'''Gaga'''</span> (''adjective'')
+# Infatuated.
+
+<span id="GaGab">'''GaGab'''</span> (''noun'')
+# Worship.
+# Prayer.
+
+<span id="GaGab">'''GaGab'''</span> (''verb'')
+# To worship.
+# To pray.
+
+<span id="Gagarah">'''Gagarah'''</span> (''noun'') see also '''Graggrag'''
+# A duck. (''from russian'')
+
+<span id="Gagzarh">'''Gagzarh'''</span> (''noun'')
+# Doctor.
+
+===Gah===
+
+<span id="Gahhahngg">'''Gahhahngg'''</span> (''verb'')
+# To defend.
+
+<span id="Gahn">'''Gahn'''</span> (''adjective'')
+# Gone.
+
+<span id="Gahzazambah">'''Gahzazambah'''</span> (''noun'')
+# Zombie linguist.
+
+===Gam===
+
+<span id="Gam">'''Gam'''</span> (''noun'')
+# Gem.
+# Stone.
+
+<span id="Gamahnran">'''Gamahnran'''</span> (''adjective'')
+# Next.
+# Coming.
+
+<span id="Gambag Raza!b">'''Gambag Raza!b'''</span> (''noun'')  ''see '''Hambagh Rar!b'''''
+# Combat revive.
+
+<span id="Gambarman">'''Gambarman'''</span> (''noun'')
+# Compartment.
+# Section.
+
+<span id="Gamma">'''Gamma'''</span> (''noun'')
+# A letter of the Greek alphabet.
+# A type of radiation.
+
+<span id="Gamz">'''Gamz'''</span> (''noun'')
+# Time.
+# The ages.
+
+===Gan===
+
+<span id="Ganarazharh">'''Ganarazharh'''</span> (''noun'')
+# Generator.
+# Power.
+# Machine.
+
+<span id="Ganarazharhbarn">'''Ganarazharhbarn'''</span> (''noun'')
+# [[Factory]]. (generator-building)
+
+<span id="Gang">'''Gang'''</span> (''noun'')
+# [[Horde]].
+# [[Group]].
+
+<span id="Gangbang">'''Gangbang'''</span> (''noun'')
+# Feeding frenzy.
+# Orgy.
+
+<span id="Ganna">'''Ganna'''</span> (''verb; auxiliary'')
+# Going to.  (''Mah zambah am '''ganna''' harm harmanz.'')
+
+<span id="Ganzgrabh">'''Ganzgrabh'''</span> (''noun'')
+# Conscript.
+
+<span id="Ganzgrabh">'''Ganzgrabh'''</span> (''verb'')
+# To conscript.
+# To draft.
+
+===Gar===
+
+<span id="Garaz">'''Garaz'''</span> (''adjective'')
+# Coolest. (In either the literal sense or the connotation of "neat." Also Garh (cool), Gararh (cooler).  
+
+<span id="Garh">'''Garh'''</span>  (''noun'')
+# Car.
+# Cool. (''See Garaz'')
+
+<span id="Garagz">'''Garagz'''</span> (''noun'')
+# Crucifix.
+# Cross.
+# Garage.
+
+<span id="Garb">'''Garb'''</span> (''noun'')
+# Clothes.
+
+<span id="Garbahz">'''Garbahz'''</span> (''noun'')
+# Garbage.
+# Junk.
+
+<span id="Garbahzbarn">'''Garbahzbarn'''</span> (''noun'')
+# [[Junkyard]]. (junk-building)
+
+<span id="Garhbarn">'''Garhbarn'''</span>  (''noun'')
+# [[Auto Repair Shop]]. (car-building)
+
+<span id="Garbh">'''Garbh'''</span> (''noun'')
+# Golf.
+
+<span id="Gargazz">'''Gargazz'''</span> (''noun'')
+# [[Dead body]].  (''G-Zaz zah-- am mah '''gargazz'''.'')
+# Carcass.
+
+<span id="Gargazzb!rd">'''Gargazzb!rd'''</span> (''noun'')
+# Crow (Carcass-bird)
+
+<span id="Garghan">'''Garghan'''</span> (''noun'')
+# Guardian.
+# Protector.
+
+<span id="Garn!zh">'''Garn!zh'''</span> (''verb'')
+# To decorate, esp. food
+
+===Gaz===
+
+<span id="Gaz">'''Gaz'''</span> (''noun'')
+# God.  (''Aaah mah '''gaz'''.'')
+
+<span id="Gazga">'''Gazga'''</span> (''noun'')
+# Cat. (from Russian ''koshka'')
+
+<span id="Gazh">'''Gazh'''</span> (''noun'')
+# Gash.
+
+==Gh==
+
+<span id="Ghaarh">'''Ghaarh'''</span> (''verb'')
+# To care.  (''Mah zam nah '''ghaarh''''' - 'I don't care')
+
+<span id="Gham">'''Gham'''</span> (''verb'')
+# To rise.  ''[http://orthodoxwiki.org/Paschal_greeting Mazzah am '''gham'''!]''  (''probably from the Arabic ''qam'')
+
+<span id="Ghan">'''Ghan'''</span> (''verb; auxiliary'')
+# To be able to.  (''Mah zambah '''ghan''' barg bra!nz.'')
+
+<span id="Ghazh">'''Ghazh'''</span> (''noun'')
+# Money.
+# Cash.
+
+<span id="Ghazhbarn">'''Ghazhbarn'''</span> (''noun'')
+# [[Bank]]. (cash-building)
+
+<span id="Ghanghz">'''Ghanghz'''</span> (''noun'')
+# To thank
+
+==Gn==
+
+<span id="Gnazh">'''Gnazh'''</span> (''verb'')
+# Gnash.
+
+<span id="GNN">'''GNN'''</span> (''noun'')
+# [[wikipedia:CNN|CNN]]. (''Mah zambah mmmm '''GNN'''.'' - I like CNN.)
+
+==Gr==
+===Gra===
+<span id="Graagh">'''Graagh'''</span> (''verb'')
+# To test.
+# To talk.
+# To speak
+# To pontificate.
+
+<span id="Graang">'''Graang'''</span> (''noun'')
+# Ground.
+
+<span id="Graan">'''Graan'''</span> (''adj'')
+# Green.
+# Safe. (''R!gh H!hhz am '''graan'''''. - Wyke Hills is safe [for survivors].)
+
+<span id="Graanbarn">'''Graanbarn'''</span> (''noun'')
+# [[Safehouses|Safehouse]].
+
+<span id="Grab">'''Grab'''</span> (''verb'')
+# To grab. (''Zmazh an '''grab'''''!)
+# To attack. ('''''Grab''' arm, harm man!'')
+# To take.
+# To get.
+# To acquire.
+# To buy.
+# To purchase.
+
+<span id="Grag">'''Grag'''</span> (''noun'')
+# Clock.
+
+<span id="Graggrag">'''Graggrag'''</span> (''noun'')
+# Duck.
+
+<span id="Graham">'''Graham'''</span> (''noun'')
+# Cracker.
+
+<span id="Grahm">'''Grahm'''</span> (''noun'')
+# Crom. Some zombies worship [http://en.wikipedia.org/wiki/Crom Crom] because they know [http://www.youtube.com/watch?v=V30tyaXv6EI what is best in life].
+
+<span id="Grahm">'''Grahm'''</span> (''verb'')
+# To come.  ('''''Grahm''' arrang!'' - Come along)
+
+<span id="Grahn">'''Grahn'''</span> (''verb'')
+# To groan. (''Mah zambah '''grahn''''' - I groan.)
+
+<span id="Gram">'''Gram'''</span> (''noun'')
+# A unit of measurement
+
+<span id="Gramma">'''Gramma'''</span> (''noun'')
+# Grandmother.
+
+<span id="Grammar">'''Grammar'''</span> (''noun'')
+# Grammar.
+
+<span id="Granba">'''Granba'''</span> (''noun'')
+# Grandfather.
+
+<span id="Granraba">'''Granraba'''</span> (''noun'')
+# Whisky.  (Glenlivet)
+
+<span id="Grarrah ">'''Grarrah '''</span> (''noun'')
+# Glory.
+
+<span id="Grazz">'''Grazz'''</span> (''pronoun'')
+# You. (pl.)
+# Y'all.
+# You'uns.
+# You guys.
+
+<span id="Grazzaz">'''Grazzaz'''</span> (''noun'')
+# Glasses.
+
+<span id="Grazhaz">'''Grazhaz'''</span> (''adjective'')
+# Gracious.
+
+<span id="Graz!ng">'''Graz!ng'''</span> (''verb'')
+# Grazing.
+
+===Grh===
+
+<span id="Grh">'''Grh'''</span> (''preposition'')
+# With.
+
+<span id="Grh!mm!zh">'''Grh!mm!zh'''</span> (''noun'')
+# Grimace.
+
+===Grn===
+
+<span id="gRNA">'''gRNA'''</span> (''noun'')
+# Guide ribonucleic acid.
+
+==Gz==
+
+<span id="gzhaah">'''gzhaah'''</span> (''greeting'')
+# Ciao.
+
+=H=
+
+==H!==
+
+<span id="H!gh">'''H!gh'''</span> (''adjective'')
+# Up.
+# High.
+
+<span id="H!ghbarn">'''H!ghbarn'''</span> (''noun'')
+# [[Tower]]. (tall-building)
+
+<span id="H!ragana">'''H!ragana'''</span> (''noun'')
+# Japanese writing system.
+
+==Ha==
+
+===Ha!===
+
+<span id="Ha!h">'''Ha!h'''</span> (''noun'')
+# Hail. (greeting.)
+# Hail. (showery precipitation in the form of irregular pellets or balls of ice.)
+
+<span id="Ha!h">'''Ha!h'''</span> (''verb'')
+# To greet.
+# To unleash showery precipitation in the form of irregular pellets or balls of ice.
+
+<span id="Ha!r">'''Ha!r'''</span> (''noun'')
+# Hair.
+
+<span id="Ha!rbra!n">'''Ha!rbra!n'''</span> (''adjective'')
+# Harebrained.
+
+===Haa===
+
+<span id="Haah">'''Haah'''</span> (''adverb'')
+# How.
+
+<span id="Haahabarh">'''Haahabarh'''</span> (''adverb'')
+# However.  ('''''Haahabarh''' mazh gamz bah-bah haz'' - 'However much evil the ages have')
+# But.
+
+<span id="Haar">'''Haar'''</span> (''noun'')
+# Hour.
+
+<span id="Haar">'''Haar'''</span> (''verb'')
+# To hire.
+
+<span id="Haarh">'''Haarh'''</span> (''adverb'')
+# Here.  ''Grab zam, anh brang zam '''haarh'''!''
+
+<span id="Haarz">'''Haarz'''</span> (''noun'')
+# Hair.
+
+===Hab===
+
+<span id="Hab">'''Hab'''</span> (''verb'')
+# To help.
+
+<span id="Hab bahnz">'''Hab bahnz'''</span> (''noun'')
+# Hit Points.
+
+<span id="Habbabaghamaz">'''Habbabaghamaz'''</span> (''noun'')
+# Hippopotamus.
+
+<span id="Habbagambaz">'''Habbagambaz'''</span> (''noun'')
+# Hippocampus.
+
+<span id="Habbah">'''Habbah'''</span> (''adjective'')
+# Happy.
+
+<span id="Habbah hangrah">'''Habbah hangrah'''</span> (''verb'')
+# To eat.
+# To dine.
+# ''Bon Appetit!''
+
+<span id="Habban">'''Habban'''</span> (''verb'')
+# Having.
+
+<span id="Habbanan">'''Habbanan'''</span> (''noun'')
+# Happening.
+# Happenstance.
+# Circumstance.  (''Hhan mah '''Habbanan''' grabz mah bra!nz'' - 'When Circumstance clutches me')
+
+<span id="Habbannah">'''Habbannah'''</span> (''verb'')
+# Have Not.
+# Ain't.
+
+<span id="Habganna">'''Habganna'''</span> (''noun'')
+# Desire.
+
+<span id="Habganna">'''Habganna'''</span> (''verb'')
+# To want.
+
+===Hag===
+<span id="Hag">'''Hag'''</span> (''noun'')
+# Hug.
+
+<span id="Hag">'''Hag'''</span> (''verb'')
+# To hug.
+
+<span id="Hagz">'''Hagz'''</span> (''epithet'')
+# Hags. Essentially any denigrating epithet used toward women. (''Harmanz grammaz arh hagz!'')
+
+<span id="Hagg!n">'''Hagg!n'''</span> (''verb'')
+# Hugging.
+# Sex.  (''slang'')
+
+<span id="Hagg!z">'''Hagg!z'''</span> (''noun'')
+# Haggis.
+
+===Ham===
+
+<span id="Ham">'''Ham'''</span> (''noun'')
+# Ham.
+# Home.
+
+<span id="Hammarh">'''Hammarh'''</span> (''verb'')
+# To attack.
+# To hammer. (''Hammarh zah barrigazh, mah zambah brazzarz!'')
+
+===Han===
+
+<span id="Hang">'''Hang'''</span> (''verb'')
+# To hang.
+# To loom. (''Am '''hangan''' Harrarh'' - 'The Horror looms')
+
+<span id="Hangarh">'''Hangarh'''</span> (''noun'')
+# A place where airplanes are kept.
+
+<span id="Hangman">'''Hangman'''</span> (''noun'')
+# Executioner.
+# Word game.
+
+<span id="Hangrah">'''Hangrah'''</span> (''adjective'')
+# Hungry.
+# Angry.
+
+<span id="Hanz">'''Hanz'''</span> (''noun'')
+# Hand.
+
+===Har===
+
+<span id="Har">'''Har'''</span> (''pronoun'')
+# Her. ''Grab '''her'''!'' ''(rare)''
+
+<span id="Haraam">'''Haraam'''</span> (''adjective'')
+# [http://en.wikipedia.org/wiki/%E1%B8%A4ar%C4%81m Haraam]. A food that cannot be eaten by zombies of the muslim faith.
+
+<span id="Harhar">'''Harhar'''</span> (''noun'')
+# Joke.
+
+<span id="Harm">'''Harm'''</span> (''noun'')
+# Harm.
+
+<span id="Harm">'''Harm'''</span> (''verb'')
+# To harm.  '''''Harm''' bang bang man!''
+
+<span id="Harman">'''Harman'''</span> (''noun'')
+# Survivor.
+# Mortal.
+# Human
+
+<span id="Harmanzgar">'''Harmanzgar'''</span> (''noun'')
+# Volkswagen.
+
+<span id="Harmbargarz">'''Harmbargarz'''</span> (''noun'')
+# Hamburgers.
+
+<span id="Harn">'''Harn'''</span> (''noun'')
+# Horn.
+# Phome.
+# Radio transmitter.
+# Bullhorn.
+
+<span id="Harrah grazz">'''Harrah grazz'''</span> (''interjection'')
+# Here it goes.
+
+<span id="Harrangaz">'''Harrangaz'''</span> (''adjective'')
+# Hollandaise. (sauce)
+
+<span id="Harrarh">'''Harrarh'''</span> (''noun'')
+# Horror. (''Zah '''harrarh''', zah '''harrarh'''!'')
+
+<span id="Harrazz">'''Harrazz'''</span> (''verb'')
+# To harass.
+# To pester.
+# To annoy.
+
+===Haz===
+
+<span id="Haz">'''Haz'''</span> (''verb'')
+# Have.
+
+<span id="Hazarmz">'''Hazarmz'''</span> (''adjective'')
+# Mighty.
+
+<span id="Hazbrabagz">'''Hazbrabagz'''</span> (''noun'')
+# Girl.
+# Female.
+# Woman.
+
+<span id="Hazmanbagz">'''Hazmanbagz'''</span> (''noun'')
+# Boy.
+# Male.
+# Man.
+
+<span id="Hazz">'''Hazz'''</span> (''noun'')
+# Hat.  (''Maarh b!mb '''hazz'''!'')
+
+<span id="Hazzah">'''Hazzah'''</span> (''interjection'')
+# Huzzah. (''Zah harmanz am namrh! '''Hazzah'''!'')
+
+==Hb==
+<span id="HB">'''HB'''</span> (''noun'')
+# [[HP]]. (''Mah zambah haz mannah '''HB'''.'')
+
+==Hh==
+
+<span id="Hh!gh">'''Hh!gh'''</span> (''noun'')
+# Fight.
+
+<span id="Hh!gh">'''Hh!gh'''</span> (''verb'')
+# To Fight.
+
+<span id="Hhan">'''Hhan'''</span> (''adverb'')
+# When.
+
+<span id="Hhahan">'''Hhahan'''</span> (''adverb'')
+# If.
+
+==Hr==
+
+<span id="Hranz">'''Hranz'''</span> (''noun'')
+# Friends.
+
+=M=
+
+==M!==
+
+<span id="M!azma">'''M!azma'''</span> (''noun'')
+# Miasma
+
+<span id="M!bbarh">'''M!bbarh'''</span> (''noun'')
+# Fiddle.
+
+<span id="M!g! bagh">'''M!g! bagh'''</span> (''noun'')
+# Mixed-bag.
+
+<span id="M!granz">'''M!gran'''</span> (''noun'')
+# Migraine.
+
+<span id="M!n!m!z">'''M!n!m!z'''</span> (''verb'')
+# To minimise.
+
+<span id="M!n!m!zm">'''M!n!m!zm'''</span> (''noun'')
+# Minimism.
+
+<span id="M!rh">'''M!rh'''</span> (''noun'')
+# Peace. (from the Russian ''mir'')
+
+<span id="M!rhazzan">'''M!rhazzan'''</span> (''adjective'')
+# Peaceful.
+
+<span id="m!RNA">'''m!RNA'''</span> (''noun'')
+# Micro ribonucleic acid.
+
+<span id="M!zarrang!ng">'''M!zarrang!ng'''</span> (''verb'')
+# Misarranging.
+
+<span id="M!zra!z!ng">'''M!zra!z!ng'''</span> (''verb'')
+# Raising one's children in an improper manner.
+
+==M-==
+
+<span id="M-ahhrr">'''M-ahhrr'''</span> (''noun'')
+# Cat.
+
+==Ma==
+
+===Ma!===
+<span id="Ma!gz">'''Ma!gz'''</span> (''noun'')
+# Maid.
+
+<span id="Ma!m!ng">'''Ma!m!ng'''</span> (''verb'')
+# Maiming
+
+===Maa===
+
+<span id="Maag">'''Maag'''</span> (''verb'')
+# To make.
+
+<span id="Maagran">'''Maagran'''</span> (''verb'')
+# To send. (To make to run.)
+
+<span id="Maam">'''Maam'''</span> (''noun'')
+# Ma'am.
+
+<span id="Maan">'''Maan'''</span> (''noun'')
+# Moon. 
+
+<span id="Maanz">'''Maanz'''</span> (''verb'')
+# To moan.  (''nah '''maanz'''!'' - 'Don't moan!')
+
+<span id="Maaz-">'''Maaz-'''</span> (''prefix'')
+# Most.
+
+<span id="Maazmannah">'''Maazmannah'''</span> (''adjective'')
+# Most.
+
+===Mag===
+
+<span id="Maganana">'''Maganana'''</span> (''noun'')
+# Macarena.
+
+<span id="Magaz!n">'''Magaz!n'''</span> (''noun'')
+# Magazine.
+
+<span id="Maggang">'''Maggang'''</span> (''verb'')
+# To build.
+
+<span id="Magma">'''Magma'''</span> (''noun'')
+# Magma.
+# Lava.
+
+<span id="Magrabhan">'''Magrabhan'''</span> (''noun'')
+# Microphone.
+# Person of North African descent. (''pejorative'')
+
+===Mah===
+
+<span id="Mah">'''Mah'''</span> (''pronoun'')
+# Possessive pronoun.
+
+<span id="Mah zambah">'''Mah zambah'''</span> (''pronoun'')
+# I.
+# Me.
+
+<span id="Mah zambah brazzahz">'''Mah zambah brazzahz'''</span> (''pronoun'')
+# We.
+# Us.
+# You. (pl.)
+
+<span id="Mah zambah brazzahz ahn zazzaz">'''Mah zambah brazzahz ahn zazzaz'''</span> (''pronoun'')
+# We. (''formal'')
+# Us. (''formal'')
+# You. (pl.) (''formal'')
+
+<span id="Mahgang gaar">'''Mahgang gaar'''</span> (''noun'')
+# Mating call.
+
+===Mam===
+
+<span id="Mama">'''Mama'''</span> (''noun'')
+# Mother. (sometimes in figurative meaning)
+
+<span id="Mamaaz">'''Mamaaz'''</span> (''adverb'')
+# Almost.
+
+<span id="Mamba">'''Mamba'''</span> (''noun'')
+# A zombie dance.
+# A venomous snake.
+
+===Man===
+
+<span id="Man">'''Man'''</span> (''noun'')
+# Human.
+
+<span id="Mana">'''Mana'''</span> (''noun'')
+# Magical power.
+
+<span id="Manag!ng">'''Manag!ng'''</span> (''noun'')
+# The act of managing something.
+
+<span id="Manbag">'''Manbag'''</span> (''noun'')
+# Male purse.
+# Testicle.
+
+<span id="Manga">'''Manga'''</span> (''noun'')
+# Japanese comic books.
+
+<span id="Mangah">'''Mangah'''</span> (''verb'')
+# To munch.
+
+<span id="Mangang">'''Mangang'''</span> (''verb'')
+# To maintain.
+# To keep.
+
+<span id="Mannarz">'''Mannarz'''</span> (''noun'')
+# Manners.
+# Etiquette.
+
+<span id="Mannah">'''Mannah'''</span> (''adjective'')
+# Many.
+# Much.
+# Very.
+
+<span id="Mann!zh">'''Mann!zh'''</span> (''adjective'')
+# Mannish.
+
+<span id="Manzhanbarn">'''Manzhanbarn'''</span> (''noun'')
+# [[Mansion]].
+
+===Mar===
+
+<span id="Maranara zaarz">'''Maranara zaarz'''</span> (''noun'')
+# Marinara sauce.
+
+<span id="Mararana">'''Mararana'''</span> (''noun'')
+# Marijuana.
+# Drug.
+
+<span id="Margarh!n">'''Margarh!n'''</span> (''noun'')
+# Margarine, a butter substitute.
+
+<span id="Margarh!za">'''Margarh!za'''</span> (''noun'')
+# Margarita.
+
+<span id="Marg!n">'''Marg!n'''</span> (''noun'')
+# Margin.
+
+<span id="Marh, Mahrh">'''Marh'''</span> (''adverb'')
+# More.
+
+<span id="Marharhahar">'''Marharhahar'''</span> (''noun'')
+# Motherfucker.
+
+<span id="Marh-z">'''Marh-z'''</span> (''noun'')
+# Mercy.  (''Nah '''marh-z''', harmanz!'')
+
+<span id="Marh!mba">'''Marh!mba'''</span> ('noun')
+# Marimba.
+
+<span id="Marnang">'''Marnang'''</span> (''noun'')
+# Morning.
+
+<span id="Marrara">'''Marrara'''</span> (''adverb'')
+# Merrily.
+
+<span id="Marzan">'''Marzan'''</span> (''noun'')
+# Malton.
+# The world. (To zombies, Malton is the world.)
+
+===Maz===
+<span id="Maz">'''Maz'''</span> (''auxiliary verb'')
+# Must.
+
+<span id="Mazah">'''Mazagaam'''</span> (''noun'')
+# Forum.
+# UDWiki.
+
+<span id="Mazah">'''Mazagaam'''</span> (''verb'')
+# To metagame.
+
+<span id="Mazah">'''Mazah'''</span> (''noun'')
+# Mercy.
+
+<span id="Maz hab">'''Maz hab'''</span> (''verb'')
+# To need.
+
+<span id="Mazh">'''Mazh'''</span> (''adjective'')
+# Much.
+
+<span id="Mazhamarah">'''Mazhamarah'''</span> (''adverb'')
+# First.  (from Amharic ''mejameriya'')
+
+<span id="Mazza">'''Mazza'''</span> (''noun'')
+# Master.
+
+<span id="Mazzagrh">'''Mazzagrh'''</span> (''verb'')
+# To massacre.
+
+<span id="Mazzah">'''Mazzah'''</span> (''noun'')
+# Christ.  '''''[http://orthodoxwiki.org/Paschal_greeting Mazzah''' am gham]!''
+# Messiah.
+
+<span id="Mazzaham">'''Mazzaham'''</span> (''noun'')
+# [[Christianity|Christian]].
+
+<span id="Mazzaham-am">'''Mazzaham-am'''</span> (''noun'')
+# Christianity.
+
+<span id="Mazzag!ng">'''Mazzag!ng'''</span> (''noun'')
+# The act of massaging.
+
+==Mm==
+
+<span id="Mmmm">'''Mmmm'''</span> (''adverb'')
+# Tasty.  (''Harmanz bra!nz arh '''mmmm'''...'')
+
+<span id="Mmmm">'''Mmmm'''</span> (''verb'')
+# To like. (not obligatory about food) (''Zambahz '''mmmm''' bra!nz!'')
+# To enjoy.
+
+==Mr==
+===Mrh===
+<span id="Mrh">'''Mrh'''</span> (''noun'')
+# Life.
+
+<span id="Mrh">'''Mrh'''</span> (''verb'')
+# To live. ''found mostly as the imperative, Live!''
+
+<span id="Mrh?">'''Mrh?'''</span> (''interjection'')
+# What?
+# Who?
+# When?
+# Where?
+# Why?
+# Revive me, please.
+
+<span id="Mrh-baggaz">'''Mrh-baggaz'''</span> (''interjection'')
+# Why?
+# Wherefore?
+
+<span id="Mrh-banana">'''Mrh-banana'''</span> (''noun'')
+# [[Revivification syringe]].
+
+<span id="Mrhbarn">'''Mrhbarn'''</span> (''noun'')
+# [[Necrotech building]].
+# Revive clinic.
+
+<span id="Mrh-mann">'''Mrh-man'''</span> (''noun'')
+# Reviver.
+
+<span id="mrh-manz">'''Mrh-manz'''</span> (''noun, plural'')
+# Survivors with Revival Skills.
+# Necrotech staff.
+
+=N=
+<span id="Nahm-nah">'''Nahm-nah'''</span> ('''noun''')
+# Cookies.
+
+<span id="Grahm-nah">'''Grahm-nah'''</span> ('''noun''')
+# Crackers.
+
+==N!==
+
+<span id="N!gh">'''N!gh'''</span>
+# Night.
+
+<span id="N!ngah">'''N!ngah'''</span> (''noun'')
+# Ninja.
+# [[Trenchcoater]].
+
+<span id="N!z">'''N!z'''</span> (''adjective'')
+# Nice.
+
+==Na==
+
+<span id="Na">'''Na'''</span> (''article'')
+# No.
+
+<span id="Na">'''Na'''</span> (''interjection'')
+# No.
+
+<span id="Na">'''Na'''</span> (''verb; imperative'')
+# Don't.
+
+<span id="Na-">'''Na-'''</span> (''prefix'')
+# Not. A prefix that is frequently used in kiZombie.
+
+<span id="Na-ahn">'''Na-ahn'''</span> (''preposition'')
+# Without (location).
+
+<span id="Na-ahnna">'''Na-ahnna'''</span> (''preposition'')
+# From.
+# Out of.  ''Brang mah zambah brazzahz '''na-ahnna''' bang bang man''
+
+<span id="Na-ann">'''Na-ann'''</span> (''preposition'')
+# Under. (not on)
+
+<span id="Na-Z">'''Na-Z'''</span> (''adjective'')
+# Invisible.
+
+<span id="Naagz">'''Naagz'''</span> (''noun'')
+# Note.
+
+===Nab===
+
+<span id="Nabagh">'''Nab!g'''</span> (''adjective'')
+# Small.
+
+<span id="Nabah">'''Nabah'''</span> (''adjective'')
+# Good.
+
+<span id="Nabah-ahnran">'''Nabah-ahnran'''</span> (''interjection'')
+# Welcome.
+
+<span id="Nabar">'''Nabarh'''</span> (''adverb'')
+# Never.
+
+<span id="Nabarmang">'''Nabarmang'''</span> (''noun'')
+# Nevermind.
+
+<span id="Nabarn">'''Nabarn'''</span> (''noun'')
+# [[Empty Blocks|Open land]]. (No-building)
+# Street.
+# Wasteland.
+# Monument.
+# Carpark.
+# Park.
+
+<span id="Nabarzarazz">'''Nabarzarazz'''</span> (''adverb'')
+# Nevertheless.
+
+<span id="Nabgaz">'''Nabgaz'''</span> (''adverb'')
+# Although.
+# While.
+
+<span id="Nabra!nzbarg">'''Nabra!nzbarg'''</span> (''adjective'')
+# Vegetarian.  (''Mah zambah nah barg bra!nz.  Mah zambah barg babaghanaazh.  Mah zambah am '''nabra!nzbarg'''.'')
+
+<span id="Nabragh">'''Nabragh'''</span> (''adjective'')
+# White. (not-black)
+
+
+
+<span id="Nabrazzaz">'''Nabrazzaz'''</span> (''noun'')
+# Enemy.  ''Mazzaham-am am barhahbra!n g!az gab mah ambrangamz amarh mah '''nabrazzaz'''.''
+
+===Nag===
+<span id="Nag">'''Nag'''</span> (''noun'')
+# Horse.
+
+<span id="Nag">'''Nag'''</span> (''verb'')
+# To pester.
+
+<span id="Naga">'''Naga'''</span> (''noun'')
+# A mythical being, half-man and half-snake.
+
+<span id="Nagbarn">'''Nagbarn'''</span> (''noun'')
+# [[Stables]]. (horse-building)
+
+<span id="Naghan">'''Naghan'''</span> (''verb; auxiliary'')
+# To be unable to.  (''Harmanz '''naghan''' barg bra!nz.'')
+
+<span id="Nagrabz">'''Nagrabz'''</span> (''interjection'')
+# Please.
+
+<span id="NagrahZag">'''NagrahZag'''</span> (''noun'')
+# NecroTech.
+
+===Nah===
+
+<span id="Nah">'''Nah'''</span> (''verb; auxiliary'')
+# Doesn't. (''Mah zambah '''nah''' harmz azarh zambahz.'')
+
+<span id="Nah">'''Nah'''</span> (''adverb'')
+# Not.
+
+<span id="Nahaarh">'''Nahaarh'''</span> (''adjective'')
+# Away. (''Ran, harmanz! Ran '''nahaarh''' arh mah zambah brazzarz am ganna barg gaa!'')
+
+<span id="Nahabbah">'''Nahabbah'''</span> (''adjective'')
+# Unhappy.
+# Sad.
+
+<span id="Nahabbah-gab">'''Nahabbah-gab'''</span> (''noun'')
+# Complaint.
+
+<span id="Naharman">'''Naharman'''</span> (''noun'')
+# Immortal.
+
+<span id="Nahgh">'''Nahgh'''</span> (''verb'')
+# To knock.
+
+<span id="Nahgz">'''Nahgz'''</span> (''verb'')
+# To need. (''Mah zambah '''nahgz''' marh bra!nz!'')
+
+<span id="Nahh!gh">'''Nahh!gh'''</span> (''noun'')
+# Peace.
+# Submission.
+
+<span id="Nahh!gh">'''Nahh!gh'''</span> (''verb'')
+# To make peace.
+# To submit.
+
+<span id="Nah-haarh">'''Nah-haarh'''</span> (''adverb'')
+# Nowhere.
+
+<span id="Nah-namrh">'''Nah-namrh'''</span> (''adjective'')
+# Undead.
+
+<span id="Nahran">'''Nahran'''</span> (''adjective'')
+# Restricted.
+
+===Nam===
+
+<span id="Namannah">'''Namannah'''</span> (''adjective'')
+# Few.
+
+<span id="Nambah">'''Nambah'''</span> (''noun'')
+# Number.
+
+<span id="Namrh">'''Namrh'''</span> (''adjective'')
+# Dead.
+
+<span id="Namrh">'''Namrh'''</span> (''verb'')
+# To die.
+
+<span id="Namz">'''Namz'''</span> (''noun'')
+# Name.
+
+===Nan===
+
+<span id="Nanagrab">'''Nanagrab'''</span> (''verb'')
+# To reject.
+
+===Nar===
+
+<span id="Narh">'''Narh'''</span> (''noun'')
+# North.
+
+<span id="Naran">'''Naran'''</span> (''verb'')
+# To stay.
+# To remain.
+
+===Naz===
+
+<span id="Naz">'''Naz'''</span> (''adjective'')
+# Nice.  (''Mah zambah am an '''naz''' zambah.'')
+
+<span id="Naz!ng">'''Naz!ng'''</span> (''noun'')
+# Nothing.
+
+<span id="Naz!zm">'''Naz!zm'''</span> (''noun'')
+# Nazism.
+
+<span id="Na-zhanna">'''Na-zhanna'''</span> (''adjective'')
+# Dark.  (not shiny)
+
+=R=
+
+==Ra==
+
+===Ra!===
+
+<span id="Ra!n">'''Ra!n'''</span> (''noun'')
+# Rain.
+
+<span id="Ra!rbarn">'''Ra!rbarn'''</span> (''noun'')
+# [[Railway Station]]. (Rail-Building)
+
+<span id="Ra!z!n">'''Ra!z!n'''</span> (''noun'')
+# Raisin
+
+===Raa===
+
+<span id="Raah">'''Raah'''</span> (''verb'')
+# To row.
+
+<span id="Raag">'''Raag'''</span> (''adverb'')
+# Like.
+
+<span id="Raabab">'''Raabab'''</span> (''verb'')
+# Revive.
+
+===Rab===
+
+<span id="Rab">'''Rab'''</span> (''verb'')
+# To love.
+
+<span id="Rabah">'''Rabah'''</span> (''noun'')
+# Lover.  ''Mah zambah '''rabah'''.''
+
+<span id="Rabaz">'''Rabaz'''</span> (''noun'')
+# Ruckus.
+
+<span id="Rabaz">'''Rabaz'''</span> (''verb'')
+# To make a ruckus.
+
+<span id="Raba!rh">'''Raba!rh'''</span> (''verb'')
+# Repair.
+
+<span id="Rabazaman">'''Rabazaman'''</span> (''noun'')
+# Revolution.
+
+<span id="Rabanz!anz!b">'''Rabanz!anz!b'''</span> (''noun'')
+# Relationship. ''Mah zambah hab an barzanab rabanz!anz!b b!b barhah'' 
+
+<span id="Rabbah">'''Rabbah'''</span> (''noun'')
+# Rabbi.
+# Robber. (''Gaa RNA '''Rabbahz''' am bananabra!nz!'' - You Necronet employees are fools!)
+
+<span id="Rabb!">'''Rabb!'''</span> (''noun'')
+# Rabbi.
+
+<span id="Rabb!n!zm">'''Rabb!n!zm'''</span> (''noun'')
+# Rabbinism. The collective Rabbinic teachings and traditions.
+
+<span id="Rabrarah">'''Rabrarah'''</span> (''noun'')
+# Library.
+
+<span id="Rabzar">'''Rabzar'''</span> (''noun'')
+# Lobster.
+
+===Rag===
+
+<span id="Ragabazh">'''Ragabazh'''</span> (''noun'')
+# Idler. (ragabash)
+
+<span id="Ragargan">'''Ragargan'''</span> (''preposition'')
+# Regarding.
+
+<span id="Ragg">'''Ragg'''</span> (''noun'')
+# Leg.
+
+<span id="Ragg-garb">'''Ragg-garb'''</span> (''noun'')
+# Pants. ('''''Ragg-garbz''' am bah!'' - Pants are evil!)
+
+<span id="Ragg-hanz">'''Ragg-hanz'''</span> (''noun'')
+# Foot. (leg-hand)
+
+<span id="Ragg-hanz-garb">'''Ragg-hanz-garb'''</span> (''noun'')
+# Shoe.
+
+<span id="Ragh">'''Ragh'''</span> (''adjective'')
+# Correct.
+# Right.
+
+===Rah===
+
+<span id="Rahb">'''Rahb'''</span> (''noun'')
+# Lord.  (British Title)
+
+<span id="Rah nah">'''Rah nah'''</span> (''noun'')
+# Now.
+# Right Now.
+# Immediately.
+# Today.
+
+<span id="Rahz">'''Rahz'''</span> (''verb'')
+# To rush.
+
+<span id="Rahzrrragz-an">'''Rahzrrragz-an'''</span> (''noun'')
+# Resurrection.  ''Zambah G-zaz am '''Rahzrrragz-an'''!''
+
+===Ram===
+
+<span id="Ram">'''Ram'''</span> (''noun'')
+# Ram.
+# Lamb.
+# Rum.
+
+<span id="Ram">'''Ram'''</span> (''verb'')
+# To ram.
+# To attack barricades.
+# Sheep, lamb, or ram, as in the popular zombie nursery rhyme ''Marrah haz hra babbah ram'' (Mary had a little lamb)
+
+<span id="Ramram">'''Ramram'''</span> (''verb'')
+# To demolish.
+
+<span id="Ramramz">'''Ramramz'''</span> (''noun'')
+# Demolition.
+
+<span id="Ramambarh">'''Ramambarh'''</span> (''verb'')
+# To remember.
+
+===Ran===
+
+<span id="Ran">'''Ran'''</span> (''verb'')
+# To go.  '''''Ran''' [http://en.wikipedia.org/wiki/Florida_Gators_basketball Gaazarz]!''
+# To run.
+# To flee. '''''Ran''', harmanz! '''Ran''' nahaarh arh mah zambah brazzarz am ganna barg gaa!''
+
+<span id="Ranz">'''Ranz'''</span> (''verb'')
+# To be in charge of
+# to run
+
+<span id="Ranbagz">'''Ranbagz'''</span> (''noun'')
+# Mail.
+
+<span id="Ranzag">'''Ranzag'''</span> (''noun'')
+# [[Ruin]].
+
+<span id="Ranzag">'''Ranzag'''</span> (''verb'')
+# To ransack.
+
+===Rar===
+
+<span id="Rarazh">'''Rarazh'''</span> (''noun'')
+# Relish. (food)
+
+<span id="Rarn">'''Rarn'''</span> (''verb'')
+# Learn.  (''Harmanz nabar '''rarn'''.'')
+
+===Raz===
+
+<span id="Raz">'''Raz'''</span> (''noun'')
+# West.
+
+<span id="Razagrang">'''Razagrang'''</span> (''noun'')
+# Recycling.
+
+<span id="Raznaza">'''Raznazah'''</span> (''noun'')
+# Difference.  (from Russian ''raznica'')
+
+<span id="Razz">'''Razz'''</span> (''noun'')
+# Tease.
+
+<span id="Razz!a">'''Razz!ah'''</span> (''noun'')
+# Raid.
+
+==Rh==
+<span id="Rh!bz">'''Rh!bz'''</span> (''noun'')
+# Ribs.
+
+<span id="Rh!gh">'''Rh!gh'''</span> (''noun'')
+# Light.
+
+<span id="Rh!mzhab">'''Rh!mzhab'''</span> (''noun'')
+# Rim job
+
+<span id="Rh!n">'''Rh!n'''</span> (''verb'')
+# To win.
+
+<span id="Rh!z!zanz">'''Rh!z!zanz'''</span> (''noun'')
+# Resistance. (ie. ''Ragrabang R!z!zanz!'')
+
+<span id="Rh!zzan">'''Rh!zzan'''</span> (''verb'')
+# To listen.
+
+<span id="Rhabarb">'''Rhabarb'''</span> (''noun'')
+# Rhubarb.
+
+<span id="Rhah">'''Rhah'''</span> (''prounoun'')
+# What.
+
+==Rn==
+
+<span id="RNAh">'''RNAh'''</span> (''noun'')
+# Ribo-nucleic acid.
+
+<span id="Rngrrn">'''Rngrrn'''</span> (''noun'')
+# Penguin.
+
+==Rr==
+
+<span id="Rra!nz">'''Rra!nz'''</span> (''noun'')
+# Ruins.
+
+<span id="Rrahrh">'''Rrahrh'''</span> (''adverb'')
+# Very.  (''Ahm '''rhahrh''' rrhnrrh.'')
+
+<span id="Rrhnrrh">'''Rrhnrrh'''</span> (''adjective'')
+# Lonely.  (''Ahm rhahrh '''rrhnrrh'''.'')
+
+<span id="rRNAh">'''rRNAh'''</span> (''noun'')
+# Ribosomal ribonucleic acid
+
+=Z=
+
+<span id="Z">'''Z'''</span> (''verb'')
+# To see.
+
+<span id="Z-bagz">'''Z-bagz'''</span> (''noun'')
+# Eyes.
+
+<span id="Z-gab">'''Z-gab'''</span> (''verb'')
+# Witness. (See-talk)
+
+==Z!==
+
+<span id="Z!gzag">'''Z!gzag'''</span> (''verb'')
+# To zigzag.
+
+<span id="Z!gma">'''Z!gma'''</span> (''noun'')
+# Sigma. (Greek letter)
+
+<span id="Z!gn">'''Z!gn'''</span> (''noun'')
+# [[Spray can]].
+
+<span id="Z!gn">'''Z!gn'''</span> (''verb'')
+# To [[spraypainting|spraypaint]].
+
+<span id="Z!n">'''Z!n'''</span> (''noun'')
+# Sin.
+# Wrongdoing.
+
+<span id="Z!n">'''Z!n'''</span> (''verb'')
+# To sin.
+
+<span id="Z!nam!n">'''Z!nam!n'''</span> (''noun'')
+# Cinnamon.
+
+<span id="Z!nam!abarn">'''Z!namabarn'''</span> (''noun'')
+# [[Cinema]].
+# Movie Theater.
+
+<span id="Z!ng">'''Z!ng'''</span> (''verb'')
+# To sing.
+# To remark.
+
+<span id="Z!ng!ng">'''Z!ng!ng'''</span> (''noun'')
+# Singing.
+# Music.
+
+<span id="Z!ngz">'''Z!ngz'''</span> (''noun'')
+# Things.
+
+<span id="Z!rh!ng">'''Z!rh!ng'''</span> (''noun'')
+# Ceiling.
+
+==Za==
+
+===Za-===
+
+<span id="Za-">'''Za-'''</span> (''prefix'')
+# Possessive prefix.
+
+===Za!===
+
+<span id="Za!b!n">'''Za!b!n'''</span> (''adverb'')
+# Saving.
+# Except.
+
+===Zaa===
+
+<span id="Zaa">'''Zaa'''</span> (''preposition'')
+# To. (directional)  ''Mah Barhah brangz zah zambahz '''zaa''' zah bazaar.''
+
+<span id="Zaagarh">'''Zaagarh'''</span> (''noun'')
+# Seeker.
+
+<span id="Zaan">'''Zaan'''</span> (''adverb'')
+# Soon.
+
+<span id="Zaarh">'''Zaarh'''</span> (''noun'')
+# Soul.  (''na ganna bang-bang mah '''Zaarh''''' - 'My soul can't be destroyed')
+
+===Zab===
+
+<span id="Zabab">'''Zabab'''</span> (''noun'')
+# Suburb
+
+<span id="Zabra">'''Zabra'''</span> (''noun'')
+# Zebra
+
+===Zag===
+<span id="Zagh">'''Zagh'''</span> (''adjective'')
+# Such
+
+<span id="Zagzaz">'''Zagzaz'''</span> (''noun'')
+# Success.
+
+<span id="Zagzazbah">'''Zagzazbah'''</span> (''adjective'')
+# Successful.
+
+===Zah===
+
+<span id="Zah">'''Zah'''</span> (''article'')
+# The.  (''Hammarh '''zah''' barragazh!'')
+# That.
+
+<span id="Zah">'''Zah'''</span> (''noun'')
+# South.
+
+<span id="Zahah">'''Zahah'''</span> (''interjection'')
+# Uh-huh.
+
+<span id="Zahmarrah">'''Zahmarrah'''</span> (''noun'')
+# Tomorrow.
+
+<span id="Zahmhaarh">'''Zahmhaarh'''</span> (''adverb'')
+# Somewhere.
+
+<span id="Zahnz">'''Zahnz'''</span> (''verb'')
+# To dance.
+
+<span id="Zahnzbarn">'''Zahnzbarn'''</span> (''noun'')
+# [[Club]]. (dance-building) 
+
+<span id="Zahnz!n">'''Zahnz!n'''</span> (''adjective'')
+# Dancing.
+
+<span id="Zahrh">'''Zahrh'''</span> (''noun'')
+# Tour.
+
+<span id="Zahrhbarn">'''Zahrhbarn'''</span> (''noun'')
+# [[Hotel]]. (tour-building)
+# Motel.
+
+<span id="Zahz">'''Zahz'''</span> (''verb'')
+# To say.  (''Zambah '''zahz''' nah.'')
+
+<span id="Zahzgaarh">'''Zahzgaarh'''</span> (''adverb'')
+# There.
+
+===Zam===
+
+<span id="Zam">'''Zam'''</span> (''pronoun'')
+# Them.  (''Grab '''zam''', anh brang zam haarh!'')
+# They.
+# It.
+
+<span id="Zam">'''Zam'''</span> (''noun'')
+# Zombie.
+
+<span id="Zamarrah">'''Zamarrah'''</span> (''noun'')
+# Tomorrow.
+
+<span id="ZaMarzan">'''ZaMarzan'''</span> (''noun'')
+# Maltonite.
+
+<span id="Zambarg!">'''Zambarg!'''</span> (''noun'')
+# Government of zombies.
+
+<span id="Zambah-bazhann">'''Zambah-bazhann'''</span> (''adjective'')
+# Racist. (zombie-bashing)
+
+<span id="Zambrara">'''Zambrara'''</span> (''noun'')
+# Hat.  (sombrero)
+
+<span id="Zamgamz">'''Zamgamz'''</span> (''adverb'')
+# Sometimes.
+
+<span id="Zamgrh">'''Zamgrh'''</span>
+# kiZombie. (may refer to Death Rattle linguistics in general)
+
+<span id="Zamha!n">'''Zamha!n'''</span>
+# Samhain.
+
+<span id="Zamm">'''Zamm'''</span> (''adjective'')
+# Some.
+
+<span id="Zamrhm">'''Zamrhm'''</span> (''noun'')
+# Poetry.
+
+===Zan===
+
+<span id="Zan">'''Zan'''</span> (''noun'')
+# Sun.
+# Son.
+
+<span id="Zanraaz">'''Zanraaz'''</span> (''noun'')
+# Sunrise.
+# Dawn.
+
+<span id="Zanzat">'''Zanzat'''</span> (''noun'')
+# Sunset.
+
+<span id="Zanzhan">'''Zanzhan'''</span> (''noun'')
+# Sunshine.
+
+<span id="Zang">'''Zang'''</span> (''noun'')
+# Song.
+
+<span id="Zangz">'''Zangz'''</span> (''interjection'')
+# Thanks.
+
+<span id="Zangrh!ah">'''Zangrh!ah'''</span> (''noun'')
+# Sangria.
+
+===Zar===
+
+<span id="Zarang">'''Zarang'''</span> (''verb'')
+# To sort.  '''''Zarang''' Zambrara -- Sorting Hat.''
+
+<span id="Zarbraz">'''Zarbraz'''</span> (''verb'')
+# To surprise.
+# To [[Parachuting|parachute]].
+
+<span id="Zargar">'''Zargar'''</span> (''noun'')
+# Zerger.
+
+<span id="Zarman">'''Zarman'''</span> (''noun'')
+# Sermon.
+
+<span id="Zarrah">'''Zarrah'''</span> (''noun'')
+# Sorry.
+
+<span id="Zarzarah">'''Zarzarah'''</span> (''noun'')
+# Philosopher.
+# Sorcerer.
+
+===Zaz===
+
+<span id="Zazzab">'''Zazzab'''</span> (''interjection'')
+# What's up?
+
+<span id="Zazzahz">'''Zazzahz'''</span> (''noun'')
+# Sisters.
+
+<span id="Zazzazh">'''Zazzazh'''</span> (''noun'')
+# Sausage.
+# Male reproductive organ.
+# Intestines.
+
+==Zb==
+
+<span id="Zbaan">'''Zbaan'''</span> (''noun'')
+# Spoon.
+
+<span id="Zbah">'''Zbah'''</span> (''noun'')
+# Spy.
+
+<span id="Zbam">'''Zbam'''</span> (''noun'')
+# Spam.
+
+<span id="Zbazhah">'''Zbazhah'''</span> (''adjective'')
+# Special.
+
+<span id="Zbazhaha">'''Zbazhaha'''</span> (''adverb'')
+# Especially.
+
+==Zg==
+
+<span id="Zg!n">'''Zg!n'''</span> (''noun'')
+# Skin.
+# Fleece.
+
+<span id="Zg!zz">'''Zg!zz'''</span> (''noun'')
+# Skills.
+
+<span id="Zgaarah">'''Zgaarah'''</span> (''adjective'')
+# Scary.
+
+<span id="Zgaarh">'''Zgaarh'''</span> (''noun'')
+# Place.
+
+<span id="Zgabzah">'''Zgabzah'''</span> (''noun'')
+# Sculpture.
+# [[Decorations|Decoration]].
+# Monument.
+
+<span id="Zgabzahbarn">'''Zgabzahbarn'''</span> (''noun'')
+# [[Museum]]. (Sculpture-Building)
+
+<span id="Zgr!bh">'''Zgrh!bh'''</span> (''noun'')
+# Script.
+
+<span id="Zgr!h">'''Zgrh!h'''</span> (''noun'')
+# Squid.
+
+<span id="Zgraarh">'''Zgraarh'''</span> (''noun'')
+# Scroll.
+
+<span id="Zgrabga">'''Zgrabga'''</span> (''verb'')
+# To write.
+
+==Zh==
+
+<span id="Zh!m Baam">'''Zh!m Baam'''</span> (''noun'')
+# Bourbon. (Jim Beam)
+
+<span id="Zh!n">'''Zh!n'''</span> (''noun'')
+# Shin.
+
+<span id="Zh!na">'''Zh!na'''</span> (''noun'')
+# Dish.
+# Ceramics.
+# China.
+
+<span id="Zh!zh-gabab">'''Zh!zh-gabab'''</span> (''noun'')
+# Shish-kebab.
+
+<span id="Zhaag">'''Zhaag'''</span> (''noun'')
+# Shade. (''am hangan '''Zhaag''''' - 'The Shade looms')
+
+<span id="Zhaag">'''Zhaag'''</span> (''verb'')
+# To shake.
+
+<span id="Zhaar">'''Zhaar'''</span> (''verb'')
+# To share.
+
+<span id="Zhaarzh">'''Zhaarzh'''</span> (''noun'')
+# Church. (Group, not building.)
+
+<span id="Zhaarzhman">'''Zhaarzhman'''</span> (''noun'')
+# Clergyman.
+# Saint.
+
+<span id="Zhaaz">'''Zhaaz'''</span> (''verb'')
+# To show.
+
+<span id="Zhabbang">'''Zhabbang'''</span> (''noun'')
+# [[Shopping]].
+
+<span id="Zhabbang">'''Zhabbang'''</span> (''verb'')
+# Assault on a mall.
+
+<span id="Zhabz">'''Zhabz'''</span> (''noun'')
+# Ship.
+
+<span id="Zhag">'''Zhag'''</span> (''noun'')
+# Hair.
+
+<span id="Zhag">'''Zhag'''</span> (''verb'')
+# To have sex.
+
+<span id="Zhaman">'''Zhaman'''</span> (''noun'')
+# Shaman.
+
+<span id="Zhaman!zm">'''Zhaman!zm'''</span> (''noun'')
+# Shamanism.
+
+<span id="Zhamb">'''Zhamb'''</span> (''verb'')
+# To jump.
+
+<span id="Zhan">'''Zhan'''</span> (''verb'')
+# To shine.
+
+<span id="Zhangha!">'''Zhangha!'''</span> (''verb'')
+# To shanghai.
+# To press gang.
+# To kidnap.
+
+<span id="Zhangha!!ng">'''Zhangha!!ng'''</span> (''noun'')
+# Shanghaiing.
+# Kidnapping.
+# Usurping.
+
+<span id="Zhanna">'''Zhanna'''</span> (''adjective'')
+# Shiny.
+# Bright.
+
+<span id="Zhanra">'''Zhanra'''</span> (''adverb'')
+# Gently.
+
+<span id="Zhanz">'''Zhanz'''</span> (''noun'')
+# Chance. (''Hhan mah '''Zhanz''' haz manna bang-bangz'' - 'when Chance bludgeons me greatly')
+
+<span id="Zharam">'''Zharam'''</span> (''noun'')
+# Serum.
+
+<span id="Zharazahra">'''Zharazahra'''</span> (''noun'')
+# Territory.
+
+<span id="Zhazna-gab">'''Zhazna-gab'''</span> (''adverb'')
+# Really. (from Russian ''chestno'', 'honestly' and ''gab''-- 'to speak honestly')
+
+==Zm==
+
+<span id="Zmag">'''Zmag'''</span> (''verb'')
+# To smoke. (''Mah zambah am ganna '''zmag''' zamm mararana.'' - I am going to smoke some marijuana.)
+
+<span id="Zmagma">'''Zmagma'''</span> (''noun'')
+# Smegma.
+
+<span id="Zmargazbarg">'''Zmargazbarg'''</span> (''noun'')
+# Smorgasbord.
+
+<span id="Zmarm">'''Zmarm'''</span> (''noun'')
+# Smarm.
+
+<span id="Zmazh">'''Zmazh'''</span> (''verb'')
+# To smash.
+
+==Zn==
+
+<span id="Znaagah">'''Znaagah'''</span> (''adjective'')
+# Sneaky.
+
+<span id="Znag">'''Znag'''</span> (''noun'')
+# Snow. (from Russian ''sneg'')
+# Snag.
+
+<span id="Znah">'''Znah'''</span> (''noun'')
+# Snow.
+
+<span id="znRNA">'''znRNA'''</span> (''noun'')
+# Small nuclear ribonucleic acid.
+
+==Zz==
+
+<span id="Zzzz">'''Zzzz'''</span> (''verb'')
+# To sleep.
+# To sway.
+
+<span id="Zzzzargh">'''Zzzzargh'''</span> (''noun'')
+# Nightmare.
+
+<span id="Zzzzbarn">'''Zzzzbarn'''</span> (''noun'')
+# [[Dormitory]].
+
+<span id="Zzzzhhhhhhh">'''Zzzzhhhh'''</span> (''verb'')
+# Quiet.  Used in the imperative, like "Shhhh!!!!"
+
+<span id="Zzzz-gab">'''Zzzz-gab'''</span> (''noun'')
+# Dream.
+
+=Proper Nouns=
+==Names==
+
+<span id="Abraham, Abram">'''Abraham, Abram'''</span>
+# [http://en.wikipedia.org/wiki/Abraham Founding patriarch of the Israelites]
+
+<span id="Abba">'''Abba'''</span>
+# The musical group Abba.
+
+<span id="Abzarb zaAmharmanz">'''Abzarb zaAmharmanz'''</span>
+# Elixir of Life.
+
+<span id="Ahab">'''Ahab'''</span>
+# Captain of the Pequod.
+
+<span id="Am!r! Bananaman">'''Am!r! Bananaman'''</span>
+# Emily Dickinson.
+
+<span id="Amarrah Ragazzah">'''Amarrah Ragazzah'''</span>
+# Emeril Lagasse.
+
+<span id="Ananz!h">'''Ananz!h'''</span>
+# Anansi, an African trickster god
+
+<span id="Anna">'''Anna'''</span>
+# A female given name.
+
+<span id="ANA-HAARga Baaggrabz Gang">'''ANA-HAARga Baaggrabz Gang'''</span>
+# The [[Quartly Study Group]].
+
+<span id="Anrah Aggazah">'''Anrah Aggazah'''</span>
+# [http://en.wikipedia.org/wiki/Andre_Agassi Andre Agassi].
+
+<span id="Azarh!arh">'''Azarh!arh'''</span>
+# [http://en.wikipedia.org/wiki/Hank_Azaria Hank Azaria].
+
+<span id="Babarh">'''Babarh'''</span>
+# Babar. King of the elephants.
+
+<span id="Baraz Hargan">'''Baraz Hargan'''</span>
+# Heiress to the Hotel Fortunes.
+
+<span id="Barbara">'''Barbara'''</span>
+# Barbara.
+
+<span id="Barbamarz">'''Barbamarz'''</span>
+# Voldemort.
+
+<span id="Barbrah Ahn">'''Barbrah Ahn'''</span>
+# Barbara Ann.
+
+<span id="[[Barhah]]">'''[[Barhah]]'''</span>
+# (roughly) The Glory of Zombification.
+
+<span id="Brahmz">'''Brahmz'''</span>
+# [http://en.wikipedia.org/wiki/Johannes_Brahms Johannes Brahms].
+
+<span id="Bra!nman Znaab">'''Bra!nman Znaab'''</span>
+# Professor Snape.
+
+<span id="Gha!n Aazgan">'''Gha!n Aazgan'''</span>
+# Jane Austen.
+
+<span id="Grab an Barg">'''Grab an Barg'''</span>
+# Gryffindor.
+
+<span id="Graga Mahah">'''Graga Mahah'''</span>
+# Draco Malfoy.
+
+<span id="G-an">'''G-an'''</span>
+# John.
+
+<span id="G-zaz">'''G-zaz'''</span>
+# Jesus.
+
+<span id="Gagarh!n">'''Gagarh!n'''</span>
+# Yuri Gagarin.
+
+<span id="Hab an Bab">'''Hab an Bab'''</span>
+# Hufflepuff.
+
+<span id="Hagarh">'''Hagarh'''</span>
+# Handmaiden of Abraham.
+# Sammy Hagar, rock musician.
+# Hagar the horrible, cartoon viking.
+
+<span id="Haggah-Baggah">'''Haggah-Baggah'''</span>
+# The Hokey-Pokey.
+
+<span id="Hannah-Barbarrah">'''Hannah-Barbarrah'''</span>
+# Hanna-Barbera animation studios.
+
+<span id="Harrah Bahbra!nz">'''Harrah Bahbra!nz'''</span>
+# Harry Potter.
+
+<span id="MG Hammar">'''MG Hammar'''</span>
+# MC Hammer.
+
+<span id="Nagaraz Brahma">'''Nagaraz Brahma'''</span>
+# Nicholas Flamel.
+
+<span id="Rab an Grarh">'''Rab an Grarh'''</span>
+# Ravenclaw.
+
+<span id="Zabarman">'''Zabarman'''</span>
+# Superman.
+
+<span id="Zarz">'''Zarz'''</span>
+# Sears.
+
+<span id="Zarzarahz Gam">'''Zarzarahz Gam'''</span>
+# Philosopher's Stone.
+# Sorcerer's Stone.
+
+<span id="Zgrabbarh">'''Zgrabbarh'''</span>
+# Scrabble.
+
+<span id="Zhaar">'''Zhaar'''</span>
+# Cher.
+
+<span id="Zhaarzh zaRahzrrragz-an">'''Zhaarzh zaRahzrrragz-an'''</span>
+# The [[Church of the Resurrection]].
+
+<span id="Z!zaran">'''Z!zaran'''</span>
+# Slytherin.
+
+==Toponymns==
+
+=== In Malton ===
+''[[Amusing Locations in Malton/Death-rattled|A list of locations that can be death-rattled by zombies]]''
+
+<span id="Arr Arrgam">'''Arr Arrgam'''</span>
+# [[Old Arkham]].
+
+<span id="Bagganbr!hh">'''Bagganbr!hh'''</span>
+# [[Buttonville]].
+
+<span id="Barhabarr">'''Barhabarr'''</span>
+# [[Barrville]].
+
+<span id="Braagzbrhh">'''Braagzbrhh'''</span>
+#  [[Brooksville]].
+
+<span id="Braghmarh / Braghmarr">'''Braghmarh / Braghmarr'''</span>
+#  [[Blackmore]].
+
+<span id="Ghargar Mahh">'''Ghargar Mahh'''</span>
+# [[Caiger Mall]].
+
+<span id="Gargazzb!rdbang">'''Gargazzb!rdbang'''</span>
+# [[Crowbank]].
+
+<span id="Gragg Haagz">'''Gragg Haagz'''</span>
+# [[Grigg Heights]].
+
+<span id="Nah Arrgam">'''Nah Arrgam'''</span>
+# [[New Arkham]].
+
+<span id="R!gh H!hhz">'''R!gh H!hhz'''</span>
+# [[Wyke Hills]].
+
+<span id="Ragaban">'''Ragaban'''</span>
+# [[Yagoton]].
+
+<span id="Raganbang">'''Raganbang'''</span>
+# [[Reganbank]].
+
+<span id="Ragrabang">'''Ragrabang'''</span>
+# [[Ridleybank]].
+
+<span id="Razh Grahzaagh">'''Razh Grahzaagh'''</span>
+# [[West Grayside]].
+
+<span id="Zhaarbang">'''Zhaarbang'''</span>
+# [[Shearbank]].
+
+<span id="Zharh H!hhz">'''Zharh H!hhz'''</span>
+# [[Shore Hills]].
+
+<span id="!zanbah">'''!zanbah'''</span>
+# [[Eastonwood]].
+
+=== Elsewhere ===
+<span id="Amrhga">'''Amrhga'''</span>
+# America.
+
+<span id="Arab!arh">'''Arab!arh'''</span>
+# Arabia.
+
+<span id="Arm!n!arh">'''Arm!n!arh'''</span>
+# Armenia.
+
+<span id="Azz-Grabban">'''Azz-Grabban'''</span>
+# Azkaban.
+
+<span id="Bahamaz">'''Bahamaz'''</span>
+# The Bahamas.
+
+<span id="Barrnaz">'''Barrnaz'''</span>
+# BollnÃ¤s, Sweden.
+
+<span id="Bazra">'''Bazra'''</span>
+# [http://en.wikipedia.org/wiki/Basra Basra, Iraq]
+
+<span id="B!rm!ngham">'''B!rm!ngham'''</span>
+# Birmingham
+
+<span id="Braaghbagh Maangan">'''Braaghbagh Maangan'''</span>
+# Brokeback Mountain.
+
+<span id="Brzg!am">'''Brzg!am'''</span>
+# Belgium.
+
+<span id="Gamb!arh">'''Gamb!arh'''</span>
+# Gambia.
+
+<span id="Ghana">'''Ghana'''</span>
+# Ghana.
+
+<span id="Habana">'''Habana'''</span>
+# Havana.
+
+<span id="M!zar">'''M!zar'''</span>
+# [http://en.wikipedia.org/wiki/Mizar Mizar].
+
+<span id="Nam!b!arh">'''Nam!b!arh'''</span>
+# Namibia.
+
+<span id="Nragara">'''Nragara'''</span>
+# Niagara Falls.
+
+<span id="Zanzabar">'''Zanzabar'''</span>
+# Zanzibar.
+
+==Events==
+<span id="B!g-Bahz">'''B!g-Bahz'''</span>
+# Big Bash.
+
+<span id="Marrh Zahrh">'''Marrh Zahrh'''</span>
+# Mall Tour.
+
+<span id="Ragnaragh">'''Ragnaragh'''</span>
+# Ragnarok.
