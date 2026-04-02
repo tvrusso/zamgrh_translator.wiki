@@ -5,7 +5,7 @@ Some formatting and all wiki links are broken.  To get the original, go to the o
 
 == Intro ==
 
-This page is intended as a practical tool for immediate translations between English and [[zamgrh|<span style='color: #999'>zamgrh</span>]]. To learn the full implications of various words, use the [[Guides:The Zombie Lexicon|<span style='color: #999'>Lexicon</span>]]. For a phrasebook of zombie speech you can use in different places and situations, check out Babble Rabble's [[Babble_Rabble/Babble_Bible|<span style='color: #999'>Babble Bible</span>]
+This page is intended as a practical tool for immediate translations between English and [[zamgrh|<span style='color: #999'>zamgrh</span>]]. To learn the full implications of various words, use the [[Guides:The Zombie Lexicon|<span style='color: #999'>Lexicon</span>]]. For a phrasebook of zombie speech you can use in different places and situations, check out Babble Rabble's Babble_Bible (on the Urban Dead wiki).
 
 '''Zamgrh - Harmangrh gab bag''' habganna haz mannah mannah zambahz gab.  Brang mahr gab, brahzzaz!
 
