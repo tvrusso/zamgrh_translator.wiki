@@ -1,0 +1,649 @@
+== Note ==
+This page shamelessly copied verbatim from [https://wiki.urbandead.com/index.php/Zamgrh] in order to have its source text for use in developing our translator.  It is not original work created by the maintainers of the translator.  Because it is a direct paste of MediaWiki markup into the Github wiki, none of the internal links will work.  Further, since Github wikis don't support the ability to color fields the way MediaWiki does, some of the references to colors in the text will not render as expected.  For the full experience, go to the original wiki.
+
+== Introduction ==
+
+'''[[Zamgrh]]''' is the language spoken by zombies with [[Death Rattle]]. Unlike [[Zombie Speech Translators#First Code .28.22Zombish.22.29 | Zombish]], [[Zombie_Speech_Translators#Second_Code_.28.22Zombese.22.29 | Zombese]], and [[Zombie_Speech_Translators#Third_Code_.28.22Zomban.22.29 | Zomban]], Zamgrh is not a code for representing English sounds-- instead, it is a unique language that can be used to express anything and everything that a zombie wishes to say. As Zamgrh is primarily a spoken language, it uses a completely phonetic orthography. Zamgrh bears strong resemblance to other human creoles. A dictionary can be found here:[[Guides:kiZombie-English Dictionary]]
+
+==Phonology==
+===Phonemes===
+Much like English, Zamgrh consists of a phonetic alphabet in which a letter or combination of letters may take several tones.  Previously it was theorized that there were only 21 distinct phonemes available.  In written language these can be denoted by the following characters: '''z''', '''a''', '''m''', '''g''', '''r''', '''h''', '''n''', '''b''', and '''!''' serving as letters in the English sense, with  '''-''', '''.''', ''',''', '''?''', and '''!''' serving as punctuation.  By combining the basic sounds the modern zombie is able to communicate additional sounds.
+
+The use by zombies of the '''!''' as a glottal stop or "i" sound does require the careful attention of humans to make sure that they're interpreting Zamgrh correctly.  Some zombies have been found to inhale when making the '''!''', making it sound more like an "I" in English would sound.
+
+{| align=right style="border: 1px dotted;"
+| bgcolor="cfcfff" | '''z'''
+| bgcolor="cfcfff" | '''h'''
+| bgcolor="cfcfff" | '''g'''
+| '''b'''
+| bgcolor="cfcfff" | '''r'''
+| '''m'''
+| '''n'''
+| '''!'''
+| '''a'''
+|
+|-
+| bgcolor=#CC99CC | z!
+| bgcolor=#CC99CC | h!
+| bgcolor=#CC99CC | g!
+| bgcolor=#CC99CC | b!
+| bgcolor=#CC99CC | r!
+| bgcolor=#CC99CC | m!
+| bgcolor=#CC99CC | n!
+| bgcolor=#CC99CC | !!
+| bgcolor=#CC99CC | !
+| '''!'''
+|-
+| bgcolor=#CC99CC | za
+| bgcolor=#CC99CC | ha
+| bgcolor=#CC99CC | ga
+| bgcolor=#CC99CC | ba
+| bgcolor=#CC99CC | ra
+| bgcolor=#CC99CC | ma
+| bgcolor=#CC99CC | na
+| bgcolor=#CC99CC | !a
+| bgcolor=#CC99CC | a
+| '''a'''
+|-
+| zn
+| hn
+| gn
+| bn
+| rn
+| mn
+| n
+| !n
+| an
+| '''n'''
+|-
+| zm
+| hm
+| gm
+| bm
+| rm
+| m
+| nm
+| !m
+| am
+| '''m'''
+|-
+| zr
+| hr
+| gr
+| br
+| r
+| mr
+| nr
+| bgcolor=#CC99CC | !r
+| bgcolor=#CC99CC | ar
+| '''r'''
+|-
+| zb
+| hb
+| gb
+| b
+| rb
+| mb
+| nb
+| !b
+| ab
+| '''b'''
+|-
+| zg
+| hg
+| g
+| bg
+| rg
+| mg
+| ng
+| !g
+| ag
+| '''g'''
+|-
+| bgocolor=#CC99CC | zh
+| h
+| gh
+| bh
+| bgcolor=#CC99CC | rh
+| mh
+| nh
+| bgcolor=#CC99CC | !h
+| bgcolor=#CC99CC | ah
+| '''h'''
+|-
+| z
+| hz
+| gz
+| bz
+| rz
+| mz
+| nz
+| !z
+| az
+| '''z'''
+|}
+
+The following is a basic chart of ''possible'' sound combinations that a zombie might use when forming words.  The yellow and blue colored squares offer additional meaning as "replacement letters" that zombies use to replace survivor sounds that they cannot pronounce.  This chart is by no means complete.  It does not take into account the other sound combinations that can be made such as "hra" or "ahz".
+
+===Phonological constraints===
+
+1.  A vowel may never be pronounced in isolation.  Any isolated vowel will have the sound "hr" prefixed.  Most zombies seem to add an "h" after vowels, if they're trying to be clear to ''harmanz'' -- er --- humans.
+
+:e.g.:  a zambah --> hra zambah
+
+2.  Words ending in "r" will have "h" suffixed.
+
+:e.g.:  Gahgar Marr --> Gahgarh Marrh
+
+3.  "Clicks" or the English punctuation characters may never be uttered in isolation, and are always preceded by a consonant, vowel, or other click.
+
+===Trans-phonation Chart===
+{| align=right style="border: 1px dotted;"
+| bgcolor="cfcfff" | 
+| bgcolor="cfcfff" | '''p'''
+| bgcolor="cfcfff" | '''b'''
+| bgcolor="cfcfff" | '''t'''
+| bgcolor="cfcfff" | '''d'''
+| bgcolor="cfcfff" | '''tʃ'''
+| bgcolor="cfcfff" | '''dʒ'''
+| bgcolor="cfcfff" | '''k'''
+| bgcolor="cfcfff" | '''g'''
+| bgcolor="cfcfff" | '''f'''
+| bgcolor="cfcfff" | '''v'''
+| bgcolor="cfcfff" | '''θ'''
+| bgcolor="cfcfff" | '''ð'''
+| bgcolor="cfcfff" | '''s'''
+| bgcolor="cfcfff" | '''z'''
+| bgcolor="cfcfff" | '''ʃ'''
+| bgcolor="cfcfff" | '''ʒ'''
+| bgcolor="cfcfff" | '''h'''
+| bgcolor="cfcfff" | '''m'''
+| bgcolor="cfcfff" | '''n'''
+| bgcolor="cfcfff" | '''ŋ'''
+| bgcolor="cfcfff" | '''l'''
+| bgcolor="cfcfff" | '''r'''
+| bgcolor="cfcfff" | '''w'''
+| bgcolor="cfcfff" | '''j'''
+| bgcolor="cfcfff" | 
+|-
+| '''n'''
+| 
+| 
+| 
+| 
+| 
+| 
+|
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+|
+| 
+| 
+| 
+| x
+| x
+| 
+| 
+| 
+| 
+| '''n'''
+|-
+| '''m'''
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC |
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | x
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| '''m'''
+|-
+| '''r'''
+| 
+| 
+| 
+| 
+| 
+| 
+|
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+|
+| 
+| 
+| 
+| 
+| 
+| x
+| x
+| 
+| 
+| '''r'''
+|-
+| '''b'''
+| bgcolor=#CC99CC | x
+| bgcolor=#CC99CC | x
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | x
+| bgcolor=#CC99CC | x
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | x
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| '''b'''
+|-
+| '''g'''
+| 
+| 
+| (x)
+| x
+| 
+| 
+| x
+| x
+| 
+| 
+| x
+| x
+| 
+| 
+|
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+|
+| 
+| '''g'''
+|-
+| '''h'''
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | x
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | x
+| bgcolor=#CC99CC | x
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| '''h'''
+|-
+| '''z'''
+| 
+| 
+| (x)
+| 
+| x
+| x
+|
+| 
+| 
+| 
+| 
+| 
+| x
+| x
+| x
+| x
+| 
+| 
+| 
+| 
+| 
+| 
+|
+| 
+| '''z'''
+|-
+| '''a'''
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | 
+| bgcolor=#CC99CC | x
+| bgcolor=#CC99CC | x
+| '''a'''
+|-
+| bgcolor="cfcfff" | 
+| bgcolor="cfcfff" | '''p'''
+| bgcolor="cfcfff" | '''b'''
+| bgcolor="cfcfff" | '''t'''
+| bgcolor="cfcfff" | '''d'''
+| bgcolor="cfcfff" | '''tʃ'''
+| bgcolor="cfcfff" | '''dʒ'''
+| bgcolor="cfcfff" | '''k'''
+| bgcolor="cfcfff" | '''g'''
+| bgcolor="cfcfff" | '''f'''
+| bgcolor="cfcfff" | '''v'''
+| bgcolor="cfcfff" | '''θ'''
+| bgcolor="cfcfff" | '''ð'''
+| bgcolor="cfcfff" | '''s'''
+| bgcolor="cfcfff" | '''z'''
+| bgcolor="cfcfff" | '''ʃ'''
+| bgcolor="cfcfff" | '''ʒ'''
+| bgcolor="cfcfff" | '''h'''
+| bgcolor="cfcfff" | '''m'''
+| bgcolor="cfcfff" | '''n'''
+| bgcolor="cfcfff" | '''ŋ'''
+| bgcolor="cfcfff" | '''l'''
+| bgcolor="cfcfff" | '''r'''
+| bgcolor="cfcfff" | '''w'''
+| bgcolor="cfcfff" | '''j'''
+| bgcolor="cfcfff" | 
+|}
+
+Given that most zamgrh is largely an adjustment on American English (AmE) or British English (BrE), field studies have yielded the following chart.  It is hoped that the casual user of the internet in Malton will find this rubric useful in dealing with zombies in Malton.
+Mah zambah brazzarrz habganna zambahz ahn Marzan  mag zah gab hab zam gab ah harmanz, arzah. (''We want zombies in Malton to make this page help them talk to humans, also'').
+
+This table has been formulated using the [[Wikipedia:International Phonetic Alphabet|Internatonal Phonetic Alphabet]].  A careful user will notice that the list occasionally has an "x" in two places, signifying the use of both sounds.  For example; '''dʒ''' shows '''b''' and '''z''' as sounds to be used, thus the Zamgrh usage would be '''bz'''.  
+
+Any questions should be addressed to the [[User Talk:Nome_Chompsgi|Linguistics Department of Oxford]] which has spent specific effort on the Malton Zombie problem.
+
+Recent field work has discovered that the "t" sound of English is sometimes associated to a "g" sound, and sometimes to a "z".  If unsure, use "g".
+
+==Syntax and Morphology==
+
+Zamgrh follows a loose ''Subject''-''Verb''-''Object'' syntax.  Questions can simply be suffixed with a '''?''' or have the verb and subject inverted.  Verbs can be conjugated, however a full lexicon of verbs is not available at this time (see [[Guides:The_Zombie_Lexicon|Zombie Lexicon]] for up-to-date vocabulary).
+
+=== Basic Syntax ===
+
+; Active
+{| class="wikitable"
+ ! SUBJECT !! VERB !! OBJECT !! OTHER
+ |-
+ | Harmanz || am   || haarh. ||
+ |-
+ | Humans || are   || here.  ||
+ |-
+ |}
+
+A more advanced example:
+
+{| class="wikitable"
+ | Mah zambah || barg || bra!nz || haarh.
+ |-
+ | I          || eat  || brains || here.
+ |}
+''Zombies are known to drop helping verbs at times when they can easily be inferred, yielding the following examples:''
+
+{| class="wikitable"
+ ! SUBJECT !! VERB !! OBJECT !! OTHER
+ |-
+ | Harmanz || am   || haarh. ||
+ |-
+ | Humans  || are  || here. ||
+ |}
+  
+A more advanced example:
+
+{| class="wikitable"
+ | Mah zambah || barg || bra!nz || haarh.
+ |-
+ | I          || eat  || brains || here.
+ |}
+
+=== Adjectives ===
+
+Adjectives precede the nouns that they modify.
+
+{| class="wikitable"
+ | Mah zambah || am || haarh.
+ |-
+ | I          || am  || here.
+ |}
+
+Nouns can also be used to modify other nouns while being modified by the first-person possessive.  This is a more complex example:
+
+{| class="wikitable"
+ | Mah rabah || grabz || mah manbagz.
+ |-
+ | My  lover || grabs || my testicles.
+ |}
+
+===Proper Nouns===
+Zombies may choose to address each other or survivors by name. Often a zombie will state a translation of his name in the "Real Name" field of his profile, but otherwise, the speaker must be creative, remember to capitalize, and try to match the letter of the English name with whatever is most similar.
+
+  Bab, am  gaa habbah abah  zah namrh ah Bh!rh!b?
+  Bob, are you happy  about the death of Philip?
+
+===Questions===
+A present tense verb can be conjugated into a question by adding the '''?''' to the end of a sentence or by inverting the verb and subject.
+
+       Zah bang bang man ganna harm    mah zambah?
+  Will the Zombie Hunter       attack  me?
+
+===Negative===
+Verbs can hold opposite meaning when the word '''nah''' is used between the subject and verb.
+
+  Mah zambah nah     harm brazzarz.
+  I          do  not hurt friends.
+
+Negative questions can be made to infer additional meaning:
+
+  Harman         nah ganna harm      mah zambah      ?
+         Are you not going to attack me,        human?
+
+===Future===
+Any verb can be conjugated into the future tense by adding the word '''ganna''' infront of the verb.
+
+  Mah zambah ganna gangbang harmanz zammarrar.
+  I          will  rape     humans  tomorrow.
+
+As a question:
+
+       Gaa am ganna gangbang harmanz zammarrar?
+  Will you          rape     humans  tomorrow?
+
+===Nonfuture===
+Zombies have a hard time distinguishing between the past and the present, and the grammar of their language reflects this. Any verb not conjugated in the future tense refers to an action that began some time in the past and which may or may not still be going on at the present time.
+
+  Mah zambah barg      harman bra!nz.
+  I          am eating human  brains
+  I          ate       human  brains.
+
+However, if an action has been completed the auxiliary ''haz'' may be preposed before the verb.
+
+  Mah zambah haz  barg  harman bra!nz.
+  I          have eaten human  brains. 
+
+===Imperative===
+The imperative form of verbs is conjugated by adding '''arz''' as a suffix.  Note that the sentence structure stays the same.  This is different from English where the subject gets transplanted to the end of the sentence.
+
+  Hammarh zah barragazh,  mah zambah brazzarz!
+  Attack  the barricades, my zombie  brothers!
+
+===Advanced Sentence Structure===
+Contrary to popular survivor theory, zombies '''are''' capable of complex thought and communication in their own language.  Here is an example:
+
+  Mah mama hammarh  mah zambah ahn Gagarh Marrh, an  mah zambah gab ah mama, -Mama am an bangbangman  .-
+  My  mom  attacked me         in  Caiger Mall,  and I          told   mom,  "Mom  is a  Zombie Hunter."
+  
+  Mah zambah am nah habbah, an  mah zambah gab, -Graaaagh!-
+  I          am not happy,  and I          say  "Graaaagh!"
+
+This is an emotional zombie saddened by the internal rift of family by the survivor mentality of "kill zombies" where even mothers would attack their own children.
+
+===Lexicon===
+Zamgrh has a [[Guides:kiZombie-English Dictionary|dictionary]] and a [[Guides:The_Zombie_Lexicon|lexicon]].  Both are incomplete at present, but viewed as reliable resources.
+
+===Numbers===
+To help zombies in speech, some linguists have proposed a punctuation based number system.
+
+Zamgrh would thus have a base 5 numbering system:
+
+{| class="wikitable" style="font-family:monospace;"
+|- align="right"
+|.||!||?|| -||,||!.||!!||!?||!-||!,||?.||?!||??||?-||?,|| -.|| -!|| -?|| --|| -,||,.||,!||,?||,-||,,
+|- align="right"
+|0||1||2||3||4||5 ||6 ||7 ||8 ||9 ||10||11||12||13||14||15||16||17||18||19||20||21||22||23||24
+|- align="right"
+|!..||!.!||!.?||!.-||!.,||!!.||!!!||!!?||!!-||!!,||!?.||!?!||!??||!?-||!?,||!-.||!-!||!-?||!--||!-,||!,.||!,!||!,?||!,-||!,,
+|- align="right"
+|25 ||26 ||27 ||28 ||29 ||30 ||31 ||32 ||33 ||34 ||35 ||36 ||37 ||38 ||39 ||40 ||41 ||42 ||43 ||44 ||45 ||46 ||47 ||48 ||49
+|- align="right"
+|?..||?.!||?.?||?.-||?.,||?!.||?!!||?!?||?!-||?!,||??.||??!||???||??-||??,||?-.||?-!||?-?||?--||?-,||?,.||?,!||?,?||?,-||?,,
+|- align="right"
+|50 ||51 ||52 ||53 ||54 ||55 ||56 ||57 ||58 ||59 ||60 ||61 ||62 ||63 ||64 ||65 ||66 ||67 ||68 ||69 ||70 ||71 ||72 ||73 ||74 
+|- align="right"
+| -..|| -.!|| -.?|| -.-|| -.,|| -!.|| -!!|| -!?|| -!-|| -!,|| -?.|| -?!|| -??|| -?-|| -?,|| --.|| --!|| --?|| ---|| --,|| -,.|| -,!|| -,?|| -,-|| -,,
+|- align="right"
+|75 ||76 ||77 ||78 ||79 ||80 ||81 ||82 ||83 ||84 ||85 ||86 ||87 ||88 ||89 ||89 ||91 ||92 ||93 ||94 ||95 ||96 ||97 ||98 ||99 
+|- align="right"
+|,..
+|- align="right"
+|100
+|}
+
+
+Note that due to the base 5 system, 5 is the first number that has two digits, and 25 (5<sup>2</sup>) the first to have three digits. 125 (5<sup>3</sup>) would be the first number to have four digits.
+
+For a truly linguistic zombie an alternative number system could be borrowed from German/spanish:
+1 - A!nzh (eins)
+2 - Zga! (zwei)
+3 - Gra!h (drei)
+4 - Ghabbrah (quatro)
+5 - Z!nga (cinco)
+6 - Zhhhz (sechs)
+7 - Z!mnbn (sieben)
+8 - Ahhgh (acht)
+9 - Na!hn (noin/nine)
+10- Zahn (zehn)
+
+Efforts to spread this knowledge to Zombies has resulting in maulings and mostly death of any linguist crazy enough to give the zombies a lecture.
+
+===Number Prefixes===
+
+In Zamgrh, numbers are never spoken in isolation but always with a prefix.  
+
+====Default Prefix====
+
+The default prefix is [b]
+
+For example:
+
+manz      b?!?    z   hrh
+
+human.PL  NUM.57  be here
+
+'57 humans are here'
+
+
+
+ah   habh b!!.
+
+1.SG have NUM.30
+
+'I am 30 years old'
+
+===Cardinal Directions===
+
+There are four prefixes for each of the cardinal directions:
+N (north), A (south), M (east), Z (west)
+
+
+hambargarz    N!!
+
+human.eat.IMP NORTH.6
+
+'Eat the humans six blocks to the north'
+
+
+barbamarz             A!Z!.
+
+barricade.attack.IMP  SOUTH.1.WEST.5
+
+'Attack the barricades one block south and five blocks west.'
+
+===Kennings===
+As a context-sensitive tongue, Zamgrh has a habit of making use of [[Wikipedia:Kenning|kennings]], or highly-figurative descriptions meant to convey a point in an almost circumlocutory manner - see, for instance, agzbarn (''lit.'' axe-house) for fire station, mrh-banana (''roughly'' life insertion) for syringe, or nabra!nzbarg (''lit.'' no brains eating) for vegetarianism (with the implication of life-culting perhaps rendering this a double-kenning). The use of these kennings lends further weight to the reliance of Zamgrh on context and lateral thinking, making it somewhat of a distinct creole language with a growing lexicon of concepts.
+
+=Corpus=
+
+A corpus of zombie texts can be found at [[Texts]].
+
+=Participants in the Zamgrh Project=
+
+If you're a participant in the Zamgrh Project, please use the following template:
+
+{{tl|zombielinguist}}
+{{zombielinguist}}
+
+We're looking for linguists, field reporters, and other membership to help us understand our undead brothers.
