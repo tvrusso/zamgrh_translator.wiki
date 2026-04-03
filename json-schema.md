@@ -1,7 +1,10 @@
 # Zamgrh Dictionary JSON Schema
 
-This document defines the structure of the Zamgrh dictionary used by the translator.  
-The dictionary is a JSON array of entry objects. Each entry represents a single Zamgrh word and its associated linguistic data.
+This document defines the structure of the Zamgrh dictionary used by
+the translator.
+
+The dictionary is a JSON array of entry objects. Each entry represents
+a single Zamgrh word and its associated linguistic data.
 
 ---
 
@@ -31,8 +34,8 @@ The dictionary is a JSON array of entry objects. Each entry represents a single 
 
 ### `word`
 
-- **Type:** string  
-- **Description:** The Zamgrh word  
+- **Type:** string
+- **Description:** The Zamgrh word
 - **Constraints:**
   - Lowercase recommended
   - Should only use allowed Zamgrh characters: `z a m g r h n b !`
@@ -45,7 +48,7 @@ The dictionary is a JSON array of entry objects. Each entry represents a single 
 
 ### `pos` (Part of Speech)
 
-- **Type:** array of strings  
+- **Type:** array of strings
 - **Allowed values:**
 
 | Value    | Meaning        |
@@ -54,12 +57,15 @@ The dictionary is a JSON array of entry objects. Each entry represents a single 
 | verb     | verb           |
 | adj      | adjective      |
 | adv      | adverb         |
-| interj   | interjection   |
-| aux      | auxiliary verb |
-| pron     | pronoun        |
-| conj     | conjunction    |
 | prep     | preposition    |
+| pron     | pronoun        |
 | det      | determiner     |
+| aux      | auxiliary verb |
+| interj   | interjection   |
+| conj     | conjunction    |
+| phrase   | phrase         |
+| proper_noun| proper noun  |
+| insult   | insult         |
 
 **Example:**
 
@@ -69,8 +75,8 @@ The dictionary is a JSON array of entry objects. Each entry represents a single 
 
 ### `english`
 
-- **Type:** array of objects  
-- **Description:** English meanings of the word  
+- **Type:** array of objects
+- **Description:** English meanings of the word
 
 Each object must contain:
 
@@ -79,7 +85,7 @@ Each object must contain:
       "weight": number
     }
 
-- `gloss`: English translation  
+- `gloss`: English translation
 - `weight`: relative importance (0.0–1.0)
 
 **Example:**
@@ -97,8 +103,8 @@ Each object must contain:
 
 ### `source`
 
-- **Type:** string  
-- **Description:** Indicates the origin and reliability of the entry  
+- **Type:** string
+- **Description:** Indicates the origin and reliability of the entry
 
 **Allowed values:**
 
@@ -125,8 +131,8 @@ Each object must contain:
 
 ### `confidence`
 
-- **Type:** number (0.0–1.0)  
-- **Description:** Confidence in correctness or interpretation  
+- **Type:** number (0.0–1.0)
+- **Description:** Confidence in correctness or interpretation
 
 **Example:**
 
@@ -143,8 +149,8 @@ Provides pronunciation guidance.
       "syllables": ["..."]
     }
 
-- `approx`: English-like approximation  
-- `syllables`: syllable breakdown  
+- `approx`: English-like approximation
+- `syllables`: syllable breakdown
 
 **Example:**
 
@@ -157,7 +163,7 @@ Provides pronunciation guidance.
 
 ### `examples`
 
-- **Type:** array of example objects  
+- **Type:** array of example objects
 
     "examples": [
       {
@@ -203,8 +209,8 @@ Common tone values:
 
 ### `synonyms`
 
-- **Type:** array of strings  
-- Lists equivalent Zamgrh words  
+- **Type:** array of strings
+- Lists equivalent Zamgrh words
 
     "synonyms": ["nam"]
 
@@ -212,8 +218,8 @@ Common tone values:
 
 ### `preferred`
 
-- **Type:** boolean  
-- Indicates preferred word among synonyms  
+- **Type:** boolean
+- Indicates preferred word among synonyms
 
     "preferred": true
 
@@ -221,8 +227,8 @@ Common tone values:
 
 ### `notes`
 
-- **Type:** string  
-- Freeform human-readable notes  
+- **Type:** string
+- Freeform human-readable notes
 
     "notes": "Used primarily in aggressive contexts."
 
@@ -261,18 +267,19 @@ Common tone values:
 
 ## Design Principles
 
-- **Human-readable**: easy to edit collaboratively  
-- **Machine-readable**: strict structure for validation  
-- **Extensible**: supports future features (grammar, phonetics, tone)  
-- **Traceable origins**: `source` enables tracking provenance and reliability  
-- **Weighted meanings**: enables better reverse translation  
+- **Human-readable**: easy to edit collaboratively
+- **Machine-readable**: strict structure for validation
+- **Extensible**: supports future features (grammar, phonetics, tone)
+- **Traceable origins**: `source` enables tracking provenance and reliability
+- **Weighted meanings**: enables better reverse translation
 
 ---
 
 ## Future Extensions (Planned)
 
-- Grammar roles / argument structure  
-- Conjugation or tense hints  
-- Frequency data  
-- Contextual translation rules  
-- Source-aware translation preferences (e.g., prefer `canon` over `observed_variant`)
+- Grammar roles / argument structure
+- Conjugation or tense hints
+- Frequency data
+- Contextual translation rules
+- Source-aware translation preferences (e.g., prefer `canon` over
+  `observed_variant`)
