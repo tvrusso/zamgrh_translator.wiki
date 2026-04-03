@@ -64,10 +64,10 @@ Tasks:
      -   what it expects
      -   what it guarantees
 
-    Add assertions or checks where useful:
+ -   Add assertions or checks where useful:
      -   e.g., no step should introduce invalid tokens
 
-    Ensure steps don’t “fight” each other (no oscillations)
+ -   Ensure steps don’t “fight” each other (no oscillations)
 
 Done when:
 
@@ -83,8 +83,7 @@ Tasks:
       -  more Zamgrh → English cases
       -  include “weird but valid” inputs
 
-    Add regression tests for:
-
+  -  Add regression tests for:
       -  bugs you already fixed (agreement, copula, etc.)
 
     Ensure test output includes full pipeline trace (optional but useful)
