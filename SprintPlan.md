@@ -48,7 +48,7 @@ Tasks:
       -  multiple clauses
       -  chained conjunctions
 
-    Fix any failures uncovered
+ -   Fix any failures uncovered
 
 Done when:
 
