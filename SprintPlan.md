@@ -1,3 +1,6 @@
+Milestone 1 sprint plan
+---
+
 💬 Suggested order
 
  -   Sprint 1 (coverage)
@@ -135,3 +138,132 @@ After these sprints, you’ll have:
 
 
 If you follow this, you’ll come out of Milestone 1 with something that feels rock solid — and that makes everything in later milestones much easier.Milestone 1:
+
+🧱 MILESTONE 2 — Dictionary Normalization & Coverage
+---
+
+🧩 Sprint 1 — Dictionary Audit Expansion
+Goal: Fully understand current dictionary inconsistencies
+
+Tasks:
+- Extend validate_dictionary.py:
+  - Detect duplicate glosses across entries
+  - Detect duplicate Zamgrh forms
+  - Flag inconsistent POS formats (e.g., string vs list)
+- Extend audit_dictionary_vs_tests.py:
+  - Report unused dictionary entries
+  - Report English glosses never exercised in tests
+- Categorize issues:
+  - Structural (schema problems)
+  - Lexical (missing/duplicate words)
+  - POS inconsistencies
+
+Done when:
+- You have a categorized report of all dictionary issues
+- No changes made yet — visibility only
+
+---
+
+🧩 Sprint 2 — Schema Standardization
+Goal: Enforce a single clean dictionary schema
+
+Tasks:
+- Define canonical schema:
+  - "word": string
+  - "pos": list of strings (required)
+  - "english": list of { "gloss": str }
+  - optional: phonetic, usage, confidence
+- Update validate_dictionary.py to enforce:
+  - pos is always a list
+  - english is always a list of dicts
+- Write one-time normalization script:
+  - Convert legacy entries to new format
+- Fix all schema violations
+
+Done when:
+- validate_dictionary.py passes with zero warnings
+- All entries conform to schema
+
+---
+
+🧩 Sprint 3 — Duplicate & Variant Cleanup
+Goal: Remove redundancy and normalize word forms
+
+Tasks:
+- Identify:
+  - plural duplicates (e.g., word vs wordz)
+  - variant spellings
+- Decide normalization rules:
+  - base form stored once
+  - morphology handled in code (not duplicated in data)
+- Remove redundant entries
+- Update normalize_morphology if needed
+
+Done when:
+- No duplicate semantic entries remain
+- Dictionary size reduced without loss of coverage
+
+---
+
+🧩 Sprint 4 — POS & Gloss Consistency
+Goal: Ensure linguistic consistency across entries
+
+Tasks:
+- Audit POS usage:
+  - standardize tags (noun, verb, adj, etc.)
+  - remove inconsistent or unused tags
+- Ensure gloss consistency:
+  - same Zamgrh word → consistent English meaning
+  - avoid conflicting glosses unless intentional
+- Add missing POS where required for pipeline correctness
+
+Done when:
+- POS tags are consistent across all entries
+- No ambiguous or conflicting glosses without intent
+
+---
+
+🧩 Sprint 5 — Test Alignment Pass (Deep)
+Goal: Ensure tests and dictionary are perfectly aligned
+
+Tasks:
+- Re-run audit_dictionary_vs_tests.py
+- For each flagged item:
+  - decide: fix test OR fix dictionary
+- Eliminate:
+  - English tokens with no POS support
+  - dictionary gaps affecting tests
+- Add minimal entries where needed
+
+Done when:
+- Zero audit warnings affecting test correctness
+- All test failures reflect logic, not data issues
+
+---
+
+🧩 Sprint 6 — Contribution Guidelines & Guardrails
+Goal: Prevent future dictionary drift
+
+Tasks:
+- Create DICTIONARY_GUIDELINES.md:
+  - schema rules
+  - POS conventions
+  - how to add new words
+- Add validation checks for:
+  - new entries violating schema
+- (Optional) Add lint-style warnings in validate_dictionary.py
+
+Done when:
+- Clear rules exist for future contributions
+- New inconsistencies are hard to introduce
+
+---
+
+🧠 Milestone 2 Outcome
+
+After these sprints, you will have:
+- A clean, normalized dictionary
+- Consistent POS and gloss structure
+- Strong alignment between tests and data
+- Reduced need for pipeline “patch logic”
+- A system that scales cleanly with new vocabulary
