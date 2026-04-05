@@ -236,6 +236,7 @@ _Generated from dictionary JSON_
 **Meaning:** come
 **Source:** group_standard
 **Confidence:** 0.90
+**Synonyms:** grahm
 **Tone:** neutral, imperative
 **Pronunciation:** gahm
 **Syllables:** gaam
@@ -327,22 +328,6 @@ _Generated from dictionary JSON_
 
 ---
 
-### gonna
-
-**Part of speech:** aux
-
-**Meaning:** going to
-**Source:** group_standard
-**Confidence:** 0.90
-**Tone:** neutral, future
-**Pronunciation:** gon-nah
-**Syllables:** gon-na
-
-**Examples:**
-- *Mah zambah gonna barg bra!nz.* — I am going to eat brains.
-
----
-
 ### grahm
 
 **Part of speech:** verb
@@ -350,6 +335,7 @@ _Generated from dictionary JSON_
 **Meaning:** come
 **Source:** canon
 **Confidence:** 0.90
+**Synonyms:** gaam
 **Tone:** neutral
 **Pronunciation:** gram
 **Syllables:** grahm
@@ -779,22 +765,6 @@ _Generated from dictionary JSON_
 
 **Examples:**
 - *Zambahz zmazh barragahz.* — Zombies smash barricades.
-
----
-
-### zoggar
-
-**Part of speech:** noun
-
-**Meaning:** doctor
-**Source:** group_standard
-**Confidence:** 0.90
-**Tone:** neutral
-**Pronunciation:** doctor
-**Syllables:** zog-gar
-
-**Examples:**
-- *Zoggar azz!z !n hazb!gar.* — Doctor is in the hospital.
 
 ---
 
