@@ -17,8 +17,10 @@ _Generated from dictionary JSON_
 **Part of speech:** aux, verb
 
 **Meaning:** is
+
 **Source:** group_standard
 **Confidence:** 0.90
+
 **Tone:** neutral
 **Pronunciation:** iz
 **Syllables:** !z
@@ -33,8 +35,10 @@ _Generated from dictionary JSON_
 **Part of speech:** pron
 
 **Meaning:** us
+
 **Source:** group_standard
 **Confidence:** 0.90
+
 **Tone:** neutral
 **Pronunciation:** ahz
 **Syllables:** ahz
@@ -49,8 +53,10 @@ _Generated from dictionary JSON_
 **Part of speech:** conj
 
 **Meaning:** and
+
 **Source:** canon
 **Confidence:** 0.90
+
 **Tone:** neutral
 **Pronunciation:** an
 **Syllables:** an
@@ -65,8 +71,10 @@ _Generated from dictionary JSON_
 **Part of speech:** conj
 
 **Meaning:** or
+
 **Source:** canon
 **Confidence:** 0.90
+
 **Tone:** neutral
 **Pronunciation:** are
 **Syllables:** arh
@@ -89,8 +97,10 @@ _Generated from dictionary JSON_
 **Part of speech:** adj, interj
 
 **Meaning:** bad
+
 **Source:** group_standard
 **Confidence:** 0.90
+
 **Tone:** aggressive
 **Pronunciation:** bah
 **Syllables:** bah
@@ -105,8 +115,10 @@ _Generated from dictionary JSON_
 **Part of speech:** verb, noun
 
 **Meaning:** shoot, gunshot
+
 **Source:** group_standard
 **Confidence:** 0.90
+
 **Tone:** violent
 **Pronunciation:** bang
 **Syllables:** bang
@@ -121,8 +133,10 @@ _Generated from dictionary JSON_
 **Part of speech:** noun
 
 **Meaning:** headhunter
+
 **Source:** group_standard
 **Confidence:** 0.80
+
 **Tone:** hostile
 **Pronunciation:** headhunter
 **Syllables:** bang-bang-man
@@ -137,9 +151,12 @@ _Generated from dictionary JSON_
 **Part of speech:** verb
 
 **Meaning:** eat, devour
+
 **Source:** group_standard
 **Confidence:** 0.85
+
 **Synonyms:** nam
+
 **Tone:** aggressive
 **Pronunciation:** barg
 **Syllables:** barg
@@ -154,8 +171,10 @@ _Generated from dictionary JSON_
 **Part of speech:** noun
 
 **Meaning:** barricade
+
 **Source:** group_standard
 **Confidence:** 0.90
+
 **Tone:** neutral
 **Pronunciation:** barricade
 **Syllables:** bar-ra-gah
@@ -170,8 +189,10 @@ _Generated from dictionary JSON_
 **Part of speech:** noun
 
 **Meaning:** brain
+
 **Source:** canon
 **Confidence:** 1.00
+
 **Tone:** neutral, hungry
 **Pronunciation:** brain
 **Syllables:** bra!n
@@ -186,8 +207,10 @@ _Generated from dictionary JSON_
 **Part of speech:** noun
 
 **Meaning:** brains
+
 **Source:** canon
 **Confidence:** 1.00
+
 **Tone:** aggressive, hungry
 **Pronunciation:** brains
 **Syllables:** bra!nz
@@ -202,8 +225,10 @@ _Generated from dictionary JSON_
 **Part of speech:** verb
 
 **Meaning:** give
+
 **Source:** group_standard
 **Confidence:** 0.90
+
 **Tone:** command
 **Pronunciation:** give
 **Syllables:** g!b
@@ -218,8 +243,10 @@ _Generated from dictionary JSON_
 **Part of speech:** pron
 
 **Meaning:** you
+
 **Source:** group_standard
 **Confidence:** 0.90
+
 **Tone:** neutral
 **Pronunciation:** you
 **Syllables:** gaa
@@ -234,9 +261,12 @@ _Generated from dictionary JSON_
 **Part of speech:** verb
 
 **Meaning:** come
+
 **Source:** group_standard
 **Confidence:** 0.90
+
 **Synonyms:** grahm
+
 **Tone:** neutral, imperative
 **Pronunciation:** gahm
 **Syllables:** gaam
@@ -251,8 +281,10 @@ _Generated from dictionary JSON_
 **Part of speech:** verb
 
 **Meaning:** speak, gab
+
 **Source:** group_standard
 **Confidence:** 0.90
+
 **Tone:** neutral, informal
 **Pronunciation:** gab
 **Syllables:** gab
@@ -268,8 +300,10 @@ _Generated from dictionary JSON_
 **Part of speech:** pron
 
 **Meaning:** you
+
 **Source:** group_standard
 **Confidence:** 0.90
+
 **Tone:** neutral
 **Pronunciation:** gah
 **Syllables:** gah
@@ -284,8 +318,10 @@ _Generated from dictionary JSON_
 **Part of speech:** aux, noun
 
 **Meaning:** will, can, gun
+
 **Source:** group_standard
 **Confidence:** 0.90
+
 **Tone:** neutral
 **Pronunciation:** gan
 **Syllables:** gan
@@ -301,8 +337,10 @@ _Generated from dictionary JSON_
 **Part of speech:** noun
 
 **Meaning:** group, gang
+
 **Source:** group_standard
 **Confidence:** 0.90
+
 **Tone:** neutral
 **Pronunciation:** gang
 **Syllables:** gang
@@ -317,8 +355,10 @@ _Generated from dictionary JSON_
 **Part of speech:** aux
 
 **Meaning:** going to, will
+
 **Source:** canon
 **Confidence:** 0.90
+
 **Tone:** neutral
 **Pronunciation:** gonna
 **Syllables:** gan-na
@@ -333,9 +373,12 @@ _Generated from dictionary JSON_
 **Part of speech:** verb
 
 **Meaning:** come
+
 **Source:** canon
 **Confidence:** 0.90
+
 **Synonyms:** gaam
+
 **Tone:** neutral
 **Pronunciation:** gram
 **Syllables:** grahm
@@ -350,8 +393,10 @@ _Generated from dictionary JSON_
 **Part of speech:** adv
 
 **Meaning:** here
+
 **Source:** canon
 **Confidence:** 0.90
+
 **Tone:** neutral
 **Pronunciation:** har
 **Syllables:** haarh
@@ -366,8 +411,10 @@ _Generated from dictionary JSON_
 **Part of speech:** verb, aux
 
 **Meaning:** help, have
+
 **Source:** group_standard
 **Confidence:** 0.90
+
 **Tone:** neutral
 **Pronunciation:** hab
 **Syllables:** hab
@@ -383,8 +430,10 @@ _Generated from dictionary JSON_
 **Part of speech:** adj
 
 **Meaning:** happy
+
 **Source:** group_standard
 **Confidence:** 0.85
+
 **Tone:** positive
 **Pronunciation:** happy
 **Syllables:** hab-bah
@@ -399,8 +448,10 @@ _Generated from dictionary JSON_
 **Part of speech:** noun
 
 **Meaning:** human
+
 **Source:** canon
 **Confidence:** 0.95
+
 **Tone:** neutral, predatory
 **Pronunciation:** human
 **Syllables:** har-man
@@ -415,8 +466,10 @@ _Generated from dictionary JSON_
 **Part of speech:** interj
 
 **Meaning:** hello
+
 **Source:** group_standard
 **Confidence:** 0.90
+
 **Tone:** neutral, greeting
 **Pronunciation:** har-rah
 **Syllables:** har-rah
@@ -431,8 +484,10 @@ _Generated from dictionary JSON_
 **Part of speech:** aux, verb
 
 **Meaning:** have, has
+
 **Source:** canon
 **Confidence:** 0.90
+
 **Tone:** neutral
 **Pronunciation:** has
 **Syllables:** haz
@@ -447,8 +502,10 @@ _Generated from dictionary JSON_
 **Part of speech:** prep
 
 **Meaning:** with
+
 **Source:** group_standard
 **Confidence:** 0.90
+
 **Tone:** neutral
 **Pronunciation:** miz
 **Syllables:** m!z
@@ -463,8 +520,10 @@ _Generated from dictionary JSON_
 **Part of speech:** pron
 
 **Meaning:** we, us
+
 **Source:** canon
 **Confidence:** 0.95
+
 **Tone:** neutral
 **Pronunciation:** we
 **Syllables:** ma
@@ -479,8 +538,10 @@ _Generated from dictionary JSON_
 **Part of speech:** verb
 
 **Meaning:** make
+
 **Source:** group_standard
 **Confidence:** 0.85
+
 **Tone:** neutral
 **Pronunciation:** make
 **Syllables:** ma!g
@@ -495,8 +556,10 @@ _Generated from dictionary JSON_
 **Part of speech:** pron, det
 
 **Meaning:** I, me, my
+
 **Source:** canon
 **Confidence:** 1.00
+
 **Tone:** neutral
 **Pronunciation:** my
 **Syllables:** mah
@@ -511,8 +574,10 @@ _Generated from dictionary JSON_
 **Part of speech:** aux
 
 **Meaning:** must
+
 **Source:** group_standard
 **Confidence:** 0.90
+
 **Tone:** urgent
 **Pronunciation:** must
 **Syllables:** maz
@@ -527,8 +592,10 @@ _Generated from dictionary JSON_
 **Part of speech:** adj, interj
 
 **Meaning:** nice
+
 **Source:** group_standard
 **Confidence:** 0.90
+
 **Tone:** positive, informal
 **Pronunciation:** nize
 **Syllables:** n!z
@@ -544,8 +611,10 @@ _Generated from dictionary JSON_
 **Part of speech:** adv, aux, interj
 
 **Meaning:** not, no
+
 **Source:** canon
 **Confidence:** 1.00
+
 **Tone:** neutral, refusal
 **Pronunciation:** nah
 **Syllables:** nah
@@ -561,8 +630,10 @@ _Generated from dictionary JSON_
 **Part of speech:** adj
 
 **Meaning:** away, not here
+
 **Source:** canon
 **Confidence:** 0.90
+
 **Tone:** neutral
 **Pronunciation:** nahhar
 **Syllables:** nah-haarh
@@ -577,10 +648,14 @@ _Generated from dictionary JSON_
 **Part of speech:** noun, verb
 
 **Meaning:** eat, food
+
 **Source:** group_standard
 **Confidence:** 0.90
+
 **Synonyms:** barg
+
 **Preferred:** yes
+
 **Tone:** neutral
 **Pronunciation:** nom
 **Syllables:** nam
@@ -595,8 +670,10 @@ _Generated from dictionary JSON_
 **Part of speech:** noun
 
 **Meaning:** nurse
+
 **Source:** group_standard
 **Confidence:** 0.90
+
 **Tone:** neutral
 **Pronunciation:** nurse
 **Syllables:** narz
@@ -611,8 +688,10 @@ _Generated from dictionary JSON_
 **Part of speech:** noun
 
 **Meaning:** room, place
+
 **Source:** group_standard
 **Confidence:** 0.90
+
 **Tone:** neutral
 **Pronunciation:** room
 **Syllables:** raam
@@ -627,8 +706,10 @@ _Generated from dictionary JSON_
 **Part of speech:** verb
 
 **Meaning:** go, run
+
 **Source:** canon
 **Confidence:** 0.90
+
 **Tone:** neutral
 **Pronunciation:** run
 **Syllables:** ran
@@ -643,8 +724,10 @@ _Generated from dictionary JSON_
 **Part of speech:** verb
 
 **Meaning:** report
+
 **Source:** group_standard
 **Confidence:** 0.80
+
 **Tone:** neutral
 **Pronunciation:** report
 **Syllables:** raz-barh
@@ -659,9 +742,12 @@ _Generated from dictionary JSON_
 **Part of speech:** det
 
 **Meaning:** the
+
 **Source:** group_standard
 **Confidence:** 0.90
+
 **Synonyms:** zah
+
 **Tone:** neutral
 **Pronunciation:** zah
 **Syllables:** za
@@ -676,8 +762,10 @@ _Generated from dictionary JSON_
 **Part of speech:** prep
 
 **Meaning:** to
+
 **Source:** group_standard
 **Confidence:** 0.90
+
 **Tone:** neutral
 **Pronunciation:** zah
 **Syllables:** zaa
@@ -692,9 +780,12 @@ _Generated from dictionary JSON_
 **Part of speech:** det
 
 **Meaning:** the
+
 **Source:** group_standard
 **Confidence:** 0.90
+
 **Synonyms:** za
+
 **Tone:** neutral
 **Pronunciation:** zah
 **Syllables:** zah
@@ -709,8 +800,10 @@ _Generated from dictionary JSON_
 **Part of speech:** pron
 
 **Meaning:** them
+
 **Source:** group_standard
 **Confidence:** 0.90
+
 **Tone:** neutral
 **Pronunciation:** zam
 **Syllables:** zam
@@ -725,8 +818,10 @@ _Generated from dictionary JSON_
 **Part of speech:** noun
 
 **Meaning:** zombie
+
 **Source:** canon
 **Confidence:** 1.00
+
 **Tone:** neutral
 **Pronunciation:** zombie
 **Syllables:** zam-bah
@@ -741,8 +836,10 @@ _Generated from dictionary JSON_
 **Part of speech:** noun
 
 **Meaning:** serum
+
 **Source:** group_standard
 **Confidence:** 0.85
+
 **Tone:** urgent
 **Pronunciation:** serum
 **Syllables:** zar-ram
@@ -757,8 +854,10 @@ _Generated from dictionary JSON_
 **Part of speech:** verb
 
 **Meaning:** smash
+
 **Source:** group_standard
 **Confidence:** 0.90
+
 **Tone:** aggressive
 **Pronunciation:** smash
 **Syllables:** zmazh
@@ -773,8 +872,10 @@ _Generated from dictionary JSON_
 **Part of speech:** verb
 
 **Meaning:** trust
+
 **Source:** group_standard
 **Confidence:** 0.85
+
 **Tone:** deceptive
 **Pronunciation:** trust
 **Syllables:** zrazz
