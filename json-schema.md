@@ -71,30 +71,39 @@ a single Zamgrh word and its associated linguistic data.
 
     "pos": ["noun"]
 
+- Must be a non-empty list
+- Each value must be one of the allowed POS types
+- Duplicate POS entries are discouraged (may warn in future)
+
 ---
 
 ### `english`
-
 - **Type:** array of objects
 - **Description:** English meanings of the word
 
 Each object must contain:
-
     {
       "gloss": "string",
-      "weight": number
+      "weight": number (optional)
     }
 
-- `gloss`: English translation
+- `gloss`: English translation (required)
 - `weight`: relative importance (0.0–1.0)
 
+**Rules:**
+- `weight` is optional
+- `weight` is recommended when multiple glosses are present
+- If only one gloss exists, `weight` may be omitted
+
 **Example:**
+    "english": [
+      { "gloss": "eat" }
+    ]
 
     "english": [
       { "gloss": "eat", "weight": 1.0 },
       { "gloss": "devour", "weight": 0.8 }
     ]
-
 ---
 
 ## Optional Fields
@@ -262,6 +271,25 @@ Common tone values:
       "confidence": 0.85,
       "notes": "Stronger, more aggressive form of 'eat'."
     }
+
+---
+
+## Validation Rules
+
+### Required vs Optional Fields
+- Required fields must always be present and valid
+- Optional fields:
+  - May be omitted
+  - May be empty (e.g., empty list, null, or empty string where appropriate)
+
+### Unknown Fields
+- Additional fields not defined in this schema are:
+  - Allowed
+  - Ignored by the validator (for forward compatibility)
+
+### Casing
+- `word` should be lowercase
+- Non-lowercase entries will generate a **warning**, not an error
 
 ---
 
