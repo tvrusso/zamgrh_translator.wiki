@@ -316,3 +316,12 @@ Found during sprint 4:
   - Require POS match (noun ↔ noun)
   - Require shared gloss or semantic similarity
   - Exclude known non-morphological pairs
+---
+## Found in  sprint 5
+
+### 🟡 Audit: Distinguish English Morphology vs Dictionary Gaps
+- Current audit flags "eating", "scars", etc.
+- These belong to future morphology system (Milestone 3)
+- Improve audit to:
+  - ignore inflected English forms
+  - focus only on base lexical gaps
