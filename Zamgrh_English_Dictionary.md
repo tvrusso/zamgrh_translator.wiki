@@ -36,7 +36,7 @@ _Generated from dictionary JSON_
 
 **Meaning:** us
 
-**Source:** group_standard
+**Source:** observed
 **Confidence:** 0.90
 
 **Tone:** neutral
@@ -202,24 +202,6 @@ _Generated from dictionary JSON_
 
 ---
 
-### bra!nz
-
-**Part of speech:** noun
-
-**Meaning:** brains
-
-**Source:** canon
-**Confidence:** 1.00
-
-**Tone:** aggressive, hungry
-**Pronunciation:** brains
-**Syllables:** bra!nz
-
-**Examples:**
-- *Bra!nz!* — Brains!
-
----
-
 ### g!b
 
 **Part of speech:** verb
@@ -244,8 +226,10 @@ _Generated from dictionary JSON_
 
 **Meaning:** you
 
-**Source:** group_standard
+**Source:** canon
 **Confidence:** 0.90
+
+**Synonyms:** gah
 
 **Tone:** neutral
 **Pronunciation:** you
@@ -301,8 +285,10 @@ _Generated from dictionary JSON_
 
 **Meaning:** you
 
-**Source:** group_standard
+**Source:** observed_variant
 **Confidence:** 0.90
+
+**Synonyms:** gaa
 
 **Tone:** neutral
 **Pronunciation:** gah
@@ -317,10 +303,12 @@ _Generated from dictionary JSON_
 
 **Part of speech:** aux, noun
 
-**Meaning:** will, can, gun
+**Meaning:** will
 
-**Source:** group_standard
+**Source:** observed_variant
 **Confidence:** 0.90
+
+**Synonyms:** ganna
 
 **Tone:** neutral
 **Pronunciation:** gan
@@ -329,6 +317,8 @@ _Generated from dictionary JSON_
 **Examples:**
 - *Mah zambah gan barg bra!nz.* — I will eat brains.
 - *Magh!!n gan.* — Machine gun.
+
+**Notes:** Observed variant used for 'will' (ganna). Also appears in ambiguous phonetic contexts overlapping with 'can' and 'gun'.
 
 ---
 
@@ -358,6 +348,8 @@ _Generated from dictionary JSON_
 
 **Source:** canon
 **Confidence:** 0.90
+
+**Synonyms:** gan
 
 **Tone:** neutral
 **Pronunciation:** gonna
@@ -410,9 +402,9 @@ _Generated from dictionary JSON_
 
 **Part of speech:** verb, aux
 
-**Meaning:** help, have
+**Meaning:** help
 
-**Source:** group_standard
+**Source:** canon
 **Confidence:** 0.90
 
 **Tone:** neutral
@@ -421,7 +413,8 @@ _Generated from dictionary JSON_
 
 **Examples:**
 - *Hab mah!* — Help me.
-- *Maz hab bra!nz* — Must have brains.
+
+**Notes:** Often used as 'have' in observed speech, but canonically means 'help'
 
 ---
 
@@ -521,7 +514,7 @@ _Generated from dictionary JSON_
 
 **Meaning:** we, us
 
-**Source:** canon
+**Source:** observed_variant
 **Confidence:** 0.95
 
 **Tone:** neutral
