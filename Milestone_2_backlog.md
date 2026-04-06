@@ -102,7 +102,7 @@
 - Fixed real test issues (“gonna” → “ganna”)
 
 ---
-## 📦 Backlog — Post Sprint 2 (Schema Standardization)
+# 📦 Backlog — Post Sprint 2 (Schema Standardization)
 
 ### 🔧 Validator Improvements
 - Suppress duplicate gloss warnings when synonyms are explicitly linked (DONE baseline, extend later)
@@ -176,3 +176,97 @@
 **Low / Later:**
 - Normalizer enhancements
 - Unknown field warnings
+
+---
+
+# 📦 Backlog — Post Sprint 3 Duplicate & Variant Cleanup Goal: Remove redundancy and normalize word forms
+
+### 🟡 Validator Improvements
+- Refine “unused dictionary entries” warnings
+  - Avoid flagging all unused words as noise
+  - Possibly introduce threshold or category (e.g., core vs extended vocab)
+
+- Add optional warning for unknown fields in dictionary entries
+  - Currently ignored by design
+  - May help catch typos later
+
+- Improve synonym awareness in validator
+  - Reduce duplicate-gloss warnings when synonyms are explicitly annotated
+  - (Partially implemented, but could be extended)
+
+---
+
+### 🟡 Audit Script Enhancements
+- Split gloss cluster output into:
+  - Missing synonym annotations
+  - Possible semantic conflicts (same gloss but different meaning/usage)
+
+- Improve plural detection heuristics
+  - Avoid false positives like `ma ↔ maz`
+  - Possibly incorporate POS or known morphology rules
+
+---
+
+### 🟡 Dictionary / Language Curation
+- Review remaining gloss clusters:
+  - `hab` / `haz`
+  - `gan` / `ganna`
+  - `gaa` / `gah`
+  - `ahz` / `ma`
+- Decide:
+  - true synonyms → annotate
+  - distinct meanings → differentiate glosses
+
+- Audit entries marked as `canon` that may actually be:
+  - `observed_variant`
+  - incorrect (e.g., `ma` vs `maz` confusion)
+
+---
+
+### 🟡 Structural Design (Future)
+- Consider splitting plurality into:
+  - `subject_plural`
+  - `object_plural`
+  (instead of single global `plural` flag)
+
+- Decide long-term contract of `zamgrh_to_structure`:
+  - fully surface-realized (current direction) vs abstract representation
+
+---
+
+### 🟢 Nice-to-Have / Future
+- Frequency or usage weighting for gloss selection
+- Source-aware translation preferences (`canon` > `observed_variant`)
+- Expand morphology beyond plural (tense, aspect, etc.)
+
+### 🔴 Morphology Bug: Incorrect Pronoun Pluralization
+- Issue: normalize_morphology produces invalid English forms (e.g., "yous")
+- Root cause: pluralization applied uniformly without POS awareness
+- Fix:
+  - Make pluralization POS-aware (skip pronouns)
+  - Define rules for irregular forms (you, we, they, etc.)
+- Affects:
+  - Translation output
+  - Regression tests (currently encode incorrect behavior)
+
+--- 
+### 🔍 Audit Refinement — Gloss Cluster Classification
+
+This is an elaboration of an item already noted above
+- Split gloss cluster audit output into two categories:
+  - Missing synonym annotations:
+    - Words share gloss and POS
+    - Likely true synonyms
+    - Action: add `synonyms` field
+  - Possible semantic conflicts:
+    - Words share gloss but differ in POS or usage
+    - May represent distinct meanings or ambiguity
+    - Action: review manually (do NOT auto-merge)
+
+- Goal:
+  - Reduce ambiguity in audit output
+  - Provide clearer guidance for dictionary cleanup decisions
+
+- Notes:
+  - Builds on existing gloss cluster + synonym filtering
+  - Should not introduce strict validation (still informational)
