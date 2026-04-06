@@ -270,3 +270,49 @@ This is an elaboration of an item already noted above
 - Notes:
   - Builds on existing gloss cluster + synonym filtering
   - Should not introduce strict validation (still informational)
+
+--- 
+Found during sprint 4:
+
+### 🟡 Dialect Handling: Non-canonical Usage Normalization
+- Issue: Common observed usage uses canonical words incorrectly (e.g., "hab" used as "have")
+- Goal: Support permissive interpretation without polluting canonical dictionary
+- Approach:
+  - Add optional normalization layer before lookup
+  - Map common observed forms → canonical equivalents
+  - Possibly gated by mode (strict vs permissive)
+- Examples:
+  - hab → haz (when used as auxiliary)
+- Notes:
+  - Do NOT reintroduce ambiguity into dictionary entries
+  - Keep canonical meanings authoritative
+
+### 🟡 Testing: Grammar Pipeline Unit Test Coverage
+- Issue: Some pipeline steps (e.g., `resolve_hab_ambiguity`) lack direct unit test coverage
+- Goal: Ensure all grammar pipeline functions are explicitly tested and validated in isolation
+- Tasks:
+  - Audit all pipeline steps for missing unit tests
+  - Add focused unit tests per function (not just integration coverage)
+  - Verify edge cases and expected transformations per step
+- Notes:
+  - Current behavior may be implicitly tested via integration tests
+  - Explicit unit tests improve debuggability and prevent regressions
+    during refactors
+
+### 🟡 Ambiguity: Phonetic Collision Handling
+- Issue: Words like "gan" map to multiple unrelated meanings ("will", "can", "gun")
+- Goal: Separate phonetic overlap from lexical meaning
+- Approach:
+  - Keep dictionary entries semantically clean
+  - Handle ambiguity via normalization or context-aware pipeline steps
+- Examples:
+  - gan → ganna (aux context)
+  - gan → gun (noun context)
+
+### 🟡 Audit: Reduce False Positives in Plural Detection
+- Issue: Heuristic flags unrelated pairs like "ma" ↔ "maz"
+- Goal: Improve signal quality of plural detection
+- Ideas:
+  - Require POS match (noun ↔ noun)
+  - Require shared gloss or semantic similarity
+  - Exclude known non-morphological pairs
