@@ -63,9 +63,7 @@ a single Zamgrh word and its associated linguistic data.
 | aux      | auxiliary verb |
 | interj   | interjection   |
 | conj     | conjunction    |
-| phrase   | phrase         |
 | proper_noun| proper noun  |
-| insult   | insult         |
 
 **Example:**
 
