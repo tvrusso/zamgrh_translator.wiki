@@ -20,7 +20,7 @@ Goals:
 ## 1. Canonical Schema
 
 All dictionary entries MUST conform to the following structure:
-
+```json
 {
   "word": "string",
   "pos": ["list", "of", "pos"],
@@ -35,6 +35,7 @@ All dictionary entries MUST conform to the following structure:
   "source": "string",         // recommended
   "confidence": 0.0           // recommended
 }
+```
 
 ### Rules
 
@@ -67,15 +68,18 @@ Use only standardized tags:
 ### Examples
 
 Good:
+```json
 {
   "pos": ["verb", "aux"]
 }
+```
 
 Bad:
+```json
 {
   "pos": ["verb", "noun", "adj"]
 }
-
+```
 ---
 
 ## 3. English Gloss Rules
@@ -95,17 +99,21 @@ Bad:
 ### Example
 
 Good:
+```json
 {
   "english": [{ "gloss": "help" }]
 }
+```
 
 Bad:
+```json
 {
   "english": [
     { "gloss": "help" },
     { "gloss": "have" }
   ]
 }
+```
 
 Instead:
 - Keep canonical meaning
@@ -138,9 +146,11 @@ Use `notes` to capture:
 - Historical or contextual explanations
 
 Example:
+```json
 {
   "notes": "Often used as 'have' in observed speech, but canonically means 'help'"
 }
+```
 
 ---
 
@@ -152,9 +162,11 @@ Example:
 - Synonyms must be mutually linked
 
 Example:
+```json
 {
   "synonyms": ["ganna"]
 }
+```
 
 Do NOT:
 - Use synonyms for loosely related meanings
