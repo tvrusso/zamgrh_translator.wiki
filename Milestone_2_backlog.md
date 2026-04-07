@@ -325,3 +325,13 @@ Found during sprint 4:
 - Improve audit to:
   - ignore inflected English forms
   - focus only on base lexical gaps
+
+---
+## found in sprint 6
+
+### Audit: Improve handling of English-side tokens in Zamgrh input analysis
+
+  - Distinguish Zamgrh vs English tokens in test inputs
+  - Avoid flagging valid English words (e.g., “zombie”, “eats”) as unknown Zamgrh
+  - Optionally integrate English morphology awareness
+  -  Consider using eng_lookup during audit classification
