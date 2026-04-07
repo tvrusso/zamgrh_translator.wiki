@@ -329,9 +329,11 @@ Found during sprint 4:
 ---
 ## found in sprint 6
 
-### Audit: Improve handling of English-side tokens in Zamgrh input analysis
+### Audit: Make auditor aware of dual-domain pipeline (Zamgrh + English)
 
-  - Distinguish Zamgrh vs English tokens in test inputs
-  - Avoid flagging valid English words (e.g., “zombie”, “eats”) as unknown Zamgrh
-  - Optionally integrate English morphology awareness
-  -  Consider using eng_lookup during audit classification
+   - Distinguish Zamgrh input vs English pipeline input contexts
+   - Avoid flagging valid English tokens in pipeline tests as Zamgrh unknowns
+   - Optionally segment audit by test type:
+       - Zamgrh → English tests
+       - English pipeline unit tests
+   - Consider separate validation paths for each domain
