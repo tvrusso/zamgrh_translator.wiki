@@ -351,3 +351,95 @@ Pipeline test
    brackets and insert_copula does NOT do this.   So there is
    something that the test harness is doing to the output that may not
    be the same as what the translator does.
+
+### Tests relying on incorrect English and morphology rules
+
+Guidelines developed in sprint 6 say:
+```
+## 10. Testing Expectations
+
+- Every meaningful entry SHOULD be exercised by tests eventually
+- Tests should NOT rely on:
+  - incorrect English
+  - missing morphology
+  - accidental ambiguity
+```
+
+BUT:
+
+Many of these tests capture incorrect behavior precisely because we
+were trying to produce regression tests of what we do now, not codify
+*correct* behavior from morphology that is currently incorrect.  But
+all of these will need to be fixed later.
+
+ TEST_GROUPS:
+ - Morphology
+   - ("gahz", "Yous"),  # should not add "s"
+ - Morphology interactions:
+   - ("gahz gan barg bra!nz", "Yous will eat brains"),  # see above
+ - stress tests:
+   - ("nah maz barg bra!nz", "Do not must eat brains"),  # should be
+                                                         # "must not eat brains"
+ - stress pipeline interactions:
+   - ("mah zambah maz gan barg bra!nz", "I must will eat brains"),
+   - ("mah zambah gan maz barg bra!nz", "I will must eat brains"),
+   - ("nah maz barg bra!nz", "Do not must eat brains"),
+   - ("maz nah barg bra!nz", "Must do not eat brains"),
+   - ("nah nah maz barg bra!nz", "Do not do not must eat brains"),
+
+ - decision tests:
+   - ("mah zambah maz gan barg bra!nz", "I must will eat brains"),
+   - ("nah maz barg bra!nz", "Do not must eat brains"),
+   - ("maz nah barg bra!nz", "Must do not eat brains"),
+
+ - Weird but valid:
+   - ("gahz gahz g!b bra!nz", "Yous yous give brains"),
+
+ - torture tests:
+   - ( "nah mah zambah maz gan barg bra!nz an flargh zaa gaa",
+       "Do not I must will eat brains and [flargh] to you"),
+ - edge case hardining multiple clauses:
+   - ( "zambah barg bra!nz an harman ran nahaarh",
+       "Zombie eats brains and a human go away"),
+   - ( "mah zambah maz barg bra!nz an zmazh harman an ran nahaarh",
+       "I must eat brains and smash a human and goes away"),
+   - ( "zambah barg bra!nz arh harman barg zarram",
+       "Zombie eats brains or a human eat a serum"),
+
+There are probably more, but these stand out
+
+### questionable dictionary entries:
+Both of these are actually incorrect according to canon and not even
+in common use:
+   - "mah" has glosses "I", "me", and "my".  But "mah" is not used as
+     "I" in zamgrh, we use "mah zambah" ("my zombie") for all
+     self-references (I, me, myself) and canon is that mah is strictly
+     the possessive pronoun "my".
+   - "ma" has glosses "we" and "us" but this is not canon, and canon
+     uses instead things like "mah gang" for "us" and "we", or "mah
+     zambah brazzahz" or "mah zambah brazzahz an zazzahz" ("My zombie
+     brothers and sisters", with variant spellings common).
+
+The incorrect glosses for "mah" should be removed and "ma" should be
+removed altogether.  It would be better to translate the
+circumlocutions word for word than to try to force them into the
+personal pronouns at this time (though that would be a possible change
+later).
+
+### "canon" really just means one or two articles on a wiki
+
+The wiki was written by a player who called himself Nome Chompsgi, who
+attempted to write down what he'd heard in game, representing himself
+as "The linguistics department of Oxford."   The dictionary there is
+small and contains only some basic words in one preferred spelling.
+
+A "canonical" lecture by the zombie scholar "Wolfgang Puck" at the
+Quartly Study Group prior to 2007 doesn't even conform to this
+dictionary exactly.
+
+So really, "canon" is just "old literature" and everything else will
+be observed, observed variant, dialect, misspellings, or group
+standards.
+
+When curating the dictionary, we have to keep that in mind and mark
+sources well.
