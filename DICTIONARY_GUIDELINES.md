@@ -96,6 +96,17 @@ Bad:
 - Do NOT rely on gloss ordering or weights for correctness
 - If ambiguity exists in usage, handle it in the pipeline or document it in notes
 
+### Justifications for rules
+
+#### Canonical-first rule (current phase):
+The dictionary should store a single canonical gloss per entry to
+ensure consistency and reduce ambiguity during early development.
+
+#### Future evolution:
+Support for multiple senses (e.g., observed usage, dialect variants)
+may be added in later milestones once the morphology and
+disambiguation systems are mature.
+
 ### Example
 
 Good:

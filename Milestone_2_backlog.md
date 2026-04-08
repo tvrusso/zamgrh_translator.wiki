@@ -337,3 +337,17 @@ Found during sprint 4:
        - Zamgrh → English tests
        - English pipeline unit tests
    - Consider separate validation paths for each domain
+
+### insert_copula:  current pipeline test seems to strip brackets
+
+Pipeline test
+   ("[flargh] bad", "flargh bad")
+
+   for insert_copula shows that insert_copula is stripping the brackets
+   from around flargh.  It should not, and this test is capturing
+   incorrect behavior.
+
+   However if you enter "flargh bah" into the translator, flargh gets
+   brackets and insert_copula does NOT do this.   So there is
+   something that the test harness is doing to the output that may not
+   be the same as what the translator does.
