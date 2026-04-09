@@ -1,8 +1,3 @@
-# DRAFT
-This version is a draft to be used as a basis for discussion between
-developers.  It is not a finished product and has not been agreed upon
-yet.
-
 # Zamgrh Dictionary Contribution Guidelines
 
 ## Purpose
