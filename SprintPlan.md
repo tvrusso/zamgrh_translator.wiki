@@ -267,3 +267,81 @@ After these sprints, you will have:
 - Strong alignment between tests and data
 - Reduced need for pipeline “patch logic”
 - A system that scales cleanly with new vocabulary
+
+
+--- after sprint 6 was concluded, these candidates for sprints 7-9
+were identified:
+
+# 🧩 Proposed Next Sprints
+
+## 🧩 Sprint 7 — Synonyms & Preferred Behavior
+**Goal:** Resolve semantic duplication and define canonical output behavior
+
+### Tasks:
+- Define and document synonym rules:
+  - When words qualify as true synonyms
+  - When to keep separate entries vs merge via synonym linkage
+- Enforce in validator:
+  - Symmetric synonym relationships (A ↔ B)
+  - Warn if multiple entries in a synonym group have `preferred: true`
+- Review existing gloss clusters:
+  - Convert true equivalents into synonym groups
+  - Leave semantically distinct entries unlinked
+- Define translator behavior:
+  - How `preferred: true` affects output (especially English → Zamgrh)
+  - Deterministic selection when multiple candidates exist
+
+### Done when:
+- Gloss clusters are either:
+  - resolved via synonym annotations, OR
+  - explicitly reviewed and accepted
+- Validator enforces synonym consistency rules
+- Translator behavior is predictable and documented
+
+
+---
+
+## 🧩 Sprint 8 — Audit & Signal Refinement
+**Goal:** Improve signal quality and reduce audit noise
+
+### Tasks:
+- Distinguish domains in audit:
+  - Zamgrh tokens vs English pipeline tokens
+- Prevent false positives:
+  - Ignore English inflections (e.g., "eats", "running")
+- Improve gloss cluster reporting:
+  - Separate:
+    - likely synonyms
+    - possible semantic conflicts
+- Optional:
+  - Add verbosity modes (`--quiet`, `--full`)
+
+### Done when:
+- Audit output is clearly actionable
+- False positives are significantly reduced
+- Output better reflects real dictionary issues
+
+
+---
+
+## 🧩 Sprint 9 — Pre-Milestone 3 Preparation (Optional)
+**Goal:** Prepare for morphology and language complexity expansion
+
+### Tasks:
+- Identify and tag known incorrect test expectations:
+  - e.g., pluralization errors ("yous")
+- Document current limitations:
+  - morphology gaps
+  - grammar inaccuracies
+- Outline future work:
+  - morphology system improvements
+  - dialect normalization layer
+- (Optional) Introduce test tagging:
+  - `KNOWN_INCORRECT_BEHAVIOR`
+
+### Done when:
+- Known limitations are explicitly documented
+- Test suite is clearly separated into:
+  - correct behavior
+  - legacy/temporary behavior
+- Foundation is ready for Milestone 3 work
