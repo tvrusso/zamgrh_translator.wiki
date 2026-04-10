@@ -10,6 +10,8 @@ _Generated from dictionary JSON_
 
 **Meaning:** inn
 
+**Source:** canon
+
 ---
 
 ### !z
@@ -89,6 +91,8 @@ _Generated from dictionary JSON_
 **Part of speech:** prep
 
 **Meaning:** at the
+
+**Source:** group_standard
 
 ---
 
@@ -508,24 +512,6 @@ _Generated from dictionary JSON_
 
 ---
 
-### ma
-
-**Part of speech:** pron
-
-**Meaning:** we, us
-
-**Source:** observed_variant
-**Confidence:** 0.95
-
-**Tone:** neutral
-**Pronunciation:** we
-**Syllables:** ma
-
-**Examples:**
-- *Ma ganna barg.* — We will eat.
-
----
-
 ### ma!g
 
 **Part of speech:** verb
@@ -599,11 +585,31 @@ _Generated from dictionary JSON_
 
 ---
 
+### na
+
+**Part of speech:** aux, interj
+
+**Meaning:** no
+
+**Source:** canon
+**Confidence:** 1.00
+
+**Tone:** neutral, refusal
+**Pronunciation:** nah
+**Syllables:** nah
+
+**Examples:**
+- *Na!  Zambahz maz nah barg zambahz!* — No!  Zombies must not eat zombies!
+
+**Notes:** May also be used to say 'don't' 
+
+---
+
 ### nah
 
-**Part of speech:** adv, aux, interj
+**Part of speech:** aux, interj
 
-**Meaning:** not, no
+**Meaning:** not
 
 **Source:** canon
 **Confidence:** 1.00
@@ -614,7 +620,8 @@ _Generated from dictionary JSON_
 
 **Examples:**
 - *Mah nah ganna barg.* — I will not eat.
-- *Nah!* — No!
+
+**Notes:** May also be used to say 'doesn't'
 
 ---
 
@@ -640,7 +647,7 @@ _Generated from dictionary JSON_
 
 **Part of speech:** noun, verb
 
-**Meaning:** eat, food
+**Meaning:** eat
 
 **Source:** group_standard
 **Confidence:** 0.90
@@ -680,7 +687,7 @@ _Generated from dictionary JSON_
 
 **Part of speech:** noun
 
-**Meaning:** room, place
+**Meaning:** room
 
 **Source:** group_standard
 **Confidence:** 0.90
