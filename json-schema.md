@@ -240,7 +240,36 @@ Common tone values:
     "notes": "Used primarily in aggressive contexts."
 
 ---
+### `reviews`
+- **Type:** object
+- **Description:** Stores validation review metadata for specific checks
 
+Each key represents a specific review type. Example:
+
+    "reviews": {
+      "semantic_consistency": {
+        "status": "approved",
+        "reviewer": "string",
+        "date": "YYYY-MM-DD",
+        "hash": "string",
+        "notes": "string (optional)"
+      }
+    }
+
+**Rules:**
+- Keys must correspond to known review types (validator-defined)
+- Each review object:
+  - `status` must be `"approved"` to suppress warnings
+  - `hash` must match the computed hash of relevant fields
+- If the hash does not match, the review is considered **stale**
+
+**Notes:**
+- Reviews are **scoped to specific validation concerns**
+- Hashes should be computed **only from relevant fields**, not the full entry
+- Unknown review types may generate warnings (validator-defined
+  behavior)
+
+---
 ## Full Example Entry
 
     {
