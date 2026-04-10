@@ -20,6 +20,13 @@
 
 ---
 
+### 3. Grammar Pipeline Unit Test Coverage
+- Audit all pipeline steps for missing unit tests
+- Add focused unit tests per function
+- Verify edge cases and expected transformations
+- Decouple tests from known incorrect behavior
+---
+
 ## 🟡 Medium Priority (Follow-on Work)
 
 ### 3. Audit Signal Refinement
