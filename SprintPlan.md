@@ -298,6 +298,24 @@ were identified:
 - Validator enforces synonym consistency rules
 - Translator behavior is predictable and documented
 
+### Sprint 7 — Next steps for Chris
+
+1. Define synonym rules in DICTIONARY_GUIDELINES.md
+2. Review dictionary entries for potential synonym relationships
+3. For true synonyms:
+   - Add `synonyms` field (ensure symmetry)
+   - Mark one as `preferred: true` if appropriate
+4. For non-synonyms:
+   - Leave separate
+   - Optionally refine glosses or add notes
+5. For uncertain cases:
+   - Add a `reviews.semantic_consistency` entry
+
+DO NOT:
+- Modify validator
+- Force synonym relationships where unclear
+
+Use validator warnings to guide fixes.
 
 ---
 
