@@ -322,7 +322,7 @@ Use validator warnings to guide fixes.
 ## 🧩 Sprint 8 — Pre-Milestone 3 Stabilization
 
 **Goal:**  
-Prepare the system for Milestone 3 (Morphology) by stabilizing tests, isolating known issues, and prioritizing high-impact fixes.
+Prepare the system for Milestone 3 (Morphology) by stabilizing tests, isolating known issues, and strengthening grammar pipeline reliability.
 
 ---
 
@@ -349,7 +349,26 @@ Prepare the system for Milestone 3 (Morphology) by stabilizing tests, isolating 
 
 ---
 
-#### 3. Prioritize Backlog for Milestone 3
+#### 3. Add Unit Test Coverage for Grammar Pipeline ⚠️ (NEW, HIGH PRIORITY)
+- Audit all pipeline steps:
+  - fix_pronouns
+  - fix_determiners
+  - fix_prepositions
+  - insert_copula
+  - etc.
+- For each step:
+  - Add focused unit tests
+  - Test:
+    - expected transformations
+    - edge cases
+    - no-op behavior when not applicable
+- Ensure tests are:
+  - isolated (test one function at a time)
+  - not dependent on full pipeline output
+
+---
+
+#### 4. Prioritize Backlog for Milestone 3
 Focus ONLY on high-impact items:
 
 **High Priority:**
@@ -362,12 +381,12 @@ Focus ONLY on high-impact items:
 - Negation handling issues
 
 **Defer:**
-- Auditor edge cases (plural gloss detection, etc.)
+- Auditor edge cases
 - Minor coverage/reporting issues
 
 ---
 
-#### 4. Define Test Coverage Strategy
+#### 5. Define Test Coverage Strategy
 - Update guidelines to clarify:
   - NOT all dictionary entries require tests
 - Define:
@@ -378,13 +397,11 @@ Focus ONLY on high-impact items:
 
 ---
 
-#### 5. Document Known Limitations
+#### 6. Document Known Limitations
 Create or extend documentation covering:
 - Grammar pipeline weaknesses
 - Morphology limitations
 - Gloss selection constraints
-
-This will serve as the entry point for Milestone 3 work.
 
 ---
 
@@ -392,6 +409,7 @@ This will serve as the entry point for Milestone 3 work.
 
 - `known_bad` test group is established and populated
 - Existing test suite is audited and cleaned
+- Grammar pipeline has targeted unit test coverage
 - High-impact backlog items are clearly identified and prioritized
 - Test coverage strategy is documented
 - Known system limitations are documented
@@ -409,6 +427,6 @@ This will serve as the entry point for Milestone 3 work.
 
 ### 🧠 Outcome
 
-- Stable, well-understood baseline behavior
+- Stable, well-tested grammar pipeline
 - Clear separation between correct and incorrect outputs
-- High-confidence foundation for Milestone 3 (Morphology System)
+- Strong foundation for Milestone 3 (Morphology System)
