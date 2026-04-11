@@ -108,3 +108,24 @@
   - mode-based behavior (strict vs permissive)
 
 (This is not immediate work, but should inform future design decisions.)
+
+
+---
+Found during sprint 7
+## 📌 Backlog Items
+
+### Auditor Improvements
+- Auditor does not detect an English gloss as "used" if it appears in plural form in tests but singular in dictionary
+- Auditor does not detect gloss "at the" as used even when exercised in tests
+- Auditor does not recognize singular/plural equivalence when checking gloss coverage (e.g., "barricade" vs "barricades")
+
+### Grammar Pipeline Issues
+- Article insertion produces incorrect forms (e.g., "a here" instead of "here")
+- Pronoun selection and placement issues (e.g., "I happy group" instead of "my happy group")
+- General grammatical breakdown in complex sentences (word order, agreement, missing possessives)
+
+### Translation Quality / Known Limitations
+- Poor handling of multi-clause sentences
+- Awkward or incorrect handling of negation (e.g., "do not shoot zombies a headhunter")
+- Gloss selection limitations leading to unnatural English output
+
