@@ -319,47 +319,96 @@ Use validator warnings to guide fixes.
 
 ---
 
-## 🧩 Sprint 8 — Audit & Signal Refinement
-**Goal:** Improve signal quality and reduce audit noise
+## 🧩 Sprint 8 — Pre-Milestone 3 Stabilization
 
-### Tasks:
-- Distinguish domains in audit:
-  - Zamgrh tokens vs English pipeline tokens
-- Prevent false positives:
-  - Ignore English inflections (e.g., "eats", "running")
-- Improve gloss cluster reporting:
-  - Separate:
-    - likely synonyms
-    - possible semantic conflicts
-- Optional:
-  - Add verbosity modes (`--quiet`, `--full`)
-
-### Done when:
-- Audit output is clearly actionable
-- False positives are significantly reduced
-- Output better reflects real dictionary issues
-
+**Goal:**  
+Prepare the system for Milestone 3 (Morphology) by stabilizing tests, isolating known issues, and prioritizing high-impact fixes.
 
 ---
 
-## 🧩 Sprint 9 — Pre-Milestone 3 Preparation (Optional)
-**Goal:** Prepare for morphology and language complexity expansion
+### 🔧 Tasks
 
-### Tasks:
-- Identify and tag known incorrect test expectations:
-  - e.g., pluralization errors ("yous")
-- Document current limitations:
-  - morphology gaps
-  - grammar inaccuracies
-- Outline future work:
-  - morphology system improvements
-  - dialect normalization layer
-- (Optional) Introduce test tagging:
-  - `KNOWN_INCORRECT_BEHAVIOR`
+#### 1. Formalize Known-Bad Behavior
+- Create a dedicated test group:
+  - `known_bad`
+- Move clearly incorrect or awkward translations into this group
+- Ensure these tests:
+  - pass consistently
+  - document current system limitations
 
-### Done when:
-- Known limitations are explicitly documented
-- Test suite is clearly separated into:
-  - correct behavior
-  - legacy/temporary behavior
-- Foundation is ready for Milestone 3 work
+---
+
+#### 2. Audit Existing Tests for Accuracy
+- Review current test suite
+- Identify:
+  - grammatically incorrect outputs
+  - awkward but accepted translations
+- For each case:
+  - Move to `known_bad`, OR
+  - Add comment indicating limitation
+
+---
+
+#### 3. Prioritize Backlog for Milestone 3
+Focus ONLY on high-impact items:
+
+**High Priority:**
+- Morphology gaps:
+  - plural handling
+  - verb forms
+- Grammar pipeline issues:
+  - article insertion ("a here")
+  - pronoun/possessive handling ("I happy group")
+- Negation handling issues
+
+**Defer:**
+- Auditor edge cases (plural gloss detection, etc.)
+- Minor coverage/reporting issues
+
+---
+
+#### 4. Define Test Coverage Strategy
+- Update guidelines to clarify:
+  - NOT all dictionary entries require tests
+- Define:
+  - **Core vocabulary** → must be tested
+  - **Extended vocabulary** → sampled coverage only
+- Emphasize:
+  - tests validate behavior, not dictionary completeness
+
+---
+
+#### 5. Document Known Limitations
+Create or extend documentation covering:
+- Grammar pipeline weaknesses
+- Morphology limitations
+- Gloss selection constraints
+
+This will serve as the entry point for Milestone 3 work.
+
+---
+
+### ✅ Done When
+
+- `known_bad` test group is established and populated
+- Existing test suite is audited and cleaned
+- High-impact backlog items are clearly identified and prioritized
+- Test coverage strategy is documented
+- Known system limitations are documented
+
+---
+
+### 🚫 Out of Scope
+
+- No new synonym logic
+- No English → Zamgrh implementation
+- No major validator/auditor enhancements
+- No exhaustive dictionary test expansion
+
+---
+
+### 🧠 Outcome
+
+- Stable, well-understood baseline behavior
+- Clear separation between correct and incorrect outputs
+- High-confidence foundation for Milestone 3 (Morphology System)
