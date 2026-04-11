@@ -350,6 +350,8 @@ Prepare the system for Milestone 3 (Morphology) by stabilizing tests, isolating 
 ---
 
 #### 3. Add Unit Test Coverage for Grammar Pipeline ⚠️ (NEW, HIGH PRIORITY)
+RESOLVED by github issue #10/PR #9
+
 - Audit all pipeline steps:
   - fix_pronouns
   - fix_determiners
@@ -365,6 +367,7 @@ Prepare the system for Milestone 3 (Morphology) by stabilizing tests, isolating 
 - Ensure tests are:
   - isolated (test one function at a time)
   - not dependent on full pipeline output
+
 
 ---
 
