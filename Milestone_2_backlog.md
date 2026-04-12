@@ -129,3 +129,12 @@ Found during sprint 7
 - Awkward or incorrect handling of negation (e.g., "do not shoot zombies a headhunter")
 - Gloss selection limitations leading to unnatural English output
 
+### Grammar & Output Formatting Issues
+- Punctuation is not preserved or correctly handled in translation output
+- Capitalization is not preserved (output is always lowercased or normalized incorrectly)
+- Article insertion is incomplete:
+  - Missing indefinite articles (e.g., "make report" → should be "make a report")
+- Example failing case:
+  - Input: ("Mah zambah maz ma!g razbarh zaa za narz", "I must make report to the nurse")
+  - Expected: "I must make a report to the nurse"
+
