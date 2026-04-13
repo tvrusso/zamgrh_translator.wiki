@@ -111,7 +111,7 @@
 
 
 ---
-Found during sprint 7
+Found during sprint 7 and 8
 ## 📌 Backlog Items
 
 ### Auditor Improvements
@@ -138,3 +138,18 @@ Found during sprint 7
   - Input: ("Mah zambah maz ma!g razbarh zaa za narz", "I must make report to the nurse")
   - Expected: "I must make a report to the nurse"
 
+### Plural morphology gaps
+
+ - Current scheme is too simple:
+   - if zamgrh word not found in dictionary:
+       - does it end in "z"?
+          - if so, does the word with "z" stripped off exist?
+              - if so, use "gloss" + s to represent it
+ - Breaks if word ends in z and is not plural
+ - causes auditor flag to suspect pairs of unrelated words differing
+   only by final "z" as potential plural duplicate
+ - Doesn't handle some cases like "narz"/"narzaz" (nurse/nurses) where
+   zamgrh plural is based on phonetic representation of English
+   plural, not spelling of English plural.
+ - Could irregular plural forms be handled with dictionary annotations
+   rather than morphology code?
