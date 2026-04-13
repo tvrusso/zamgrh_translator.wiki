@@ -350,7 +350,7 @@ Prepare the system for Milestone 3 (Morphology) by stabilizing tests, isolating 
 ---
 
 #### 3. Add Unit Test Coverage for Grammar Pipeline ⚠️ (NEW, HIGH PRIORITY)
-RESOLVED by github issue #10/PR #9
+RESOLVED by github issue #9/PR #10
 
 - Audit all pipeline steps:
   - fix_pronouns
