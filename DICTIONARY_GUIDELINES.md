@@ -224,6 +224,7 @@ Before adding a new entry:
 
 ### Checklist
 
+- [ ] Is this a **true lexical item** (not morphology)?
 - [ ] Is this word already representable via morphology?
 - [ ] Is this a variant of an existing word?
 - [ ] Does it introduce ambiguity?
