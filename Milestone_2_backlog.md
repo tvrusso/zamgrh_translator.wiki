@@ -156,7 +156,7 @@ expanded vocabulary
     a report")
 - Example failing case:
   - Input: ("Mah zambah maz ma!g razbarh zaa za narz", "I must make
-    report to the nurse") 
+    report to the nurse")
   - Expected: "I must make a report to the nurse"
 
 ### Plural morphology gaps
@@ -171,12 +171,12 @@ expanded vocabulary
    and "anz" ("end"))
  - Doesn't handle some cases like "narz"/"narzaz" (nurse/nurses) where
    zamgrh plural is based on phonetic representation of English
-   plural, not *spelling* of English plural.
- - Could irregular plural forms be handled with dictionary annotations
-   rather than morphology code?
+   plural, not *spelling* of English plural. --- this is a phonetic
+   plural pattern and should be addressed in milestone 4 rather
+   than milestone 3
  - Mishandling of plural you
-    - some zombies use "gaaz" as plural of
-      "gaa" ("you") and this is translated as "yous" with current
+    - some zombies use "gaaz" or "gahz" as plural of
+      "gaa"/"gah" ("you") and this is translated as "yous" with current
       system
     - `zamgrh_to_structure` breaks badly on plural you like this, and
       other plurals.   (This was deferred because
