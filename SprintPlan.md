@@ -159,8 +159,8 @@ Tasks:
   - POS inconsistencies
 
 Done when:
-- You have a categorized report of all dictionary issues
-- No changes made yet — visibility only
+- You have a categorized report of all dictionary issues : ✅
+- No changes made yet — visibility only : ✅
 
 ---
 
@@ -181,8 +181,8 @@ Tasks:
 - Fix all schema violations
 
 Done when:
-- validate_dictionary.py passes with zero warnings
-- All entries conform to schema
+- validate_dictionary.py passes with zero warnings ✅
+- All entries conform to schema ✅
 
 ---
 
@@ -200,8 +200,8 @@ Tasks:
 - Update normalize_morphology if needed
 
 Done when:
-- No duplicate semantic entries remain
-- Dictionary size reduced without loss of coverage
+- No duplicate semantic entries remain   ✅
+- Dictionary size reduced without loss of coverage ✅
 
 ---
 
@@ -218,8 +218,8 @@ Tasks:
 - Add missing POS where required for pipeline correctness
 
 Done when:
-- POS tags are consistent across all entries
-- No ambiguous or conflicting glosses without intent
+- POS tags are consistent across all entries ✅
+- No ambiguous or conflicting glosses without intent ✅
 
 ---
 
@@ -236,8 +236,8 @@ Tasks:
 - Add minimal entries where needed
 
 Done when:
-- Zero audit warnings affecting test correctness
-- All test failures reflect logic, not data issues
+- Zero audit warnings affecting test correctness ✅
+- All test failures reflect logic, not data issues ✅
 
 ---
 
@@ -254,19 +254,19 @@ Tasks:
 - (Optional) Add lint-style warnings in validate_dictionary.py
 
 Done when:
-- Clear rules exist for future contributions
-- New inconsistencies are hard to introduce
+- Clear rules exist for future contributions ✅
+- New inconsistencies are hard to introduce ✅
 
 ---
 
 🧠 Milestone 2 Outcome
 
 After these sprints, you will have:
-- A clean, normalized dictionary
-- Consistent POS and gloss structure
-- Strong alignment between tests and data
-- Reduced need for pipeline “patch logic”
-- A system that scales cleanly with new vocabulary
+- A clean, normalized dictionary     ✅
+- Consistent POS and gloss structure ✅
+- Strong alignment between tests and data ✅
+- Reduced need for pipeline “patch logic”  ✅
+- A system that scales cleanly with new vocabulary ✅?
 
 
 --- after sprint 6 was concluded, these candidates for sprints 7-9
@@ -293,10 +293,10 @@ were identified:
 
 ### Done when:
 - Gloss clusters are either:
-  - resolved via synonym annotations, OR
-  - explicitly reviewed and accepted
-- Validator enforces synonym consistency rules
-- Translator behavior is predictable and documented
+  - resolved via synonym annotations, OR    ✅
+  - explicitly reviewed and accepted        ✅
+- Validator enforces synonym consistency rules  ✅
+- Translator behavior is predictable and documented  ✅
 
 ### Sprint 7 — Next steps for Chris
 
@@ -328,7 +328,7 @@ Prepare the system for Milestone 3 (Morphology) by stabilizing tests, isolating 
 
 ### 🔧 Tasks
 
-#### 1. Formalize Known-Bad Behavior
+#### 1. Formalize Known-Bad Behavior: ✅
 - Create a dedicated test group:
   - `known_bad`
 - Move clearly incorrect or awkward translations into this group
@@ -338,7 +338,7 @@ Prepare the system for Milestone 3 (Morphology) by stabilizing tests, isolating 
 
 ---
 
-#### 2. Audit Existing Tests for Accuracy
+#### 2. Audit Existing Tests for Accuracy: ✅
 - Review current test suite
 - Identify:
   - grammatically incorrect outputs
@@ -349,7 +349,7 @@ Prepare the system for Milestone 3 (Morphology) by stabilizing tests, isolating 
 
 ---
 
-#### 3. Add Unit Test Coverage for Grammar Pipeline ⚠️ (NEW, HIGH PRIORITY)
+#### 3. Add Unit Test Coverage for Grammar Pipeline ⚠️ (NEW, HIGH PRIORITY) ✅
 RESOLVED by github issue #9/PR #10
 
 - Audit all pipeline steps:
@@ -391,16 +391,16 @@ Focus ONLY on high-impact items:
 
 #### 5. Define Test Coverage Strategy
 - Update guidelines to clarify:
-  - NOT all dictionary entries require tests
+  - NOT all dictionary entries require tests    ✅
 - Define:
-  - **Core vocabulary** → must be tested
-  - **Extended vocabulary** → sampled coverage only
+  - **Core vocabulary** → must be tested        ✅
+  - **Extended vocabulary** → sampled coverage only   ✅
 - Emphasize:
   - tests validate behavior, not dictionary completeness
 
 ---
 
-#### 6. Document Known Limitations
+#### 6. Document Known Limitations   ✅
 Create or extend documentation covering:
 - Grammar pipeline weaknesses
 - Morphology limitations
@@ -410,12 +410,12 @@ Create or extend documentation covering:
 
 ### ✅ Done When
 
-- `known_bad` test group is established and populated
-- Existing test suite is audited and cleaned
-- Grammar pipeline has targeted unit test coverage
-- High-impact backlog items are clearly identified and prioritized
-- Test coverage strategy is documented
-- Known system limitations are documented
+- `known_bad` test group is established and populated   ✅
+- Existing test suite is audited and cleaned            ✅
+- Grammar pipeline has targeted unit test coverage      ✅
+- High-impact backlog items are clearly identified and prioritized ✅
+- Test coverage strategy is documented ✅
+- Known system limitations are documented ✅
 
 ---
 
