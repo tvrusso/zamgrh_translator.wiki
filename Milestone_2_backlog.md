@@ -182,3 +182,14 @@ expanded vocabulary
       other plurals.   (This was deferred because
       `zamgrh_to_structure` is only used for debugging output at this
       time)
+
+### other morphology issues
+  - We do not currently recognize Zamgrh words ending in "!ng" as
+    gerunds or present participles.  "Zah barg!ng zambah !z habbah"
+    should be "The eating zombie is happy" (eating as present
+    participle).  Today we get "The [barg!ng] zombie is happy."
+    "Barg!ng bra!nz ma!gz mah zambah 
+    habbah" should be "Eating brains makes me happy" (eating as
+    gerund) gives us "[barg!ng] brains make I happy", exposing both a
+    gerund morphology problem *and* an object pronoun error.
+
