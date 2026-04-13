@@ -10,6 +10,8 @@
   - single `preferred: true` per synonym group (warn if violated)
 - Annotate existing gloss clusters appropriately
 
+Status:  DONE
+
 ---
 
 ### 2. Preferred Word Behavior in Translator
@@ -18,6 +20,9 @@
 - Ensure deterministic output when multiple candidates exist
 - Document behavior clearly
 
+STATUS:  DEFER!   The "preferred" logic is part of English->Zamgrh
+translation, which is still several milestones in the future.
+
 ---
 
 ### 3. Grammar Pipeline Unit Test Coverage
@@ -25,6 +30,9 @@
 - Add focused unit tests per function
 - Verify edge cases and expected transformations
 - Decouple tests from known incorrect behavior
+
+STATUS: COMPLETED by PR #10 (issue #9)
+
 ---
 
 ## 🟡 Medium Priority (Follow-on Work)
@@ -46,6 +54,8 @@
   - deduplicate
   - sort
 
+Status: Warnings implemented, not the optional suggestions
+
 ---
 
 ### 5. Test Suite Legitimization (Deferred Cleanup)
@@ -55,6 +65,8 @@
 - Tag or document as:
   - `KNOWN_INCORRECT_BEHAVIOR`
 - Do NOT fix yet (wait for morphology improvements)
+
+Status:  Tests reviewed and moved to "known_bad"
 
 ---
 
@@ -70,6 +82,9 @@
 - Define:
   - core vs extended vocabulary
 - Reduce noise from unused entries
+
+Status:  Dictionary guidelines augmented to define testing needs for
+expanded vocabulary
 
 ---
 
@@ -109,10 +124,9 @@
 
 (This is not immediate work, but should inform future design decisions.)
 
-
 ---
-Found during sprint 7 and 8
-## 📌 Backlog Items
+
+# Found during sprint 7 and 8
 
 ### Auditor Improvements
 - Auditor does not detect an English gloss as "used" if it appears in plural form in tests but singular in dictionary
@@ -120,22 +134,29 @@ Found during sprint 7 and 8
 - Auditor does not recognize singular/plural equivalence when checking gloss coverage (e.g., "barricade" vs "barricades")
 
 ### Grammar Pipeline Issues
-- Article insertion produces incorrect forms (e.g., "a here" instead of "here")
-- Pronoun selection and placement issues (e.g., "I happy group" instead of "my happy group")
-- General grammatical breakdown in complex sentences (word order, agreement, missing possessives)
+- Article insertion produces incorrect forms (e.g., "a here" instead
+  of "here", and "give an me apple" instead of "give me an apple")
+- Pronoun selection and placement issues (e.g., "I happy group"
+  instead of "my happy group")
+- General grammatical breakdown in complex sentences (word order,
+  agreement, missing possessives)
 
 ### Translation Quality / Known Limitations
 - Poor handling of multi-clause sentences
-- Awkward or incorrect handling of negation (e.g., "do not shoot zombies a headhunter")
+- Awkward or incorrect handling of negation (e.g., "Na, gaa maz nah
+  bang zambahz, bangbangman" is mistranslated "do not shoot
+  zombies a headhunter"  instead of "do not shoot zombies, headhunter")
 - Gloss selection limitations leading to unnatural English output
 
 ### Grammar & Output Formatting Issues
 - Punctuation is not preserved or correctly handled in translation output
 - Capitalization is not preserved (output is always lowercased or normalized incorrectly)
 - Article insertion is incomplete:
-  - Missing indefinite articles (e.g., "make report" → should be "make a report")
+  - Missing indefinite articles (e.g., "make report" → should be "make
+    a report")
 - Example failing case:
-  - Input: ("Mah zambah maz ma!g razbarh zaa za narz", "I must make report to the nurse")
+  - Input: ("Mah zambah maz ma!g razbarh zaa za narz", "I must make
+    report to the nurse") 
   - Expected: "I must make a report to the nurse"
 
 ### Plural morphology gaps
