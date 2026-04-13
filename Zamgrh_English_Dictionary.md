@@ -32,6 +32,42 @@ _Generated from dictionary JSON_
 
 ---
 
+### abbar
+
+**Part of speech:** noun
+
+**Meaning:** apple
+
+**Source:** observed
+**Confidence:** 0.80
+
+**Tone:** informal
+**Pronunciation:** apple
+**Syllables:** ab-bar
+
+**Examples:**
+- *Hah gaa rh!gh zam abbarz?* — How you like them apples?
+
+---
+
+### ahb
+
+**Part of speech:** prep
+
+**Meaning:** of
+
+**Source:** inferred
+**Confidence:** 0.90
+
+**Tone:** neutral
+**Pronunciation:** of
+**Syllables:** ahb
+
+**Examples:**
+- *anz ahb rarr* — end of world
+
+---
+
 ### ahz
 
 **Part of speech:** pron
@@ -47,6 +83,24 @@ _Generated from dictionary JSON_
 
 **Examples:**
 - *Gab m!z ahz.* — Speak with us.
+
+---
+
+### ambra!z
+
+**Part of speech:** verb
+
+**Meaning:** embrace
+
+**Source:** observed
+**Confidence:** 0.85
+
+**Tone:** imperative
+**Pronunciation:** embrace
+**Syllables:** am-bra!z
+
+**Examples:**
+- *ambra!z barhah* — Embrace Barhah
 
 ---
 
@@ -68,6 +122,24 @@ _Generated from dictionary JSON_
 
 ---
 
+### anz
+
+**Part of speech:** noun
+
+**Meaning:** end
+
+**Source:** inferred
+**Confidence:** 0.90
+
+**Tone:** neutral
+**Pronunciation:** end
+**Syllables:** anz
+
+**Examples:**
+- *anz ahb rarr* — end of world
+
+---
+
 ### arh
 
 **Part of speech:** conj
@@ -86,6 +158,24 @@ _Generated from dictionary JSON_
 
 ---
 
+### arrh
+
+**Part of speech:** det, pron
+
+**Meaning:** all
+
+**Source:** inferred
+**Confidence:** 0.90
+
+**Tone:** neutral
+**Pronunciation:** all
+**Syllables:** arrh
+
+**Examples:**
+- *arrh zambahz* — all zombies
+
+---
+
 ### azza
 
 **Part of speech:** prep
@@ -93,6 +183,24 @@ _Generated from dictionary JSON_
 **Meaning:** at the
 
 **Source:** group_standard
+
+---
+
+### bag
+
+**Part of speech:** noun
+
+**Meaning:** bag
+
+**Source:** observed
+**Confidence:** 0.80
+
+**Tone:** neutral
+**Pronunciation:** bag
+**Syllables:** bag
+
+**Examples:**
+- *z!z bag* — This bag
 
 ---
 
@@ -170,6 +278,26 @@ _Generated from dictionary JSON_
 
 ---
 
+### barhah
+
+**Part of speech:** interj
+
+**Meaning:** barhah
+
+**Source:** observed
+**Confidence:** 0.80
+
+**Tone:** excited, chant
+**Pronunciation:** bar-hah
+**Syllables:** bar-hah
+
+**Examples:**
+- *AMBRA!Z BARHAH!* — Embrace Barhah!
+
+**Notes:** Treated as a cultural/expressive term; untranslated for now
+
+---
+
 ### barragah
 
 **Part of speech:** noun
@@ -203,6 +331,42 @@ _Generated from dictionary JSON_
 
 **Examples:**
 - *Mah ganna nam bra!n.* — I will eat a brain.
+
+---
+
+### brh!ng
+
+**Part of speech:** verb
+
+**Meaning:** bring
+
+**Source:** observed
+**Confidence:** 0.85
+
+**Tone:** neutral
+**Pronunciation:** bring
+**Syllables:** brh!ng
+
+**Examples:**
+- *Mah gang brh!ng habbahnazz.* — My gang brings happiness.
+
+---
+
+### g!az
+
+**Part of speech:** adv
+
+**Meaning:** just
+
+**Source:** inferred
+**Confidence:** 0.85
+
+**Tone:** neutral
+**Pronunciation:** just
+**Syllables:** g!az
+
+**Examples:**
+- *g!az g!b bra!nz* — just give brains
 
 ---
 
@@ -294,6 +458,8 @@ _Generated from dictionary JSON_
 
 **Synonyms:** gaa
 
+**Preferred:** yes
+
 **Tone:** neutral
 **Pronunciation:** gah
 **Syllables:** gah
@@ -364,6 +530,42 @@ _Generated from dictionary JSON_
 
 ---
 
+### gannarazarh
+
+**Part of speech:** noun
+
+**Meaning:** generator
+
+**Source:** observed
+**Confidence:** 0.75
+
+**Tone:** neutral
+**Pronunciation:** generator
+**Syllables:** gan-na-ra-zarh
+
+**Examples:**
+- *Mah gang zmazh zah gannarazarh.* — My gang smashes the generator.
+
+---
+
+### graab
+
+**Part of speech:** verb
+
+**Meaning:** grab
+
+**Source:** observed
+**Confidence:** 0.85
+
+**Tone:** aggressive
+**Pronunciation:** grab
+**Syllables:** graab
+
+**Examples:**
+- *Mah gang graab bra!nz.* — My gang grabs brains.
+
+---
+
 ### grahm
 
 **Part of speech:** verb
@@ -374,6 +576,8 @@ _Generated from dictionary JSON_
 **Confidence:** 0.90
 
 **Synonyms:** gaam
+
+**Preferred:** yes
 
 **Tone:** neutral
 **Pronunciation:** gram
@@ -440,6 +644,24 @@ _Generated from dictionary JSON_
 
 ---
 
+### habbahnazz
+
+**Part of speech:** noun
+
+**Meaning:** happiness
+
+**Source:** observed
+**Confidence:** 0.85
+
+**Tone:** positive
+**Pronunciation:** happiness
+**Syllables:** hab-bah-nazz
+
+**Examples:**
+- *Mah gang g!b habbahnazz.* — My gang gives happiness.
+
+---
+
 ### harman
 
 **Part of speech:** noun
@@ -455,6 +677,24 @@ _Generated from dictionary JSON_
 
 **Examples:**
 - *Mah ganna barg harman.* — I will eat a human.
+
+---
+
+### harmanbargar
+
+**Part of speech:** noun
+
+**Meaning:** humanburger
+
+**Source:** observed
+**Confidence:** 0.85
+
+**Tone:** dark_humor
+**Pronunciation:** harman-burger
+**Syllables:** har-man-bar-gar
+
+**Examples:**
+- *Mah ganna nam harmanbargarz.* — I will eat humanburgers.
 
 ---
 
@@ -530,11 +770,29 @@ _Generated from dictionary JSON_
 
 ---
 
+### mabb
+
+**Part of speech:** verb
+
+**Meaning:** move
+
+**Source:** observed
+**Confidence:** 0.80
+
+**Tone:** imperative
+**Pronunciation:** mob
+**Syllables:** mabb
+
+**Examples:**
+- *nabazz!h mabb* — Nobody move
+
+---
+
 ### mah
 
 **Part of speech:** pron, det
 
-**Meaning:** I, me, my
+**Meaning:** my
 
 **Source:** canon
 **Confidence:** 1.00
@@ -544,7 +802,7 @@ _Generated from dictionary JSON_
 **Syllables:** mah
 
 **Examples:**
-- *Mah zambah.* — I am a zombie.
+- *Mah bra!nz.* — My brains.
 
 ---
 
@@ -602,6 +860,24 @@ _Generated from dictionary JSON_
 - *Na!  Zambahz maz nah barg zambahz!* — No!  Zombies must not eat zombies!
 
 **Notes:** May also be used to say 'don't' 
+
+---
+
+### nabazz!h
+
+**Part of speech:** pron
+
+**Meaning:** nobody
+
+**Source:** inferred
+**Confidence:** 0.90
+
+**Tone:** neutral
+**Pronunciation:** nobody
+**Syllables:** na-baz-zh
+
+**Examples:**
+- *nabazz!h ran* — nobody go
 
 ---
 
@@ -719,6 +995,24 @@ _Generated from dictionary JSON_
 
 ---
 
+### rarr
+
+**Part of speech:** noun
+
+**Meaning:** world
+
+**Source:** inferred
+**Confidence:** 0.90
+
+**Tone:** neutral
+**Pronunciation:** world
+**Syllables:** rarr
+
+**Examples:**
+- *anz ahb rarr* — end of world
+
+---
+
 ### razbarh
 
 **Part of speech:** verb
@@ -737,6 +1031,24 @@ _Generated from dictionary JSON_
 
 ---
 
+### z!z
+
+**Part of speech:** det, pron
+
+**Meaning:** this
+
+**Source:** inferred
+**Confidence:** 0.90
+
+**Tone:** neutral
+**Pronunciation:** this
+**Syllables:** z!z
+
+**Examples:**
+- *z!z bag* — this bag
+
+---
+
 ### za
 
 **Part of speech:** det
@@ -747,6 +1059,8 @@ _Generated from dictionary JSON_
 **Confidence:** 0.90
 
 **Synonyms:** zah
+
+**Preferred:** yes
 
 **Tone:** neutral
 **Pronunciation:** zah
@@ -846,6 +1160,24 @@ _Generated from dictionary JSON_
 
 **Examples:**
 - *Mah maz hab bra!n zarram!* — I must have brain serum!
+
+---
+
+### zgam
+
+**Part of speech:** noun
+
+**Meaning:** scum
+
+**Source:** observed
+**Confidence:** 0.85
+
+**Tone:** insult, aggressive
+**Pronunciation:** zgam
+**Syllables:** zgam
+
+**Examples:**
+- *Harman zgam!* — Human scum!
 
 ---
 
