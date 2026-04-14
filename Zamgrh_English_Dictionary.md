@@ -236,7 +236,7 @@ _Generated from dictionary JSON_
 **Syllables:** bang
 
 **Examples:**
-- *Nah bang bang mah zambah.* — Do not shoot me.
+- *Nah bang mah zambah.* — Do not shoot me.
 
 ---
 
@@ -254,7 +254,7 @@ _Generated from dictionary JSON_
 **Syllables:** bang-bang-man
 
 **Examples:**
-- *Bangbangman nah bang bang mah zambah.* — Headhunter, do not shoot me.
+- *Bangbangman nah bang mah zambah.* — Headhunter, do not shoot me.
 
 ---
 
@@ -274,7 +274,7 @@ _Generated from dictionary JSON_
 **Syllables:** barg
 
 **Examples:**
-- *Ma ganna barg harmanz!* — We will devour humans!
+- *Mah gang ganna barg harmanz!* — We will devour humans!
 
 ---
 
@@ -442,7 +442,7 @@ _Generated from dictionary JSON_
 **Syllables:** gab
 
 **Examples:**
-- *Mah gab.* — I speak.
+- *Mah zambah gab.* — I speak.
 - *Gab m!z ahz.* — Speak with us.
 
 ---
@@ -526,7 +526,7 @@ _Generated from dictionary JSON_
 **Syllables:** gan-na
 
 **Examples:**
-- *Mah ganna nam.* — I will eat.
+- *Mah zambah ganna nam.* — I will eat.
 
 ---
 
@@ -620,7 +620,7 @@ _Generated from dictionary JSON_
 **Syllables:** hab
 
 **Examples:**
-- *Hab mah!* — Help me.
+- *Hab mah zambah!* — Help me.
 
 **Notes:** Often used as 'have' in observed speech, but canonically means 'help'
 
@@ -676,7 +676,7 @@ _Generated from dictionary JSON_
 **Syllables:** har-man
 
 **Examples:**
-- *Mah ganna barg harman.* — I will eat a human.
+- *Mah zambah ganna barg harman.* — I will eat a human.
 
 ---
 
@@ -955,7 +955,7 @@ _Generated from dictionary JSON_
 **Syllables:** narz
 
 **Examples:**
-- *Narz azz!z !n hazb!gar.* — Nurse is in the hospital.
+- *Narz !z !n hazb!gar.* — Nurse is in the hospital.
 
 ---
 
@@ -973,7 +973,7 @@ _Generated from dictionary JSON_
 **Syllables:** raam
 
 **Examples:**
-- *Mah azz!z !n raam.* — I am in the room.
+- *Mah zambah !z !n raam.* — I am in the room.
 
 ---
 
@@ -1159,7 +1159,7 @@ _Generated from dictionary JSON_
 **Syllables:** zar-ram
 
 **Examples:**
-- *Mah maz hab bra!n zarram!* — I must have brain serum!
+- *Mah zambah maz hab bra!n zarram!* — I must have brain serum!
 
 ---
 
