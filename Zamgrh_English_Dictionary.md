@@ -330,7 +330,7 @@ _Generated from dictionary JSON_
 **Syllables:** bra!n
 
 **Examples:**
-- *Mah ganna nam bra!n.* — I will eat a brain.
+- *Mah zambah ganna nam bra!n.* — I will eat a brain.
 
 ---
 
@@ -694,7 +694,7 @@ _Generated from dictionary JSON_
 **Syllables:** har-man-bar-gar
 
 **Examples:**
-- *Mah ganna nam harmanbargarz.* — I will eat humanburgers.
+- *Mah zambah ganna nam harmanbargarz.* — I will eat humanburgers.
 
 ---
 
@@ -730,7 +730,7 @@ _Generated from dictionary JSON_
 **Syllables:** haz
 
 **Examples:**
-- *Mah haz bra!n.* — I have a brain.
+- *Mah zambah haz bra!n.* — I have a brain.
 
 ---
 
@@ -937,7 +937,7 @@ _Generated from dictionary JSON_
 **Syllables:** nam
 
 **Examples:**
-- *Mah ganna nam bra!nz.* — I will eat brains.
+- *Mah zambah ganna nam bra!nz.* — I will eat brains.
 
 ---
 
@@ -1141,7 +1141,7 @@ _Generated from dictionary JSON_
 **Syllables:** zam-bah
 
 **Examples:**
-- *Mah zambah.* — I am a zombie.
+- *Mah zambah !z zambah.* — I am a zombie.
 
 ---
 
