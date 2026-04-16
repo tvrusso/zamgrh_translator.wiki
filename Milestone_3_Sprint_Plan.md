@@ -55,16 +55,17 @@ This sprint prioritizes **correctness and predictability over completeness**.
 
 ---
 
-## 🟩 Story 2 — Gerund Recognition (`!ng`)
+## 🟩 Story 2 — "Gerund" Recognition (`!ng`)
 
 ### Github issue https://github.com/tvrusso/zamgrh_translator/issues/12
+### CLOSED as complete
 
 **As a** translator
 **I want** Zamgrh `!ng` forms recognized as gerunds
 **So that** continuous and adjectival verb forms translate correctly
 
 ### Acceptance Criteria
-- `barg!ng` → base `barg`, feature `{form: gerund}`
+- `barg!ng` → base `barg`, feature `{"form": "ing"}`
 - Works for:
   - known verbs
   - unknown verbs (graceful fallback)
@@ -77,6 +78,9 @@ This sprint prioritizes **correctness and predictability over completeness**.
 - Detect suffix `!ng`
 - Strip → normalize → attach feature
 - Do NOT attempt tense handling yet
+- Do not actually use "form: gerund" as that is not really correct
+  (could be participle not gerund), use "form": "ing" instead.  Let
+  grammar pipeline do the POS determination.
 
 ---
 
@@ -93,7 +97,7 @@ This sprint prioritizes **correctness and predictability over completeness**.
   - returns `(base, features)`
 - Features include (when applicable):
   - `number`: `"singular"` | `"plural"`
-  - `form`: `"gerund"` (extensible later)
+  - `form`: `"ing"` (extensible later)
 - No silent shape changes to return values
 - Documented behavior (docstring or markdown)
 - No regressions in:

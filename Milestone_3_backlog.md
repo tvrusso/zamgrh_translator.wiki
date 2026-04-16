@@ -4,8 +4,34 @@
 - "-ing" phrases incorrectly treated as plural subjects
   - "Eating brains are nice" → should be "is nice"
 
+## Grammar pipeline -> properly add copulas with present participles
+
+- "Mah zambah razbarh!ng bar bra!nz" should be "I am reporting for
+  brains", currently get "I reporting for brains"
+
 ## English Rendering Improvements (Post-M3 or M4)
 - Handle spelling adjustments for -ing forms:
   - "make" → "making"
   - "embrace" → "embracing"
   - "run" → "running" (doubling rules, if desired)
+
+## Zamgrh !ng morphology improvements
+- Handle doubling of final consonants:
+  - "ran"/"rann!ng"
+  - "g!b/"g!bbing"
+
+## Possessive pronoun "your" improvements
+
+- "gaa" means "you" and "gaarh" or "gaar" should be recognized as
+  "your" ("rh" and "r" are both in common use here)
+- "gaarh" was removed from the dictionary in anticipation of getting
+  this fixed, so is currently flagged as an unknown word
+
+## check dictionary entry for "razbarh"
+
+- this looks questionable and doesn't really fit well with normal
+  zamgrh construction ("Report" would more likely be "rabarhz", using
+  the "z" to approximate the "t" sound)
+- Word added in very early development, prior to creation of git repo,
+  auto generated from dialog without curation?
+- Currently in as "group_standard", probably should be "observed"?
