@@ -27,11 +27,11 @@
 - "gaarh" was removed from the dictionary in anticipation of getting
   this fixed, so is currently flagged as an unknown word
 
-## check dictionary entry for "razbarh"
+## Dictionary Curation: check dictionary entry for "razbarh"
 
 - this looks questionable and doesn't really fit well with normal
-  zamgrh construction ("Report" would more likely be "rabarhz", using
-  the "z" to approximate the "t" sound)
+  zamgrh construction ("Report" would more likely be "rabarhz" or
+  even "r!hbarhz", using the "z" to approximate the "t" sound)
 - Word added in very early development, prior to creation of git repo,
-  auto generated from dialog without curation?
+  perhaps AI-generated from dialog without manual review?
 - Currently in as "group_standard", probably should be "observed"?
