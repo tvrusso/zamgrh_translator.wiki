@@ -88,6 +88,9 @@ This sprint prioritizes **correctness and predictability over completeness**.
 
 ### Github issue https://github.com/tvrusso/zamgrh_translator/issues/13
 
+CLOSED as complete
+
+
 **As a** developer
 **I want** a stable and well-defined morphology interface
 **So that** pipeline and structure logic behave consistently
