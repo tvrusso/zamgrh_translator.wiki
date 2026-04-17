@@ -109,6 +109,51 @@ This sprint prioritizes **correctness and predictability over completeness**.
 - Avoid expanding scope beyond current needs
 
 ---
+## 🟩 Story 4 — Normalize Plural “You” Rendering
+
+### Github issue https://github.com/tvrusso/zamgrh_translator/issues/14
+
+**As a** translator
+**I want** plural “you” forms to render as “you”
+**So that** English output avoids incorrect forms like “yous”
+
+### Background
+- Current behavior:
+  - `gaa` → "you"
+  - `gaaz` / `gahz` → "yous"
+- This comes from a special-case rule in `render_gloss_with_features`
+- English does not inflect “you” for number, so this is incorrect
+
+### Acceptance Criteria
+- Plural “you” renders as:
+  - "you" (unchanged)
+- No occurrences of “yous” appear in translator output
+- Plural handling for nouns remains unchanged
+- Known-bad tests expecting “yous” are updated as needed
+- No regression in other morphology behavior
+
+### Implementation Notes
+- Replace:
+  ```python
+  if gloss == "you" and "pron" in pos:
+      return "yous"
+  ```
+  with
+  ```python
+  if gloss == "you" and "pron" in pos:
+    return "you"
+  ```
+
+
+- Keep plural logic intact for all other words
+- Do NOT attempt to distinguish singular vs plural “you”
+
+#### Out of Scope
+- Dialect-specific plural forms (“you all”, “y’all”, etc.)
+- Structure extraction fixes for plural “you”
+
+
+---
 
 # 🧪 Testing Strategy
 
@@ -145,7 +190,7 @@ This sprint prioritizes **correctness and predictability over completeness**.
 
 # ✅ Definition of Done
 
-- All three stories completed
+- All four stories completed
 - Tests passing (including `known_bad`)
 - No increase in invariant failures
 - No regressions in translation output
@@ -162,6 +207,7 @@ If working in parallel:
 
 - **Person A**
   - Story 1 (Plural normalization)
+  - Story 4 (Plural "you" normalization)
   - Tests for plural edge cases
 
 - **Person B**
