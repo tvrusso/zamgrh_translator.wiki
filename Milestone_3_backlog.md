@@ -4,6 +4,12 @@
 - "-ing" phrases incorrectly treated as plural subjects
   - "Eating brains are nice" → should be "is nice"
 
+## grammar pipeline -> unknown plurals agreement
+
+- Unknown words ending in z are currently flagged by morphology as
+  plurals, but the grammar pipeline doesn't use these features and
+  does not make verbs agree with plural unknown word subjects
+
 ## Grammar pipeline -> properly add copulas with present participles
 
 - "Mah zambah razbarh!ng bar bra!nz" should be "I am reporting for
@@ -40,5 +46,6 @@
 ## Define and enforce normalization stage ordering across pipeline
 
   -  “Discovered during morphology work (Sprint 1/2)”
-  -  “Affects interaction between morphology + normalization + auxiliary handling”
+  -  “Affects interaction between morphology + normalization +
+     auxiliary handling”
 
