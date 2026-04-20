@@ -264,7 +264,7 @@ Expand plural normalization coverage without introducing false positives.
 
 Add single-word normalization coverage:
 ```python
-('abbarz', 'Apples'),
+('abbarz', 'Apples'),       # This test is already in lexicon_expansion, don't add it again!
 ('flarghz', '[flarghz]'),
 ```
 
@@ -273,8 +273,8 @@ Add single-word normalization coverage:
 Edge-case safety:
 ```python
 ('anz', 'End'),
-('maz', 'Must'),
-('haz', 'Have'),
+('maz', 'Must'),     # Already in lexical
+('haz', 'Have'),     # Already in lexical
 ```
 #### ➕ interactions
 
@@ -315,7 +315,7 @@ User Story
 
 #### ➕ grammar
 ```python
-('mah zambah bargz bra!nz', 'I eat brains'),
+('mah zambah bargz bra!nz', 'I eat brains'), # this test already exists
 ```
 
 #### ➕ robustness
