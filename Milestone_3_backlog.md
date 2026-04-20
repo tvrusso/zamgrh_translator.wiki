@@ -35,3 +35,10 @@
 - Word added in very early development, prior to creation of git repo,
   perhaps AI-generated from dialog without manual review?
 - Currently in as "group_standard", probably should be "observed"?
+
+
+## Define and enforce normalization stage ordering across pipeline
+
+  -  “Discovered during morphology work (Sprint 1/2)”
+  -  “Affects interaction between morphology + normalization + auxiliary handling”
+

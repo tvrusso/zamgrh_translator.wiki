@@ -225,3 +225,327 @@ After this sprint, the system should:
 - correctly recognize plural and gerund forms
 - rely less on dictionary duplication
 - have a stable foundation for expanding morphology in later sprints
+
+
+# 🚀 Sprint 2
+
+Sprint 2 should consist of stories 5, 6, and 9 in that order.
+
+7 and 8 should be held for later.
+
+---
+
+## 🟦 Story 5 — Morphology: Safe Plural Recognition Expansion
+
+### Github issue https://github.com/tvrusso/zamgrh_translator/issues/16
+
+### Goal
+
+Expand plural normalization coverage without introducing false positives.
+
+### User Story
+
+**As a translator**
+**I want** plural forms to be recognized more reliably
+**So that** dictionary entries do not need redundant plural variants
+
+### Acceptance Criteria
+   - Existing behavior preserved:
+      - zambahz → zambah
+   - Additional safe plural cases handled (based on pattern rules)
+   - Still does NOT misclassify:
+      -  "anz" as plural of "an"
+   - Unknown plurals still handled gracefully:
+      -  flarghz → base: flargh, number: plural
+   - No regressions in translation output
+
+###Test Additions
+#### ➕ lexical
+
+Add single-word normalization coverage:
+```python
+('abbarz', 'Apples'),
+('flarghz', '[flarghz]'),
+```
+
+#### ➕ robustness
+
+Edge-case safety:
+```python
+('anz', 'End'),
+('maz', 'Must'),
+('haz', 'Have'),
+```
+#### ➕ interactions
+
+Plural in context:
+```python
+('abbarz barg', 'Apples eat'),
+```
+
+---
+
+## 🟩 Story 6 — Morphology: Normalize -z Verb Variants
+
+### Github issue https://github.com/tvrusso/zamgrh_translator/issues/17
+
+### Goal
+
+Handle optional verb “-z” endings as morphological noise, not true plurality.
+User Story
+
+**As a translator**
+**I want** verbs ending in z to normalize to their base form
+**So that** stylistic variants don’t break lookup
+
+### Acceptance Criteria
+  -  bargz → barg (no plural feature)
+  -  Does NOT mark verb as plural noun
+  -  Works for:
+     - known verbs
+     - unknown verbs
+
+  -  Does not interfere with true plural nouns
+
+### Test Additions
+#### ➕ lexical
+```python
+('bargz', 'Eat'),
+```
+
+#### ➕ grammar
+```python
+('mah zambah bargz bra!nz', 'I eat brains'),
+```
+
+#### ➕ robustness
+```python
+('bargz zambah', 'Eat zombie'),
+```
+
+###  ⚠️ This change introduces ambiguity between plural nouns and verb forms ending in “z”.
+
+Implementation must ensure:
+
+  - Known nouns retain plural behavior
+  - Known verbs normalize without gaining plural features
+  - Unknown words are handled conservatively
+
+### Watch these tests
+#### 🔴 HIGH RISK (behavior will likely change)
+
+These currently rely on z being treated as plural or just passed through:
+In grammar
+```python
+('mah zambah bargz bra!nz', 'I eat brains')
+('zambah bargz bra!nz', 'Zombie eats brains')
+```
+
+👉 Risk:
+  - If you normalize bargz → barg correctly, these should still pass
+  - BUT if plural logic interferes, you could get:
+    -   wrong agreement
+    -   or lose verb entirely
+
+#### 🟠 MEDIUM RISK (noun vs verb ambiguity)
+
+These involve nearby plural logic and could get misclassified:
+In robustness
+```python
+('bra!nz zambah bargz', 'Brains zombie eat')
+```
+
+👉 Risk:
+
+ -  bargz might get treated as plural noun instead of verb
+ -  Could produce something like:
+ -      “Brains zombie eats” (incorrect shift)
+
+Also in grammar
+```python
+('zambahz barg bra!nz', 'Zombies eat brains')
+```
+
+👉 Why this matters:
+
+ -  This is your control case
+ -  If Story 6 breaks plural detection, this will regress
+
+#### 🟡 LOW-MEDIUM RISK (interaction with auxiliaries)
+In interactions
+```python
+('mah zambah haz barg bra!nz', 'I have eat brains')
+('mah zambah maz barg bra!nz', 'I must eat brains')
+```
+
+👉 Risk:
+
+ - If your -z rule gets too aggressive, it might:
+   -    touch nearby tokens incorrectly
+   -    or interfere with lookup assumptions
+
+#### 🟡 LOW RISK (but worth watching)
+In robustness
+```python
+('maz maz', 'Must')
+('maz maz maz barg bra!nz', 'Must eat brains')
+```
+
+👉 Why:
+
+  - If you generalize z stripping too broadly, you might:
+    -   accidentally normalize words that shouldn’t be touched
+
+### 🟢 SHOULD ADD (targeted regression tests)
+
+These are missing but will protect Story 6:
+
+Add to lexical
+```python
+('bargz', 'Eat'),
+```
+
+Add to robustness
+```python
+('bargz zambah', 'Eat zombie'),
+('bargz bargz', 'Eat eat'),
+```
+
+Add to interactions
+```python
+('mah zambah bargz', 'I eat'),
+```
+
+### 🧠 Core Failure Modes to Watch
+
+When you implement Story 6, failures will almost always fall into one of these:
+1. ❌ Verb mistaken for plural noun
+   - bargz → treated like zambahz
+   - Symptom: wrong agreement or gloss
+
+2. ❌ Plural nouns broken by new rule
+   - zambahz stops being plural
+   - Symptom: “zombie eat” instead of “zombies eat”
+
+3. ❌ Over-normalization
+   - stripping z from things that shouldn’t be touched
+   - especially short or unknown words
+
+---
+
+## 🟫 Story 9 — Morphology: Unknown Word Morphology Preservation
+
+### Github issue https://github.com/tvrusso/zamgrh_translator/issues/17
+
+### Goal
+
+Ensure morphology doesn’t destroy unknown tokens.
+
+### User Story
+
+**As a translator**
+**I want** unknown words to retain recognizable structure
+**So that** output remains interpretable
+
+### Acceptance Criteria
+
+   - Unknown words:
+     -   preserve bracket format [word]
+   - Morphology does NOT over-normalize:
+     -   flarghz → [flarghz] (not [flargh] unless explicitly intended)
+   - Suffix stripping is conservative for unknowns
+
+### Test Additions
+#### ➕ lexical
+```python
+('flarghz', '[flarghz]'),
+('flargh!ng', '[flargh!ng]'),
+```
+
+#### ➕ robustness
+
+```python
+('flargh!ng zambah', '[flargh!ng] zombie'),
+('flarghz barg', '[flarghz] eat'),
+```
+
+---
+
+# Stories for later
+
+## 🟨 Story 7 — Morphology: Multi-Suffix Handling (!ng + plural)
+
+### Goal
+
+Support stacking morphology rules in a predictable order.
+
+### User Story
+
+**As a translator**
+**I want** words with multiple suffixes to normalize correctly
+**So that** complex forms don’t break translation
+### Acceptance Criteria
+
+   - Handles combinations like:
+     -   barg!ngz → barg + {form: ing, number: plural}
+   - Order is deterministic:
+     -   strip !ng first, then plural (or clearly defined alternative)
+   - Unknown words still handled safely
+
+### Test Additions
+#### ➕ lexical
+```python
+('barg!ngz', 'Eating'),
+```
+
+#### ➕ robustness
+```python
+('flargh!ngz', '[flargh!ngz]'),
+```
+
+#### ➕ interactions
+```python
+('barg!ngz zambahz', 'Eating zombies'),
+```
+
+---
+
+## 🟪 Story 8 — Morphology: Feature Consistency Guarantees
+
+### Goal
+
+Ensure morphology outputs are internally consistent and predictable.
+
+### User Story
+
+**As a developer**
+**I want** morphology features to be consistent across all inputs
+**So that** downstream pipeline logic behaves reliably
+
+### Acceptance Criteria
+  -  Every normalized word returns:
+     -   base (string)
+     -   features (dict)
+  -  Features are consistent:
+     -   no conflicting states (e.g. plural + singular)
+  -  Unknown words still return valid structure
+  -  No silent failures
+
+### Test Additions
+
+(Indirect validation via behavior—no direct unit tests here since you're E2E-focused)
+#### ➕ robustness
+
+Add cases that previously broke structure:
+```python
+('flargh', '[flargh]'),
+('flarghz', '[flarghz]'),
+('flargh!ng', '[flargh!ng]'),
+```
+
+#### ➕ stress
+```python
+('flarghz barg!ng bra!nz', '[flarghz] eating brains'),
+
+```
+
