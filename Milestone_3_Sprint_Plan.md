@@ -563,3 +563,44 @@ Add cases that previously broke structure:
 
 ```
 
+## 🟪 Story 10 — Morphology: Feature Model Refactor
+
+### github issue https://github.com/tvrusso/zamgrh_translator/issues/21
+
+### Goal
+
+A morphology layer that is more cleanly separated from the grammar pipeline and which makes it clear what it does and does not detect
+
+**As a**  developer  
+**I want** the morphology layer to identify surface features, not interpret the underlying meanings
+**so that** downstream grammar pipelines can make appropriate decisions without upstream presumptions
+
+## Implementation notes
+- We will do away with "number": "plural"
+- We will make the "form" item in the features dictionary a list 
+  - list may contain "ing" and "s" values signifying that we found "-!ng" or "-z" suffixes
+  - we will support ["ing"], ["s"], and ["ing","s"] values for "form"
+  - the feature validator will be updated to accept this
+  - the gloss renderer will be updated to accept this with no changes
+    in behavior yet
+
+## 🟪 Story 11 — Gloss rendering:  compositional features
+
+### Github issue https://github.com/tvrusso/zamgrh_translator/issues/22
+### Goal
+
+Render both "ing" and "s" suffixes when they stack rather than just
+stopping after the plural.
+
+### User story
+**As a** user
+**I want** zamgrh words with both "!ng" and "z" suffixes to render
+into English with "ing" and "s" stacked properly
+**so that** words such as "barg!ngz" render as "eatings" rather than
+"eats"
+
+### implementation notes
+- consume new "form" list
+- support stacking (ing + s)
+- preserve existing special cases (you etc.)
+
