@@ -15,6 +15,24 @@
 - "Mah zambah razbarh!ng bar bra!nz" should be "I am reporting for
   brains", currently get "I reporting for brains"
 
+### Backlog: Feature Composition in Gloss Rendering
+
+- Current issue:
+  - Combined morphology features are not rendered correctly
+  - Example:
+    - barg!ngz → ("barg", {"form":"ing","number":"plural"})
+    - Expected gloss: "eatings"
+    - Actual gloss: "eats"
+
+- Root cause:
+  - render_gloss_with_features does not compose multiple features
+
+- Desired behavior:
+  - Features should apply cumulatively
+  - Order should be deterministic (e.g., base → form → number)
+
+- Out of scope for current milestone (morphology)
+
 ## English Rendering Improvements (Post-M3 or M4)
 - Handle spelling adjustments for -ing forms:
   - "make" → "making"

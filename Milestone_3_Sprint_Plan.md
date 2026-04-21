@@ -88,7 +88,7 @@ This sprint prioritizes **correctness and predictability over completeness**.
 
 ### Github issue https://github.com/tvrusso/zamgrh_translator/issues/13
 
-CLOSED as complete
+### CLOSED as complete
 
 
 **As a** developer
@@ -115,6 +115,8 @@ CLOSED as complete
 ## 🟩 Story 4 — Normalize Plural “You” Rendering
 
 ### Github issue https://github.com/tvrusso/zamgrh_translator/issues/14
+
+### CLOSED AS COMPLETE
 
 **As a** translator
 **I want** plural “you” forms to render as “you”
@@ -239,6 +241,8 @@ Sprint 2 should consist of stories 5, 6, and 9 in that order.
 
 ### Github issue https://github.com/tvrusso/zamgrh_translator/issues/16
 
+### CLOSED AS COMPLETE
+
 ### Goal
 
 Expand plural normalization coverage without introducing false positives.
@@ -288,6 +292,8 @@ Plural in context:
 ## 🟩 Story 6 — Morphology: Normalize -z Verb Variants
 
 ### Github issue https://github.com/tvrusso/zamgrh_translator/issues/18
+
+### CLOSED AS COMPLETE
 
 ### Goal
 
@@ -437,6 +443,8 @@ When you implement Story 6, failures will almost always fall into one of these:
 
 ### Github issue https://github.com/tvrusso/zamgrh_translator/issues/17
 
+### CLOSED AS COMPLETE
+
 ### Goal
 
 Ensure morphology doesn’t destroy unknown tokens.
@@ -474,6 +482,10 @@ Ensure morphology doesn’t destroy unknown tokens.
 # Stories for later
 
 ## 🟨 Story 7 — Morphology: Multi-Suffix Handling (!ng + plural)
+
+### Github issue https://github.com/tvrusso/zamgrh_translator/issues/19
+
+### CLOSED AS COMPLETE
 
 ### Goal
 
