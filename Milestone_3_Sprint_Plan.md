@@ -524,6 +524,8 @@ Support stacking morphology rules in a predictable order.
 
 ## 🟪 Story 8 — Morphology: Feature Consistency Guarantees
 
+### github issue https://github.com/tvrusso/zamgrh_translator/issues/20
+
 ### Goal
 
 Ensure morphology outputs are internally consistent and predictable.
