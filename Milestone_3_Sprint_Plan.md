@@ -287,7 +287,7 @@ Plural in context:
 
 ## 🟩 Story 6 — Morphology: Normalize -z Verb Variants
 
-### Github issue https://github.com/tvrusso/zamgrh_translator/issues/17
+### Github issue https://github.com/tvrusso/zamgrh_translator/issues/18
 
 ### Goal
 
