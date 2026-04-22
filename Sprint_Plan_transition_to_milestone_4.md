@@ -2,6 +2,8 @@
 
 ### github issue https://github.com/tvrusso/zamgrh_translator/issues/23
 
+### CLOSED as complete
+
 ### Goal
 Allow grammar pipeline to access morphology features without breaking existing behavior.
 
@@ -20,9 +22,25 @@ Allow grammar pipeline to access morphology features without breaking existing b
 ### Acceptance Criteria
 - All pipeline steps accept (words, tokens, lookup, eng_lookup)
 - Existing behavior remains unchanged
-- tokens[i] aligns with words[i]
+- tokens[i] aligns with words[i] when constructed for pipeline use
 - Tokens are read-only within pipeline
 - All existing tests pass
+
+## Story A1 : Remove Gloss Splitting in Token Construction
+
+### Github issue https://github.com/tvrusso/zamgrh_translator/issues/27
+
+### CLOSED as complete
+
+### Goal
+Restore 1:1 token alignment with Zamgrh input words.
+
+### Acceptance Criteria
+
+  -  Each input word produces exactly one token
+  -  Gloss is stored as a single string (may contain spaces)
+  -  No change in final English output
+  -  All existing tests pass
 
 
 ## 🟩 Story B — Grammar: Use Morphology for Unknown Plural Agreement
