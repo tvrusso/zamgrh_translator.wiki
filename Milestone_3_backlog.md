@@ -1,4 +1,4 @@
-# Backlog issues found during milestone 3
+># Backlog issues found during milestone 3
 
 ## Grammar Pipeline -> Subject Normalization / Agreement
 - "-ing" phrases incorrectly treated as plural subjects
@@ -14,24 +14,6 @@
 
 - "Mah zambah razbarh!ng bar bra!nz" should be "I am reporting for
   brains", currently get "I reporting for brains"
-
-### Backlog: Feature Composition in Gloss Rendering
-
-- Current issue:
-  - Combined morphology features are not rendered correctly
-  - Example:
-    - barg!ngz → ("barg", {"form":"ing","number":"plural"})
-    - Expected gloss: "eatings"
-    - Actual gloss: "eats"
-
-- Root cause:
-  - render_gloss_with_features does not compose multiple features
-
-- Desired behavior:
-  - Features should apply cumulatively
-  - Order should be deterministic (e.g., base → form → number)
-
-- Out of scope for current milestone (morphology)
 
 ## English Rendering Improvements (Post-M3 or M4)
 - Handle spelling adjustments for -ing forms:
@@ -67,3 +49,89 @@
   -  “Affects interaction between morphology + normalization +
      auxiliary handling”
 
+# Backlog items deferred from milestone 2
+
+## 🔴 High Priority
+### Preferred Word Behavior (EN → Zamgrh)
+- Define effect of `preferred` flag in reverse translation
+- Ensure deterministic selection
+- **Deferred until English → Zamgrh milestone**
+
+---
+
+## 🟡 Medium Priority
+### Audit Signal Refinement
+- Distinguish:
+  - Zamgrh tokens vs English pipeline tokens
+- Ignore English morphology noise
+- Improve gloss cluster classification
+
+---
+
+## 🟢 Low Priority
+### Dialect Handling
+- Map observed usage → canonical forms
+- Likely future milestone
+
+### Metadata Utilization
+- Use:
+  - `source`
+  - `confidence`
+- For translation prioritization
+
+### Output / UX Improvements
+- Audit verbosity modes
+- Output formatting improvements
+
+## 🔊 Phonetic Morphology (Milestone 4)
+- Examples:
+  - `"narz"` → `"narzaz"` (nurse → nurses)
+- Based on pronunciation, not spelling
+- Explicitly **out of scope for Milestone 3**
+
+---
+
+## 🧪 Auditor Gaps
+- Does not detect:
+  - plural forms as satisfying singular gloss coverage
+  - multi-word gloss usage (e.g., “at the”)
+- Does not account for singular/plural equivalence
+
+---
+
+## ⚙️ Grammar Pipeline Issues (Not Milestone 3)
+
+### Article Handling
+- Incorrect insertions:
+  - “give an me apple”
+  - “come a here human”
+- Missing articles:
+  - “make report” → should be “make a report”
+
+### Pronoun Issues
+- Incorrect forms:
+  - “I happy group” vs “my happy group”
+- Object pronoun errors:
+  - “make I happy” vs “make me happy”
+
+### Sentence Structure Problems
+- Word order issues
+- Missing possessives
+- Poor handling of complex sentences
+
+---
+
+## 🧾 Translation Quality Limitations
+- Multi-clause sentence handling is weak
+- Negation handling is inconsistent
+- Gloss selection:
+  - overly simplistic (first/highest weight)
+- Repetition issues:
+  - “bang bang” → “shoot shoot”
+
+---
+
+## 📝 Formatting Issues
+- Punctuation not preserved
+- Capitalization inconsistent
+- Output normalization too aggressive

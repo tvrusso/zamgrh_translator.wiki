@@ -105,7 +105,7 @@
 
 ## 🧬 Morphology (Milestone 3)
 
-### Plural Handling Limitations
+### Plural Handling Limitations ✅ Completed
 - Current heuristic:
   - `endswith "z"` → strip and lookup
 - Problems:
@@ -114,13 +114,13 @@
 - Needs:
   - proper singular ↔ plural normalization
 
-### Gerund Recognition Gap
+### Gerund Recognition Gap ✅ Completed
 - `!ng` forms not recognized
 - Example:
   - `"barg!ng zambah"` → should be “eating zombie”
 - Currently treated as unknown
 
-### Plural “You” (Deferred)
+### Plural “You” (Deferred) ✅ Completed
 - Variants: `gaaz`, `gahz`
 - Currently mistranslated as “yous”
 - Breaks structure extraction
