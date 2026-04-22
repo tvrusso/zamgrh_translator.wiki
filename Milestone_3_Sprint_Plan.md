@@ -567,6 +567,8 @@ Add cases that previously broke structure:
 
 ### github issue https://github.com/tvrusso/zamgrh_translator/issues/21
 
+### CLOSED as complete
+
 ### Goal
 
 A morphology layer that is more cleanly separated from the grammar pipeline and which makes it clear what it does and does not detect
@@ -587,6 +589,9 @@ A morphology layer that is more cleanly separated from the grammar pipeline and 
 ## 🟪 Story 11 — Gloss rendering:  compositional features
 
 ### Github issue https://github.com/tvrusso/zamgrh_translator/issues/22
+
+### CLOSED as complete
+
 ### Goal
 
 Render both "ing" and "s" suffixes when they stack rather than just
