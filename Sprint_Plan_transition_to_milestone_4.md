@@ -68,7 +68,7 @@ Fix agreement for unknown plural subjects using morphology features.
 - No regressions in existing agreement tests
 
 
-## 🟨 Story C — Grammar: Morphology aware "-ing" handling
+## 🟨 Story — Grammar: Morphology aware "-ing" handling
 
 ### github issue https://github.com/tvrusso/zamgrh_translator/issues/25
 
