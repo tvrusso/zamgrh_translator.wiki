@@ -72,6 +72,8 @@ Fix agreement for unknown plural subjects using morphology features.
 
 ### github issue https://github.com/tvrusso/zamgrh_translator/issues/25
 
+### CLOSED as complete
+
 ### Goal
 Unify all “-ing” handling using morphology instead of string hacks.
 
