@@ -1,4 +1,12 @@
-># Backlog issues found during milestone 3
+# Backlog issues found during milestone 3
+
+## 🧠 Directional Notes
+- “Canon” should be treated as **historical reference, not absolute truth**
+- The `source` field will later support:
+  - translation weighting
+  - dialect handling
+  - mode-based behavior (strict vs permissive)
+- Not immediate work, but should guide future design decisions
 
 ## Grammar Pipeline -> Subject Normalization / Agreement
 - "-ing" phrases incorrectly treated as plural subjects
@@ -28,10 +36,11 @@
 
 ## Possessive pronoun "your" improvements
 
-- "gaa" means "you" and "gaarh" or "gaar" should be recognized as
+- "gaa" means "you" and "gaarh" or "gaar" could be recognized as
   "your" ("rh" and "r" are both in common use here)
 - "gaarh" was removed from the dictionary in anticipation of getting
-  this fixed, so is currently flagged as an unknown word
+  this fixed, so is currently flagged as an unknown word.  Neither
+  "gaar" nor "gaarh" are in the "canon", but are in common use.
 
 ## Dictionary Curation: check dictionary entry for "razbarh"
 
@@ -123,21 +132,36 @@
 
 ## 🧾 Translation Quality Limitations
 - Multi-clause sentence handling is weak
+- Punctuation not preserved
+  - Punctuation is not just formatting, it has meaning and that is
+    being discarded.  "Let's eat, grandma" means something different
+    if the comma is removed.   This has downstream effects on our
+    grammar engine, making it difficult to correctly locate subjects
+    in complex sentences.
 - Negation handling is poor
   - grammar_postprocess blindly replaces "not" with "do not" without
     regard to singular/plural (e.g. never replaces with "does not"), and
     this is far too restrictive in the first place.  "Mah zambah !z nah
     habbah" should not turn into "I am do not happy"
+  - Many zamgrh words have a "na" prefix to indicate negation of a
+    base word, and double negatives are legal:
+      - "mrh" = "alive"
+      - "namrh" = "dead"
+      - "nah-namrh" = "undead"
+    We should recognize that.  Morphology?
 - Gloss selection:
   - overly simplistic (first/highest weight)
+  - ambiguous words translated rigidly.  Example: "An" can mean "and"
+    (conjunction) or "a/an" (article) but we always translate as "and".
 - Repetition issues:
-  - “bang bang” → “shoot shoot”
+  - “bang bang” → “shoot shoot”, should be "shoot"
+  - not all doubled words collapse
 
 ---
 
 ## 📝 Formatting Issues
-- Punctuation not preserved
 - Capitalization inconsistent
+  - over-aggressive downcasing discards capitalization of proper nouns
 - Output normalization too aggressive
 
 # Issues identified and backlogged between milestones 3 and 4
