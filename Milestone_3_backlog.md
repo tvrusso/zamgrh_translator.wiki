@@ -123,7 +123,11 @@
 
 ## 🧾 Translation Quality Limitations
 - Multi-clause sentence handling is weak
-- Negation handling is inconsistent
+- Negation handling is poor
+  - grammar_postprocess blindly replaces "not" with "do not" without
+    regard to singular/plural (e.g. never replaces with "does not"), and
+    this is far too restrictive in the first place.  "Mah zambah !z nah
+    habbah" should not turn into "I am do not happy"
 - Gloss selection:
   - overly simplistic (first/highest weight)
 - Repetition issues:
@@ -135,3 +139,20 @@
 - Punctuation not preserved
 - Capitalization inconsistent
 - Output normalization too aggressive
+
+# Issues identified and backlogged between milestones 3 and 4
+
+## Verb Inflection Awareness
+- make `inflect_verb` aware of features (not just strings)
+
+## Token-First Pipeline
+- words become derived, not primary
+
+# Testing issues
+
+## Pipeline unit tests do not currently support morphology-aware tokens
+
+-  Now that we have morphology-aware tokens being passed in to the
+pipeline steps, our test harness for pipeline unit tests is relying on
+the fall-back behavior of those pipeline steps when no tokens are
+passed in.   We should fix that someday.

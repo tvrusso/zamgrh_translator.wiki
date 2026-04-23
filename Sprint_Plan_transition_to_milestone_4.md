@@ -68,12 +68,12 @@ Fix agreement for unknown plural subjects using morphology features.
 - No regressions in existing agreement tests
 
 
-## 🟨 Story C — Grammar: Treat “-ing” Forms as Singular Subjects
+## 🟨 Story C — Grammar: Morphology aware "-ing" handling
 
 ### github issue https://github.com/tvrusso/zamgrh_translator/issues/25
 
 ### Goal
-Fix incorrect plural interpretation of gerund phrases.
+Unify all “-ing” handling using morphology instead of string hacks.
 
 ### User Story
 **As a** translator
@@ -81,21 +81,27 @@ Fix incorrect plural interpretation of gerund phrases.
 **So that** sentences are grammatically correct
 
 ### Scope
-- Update subject detection logic (e.g., simplify_subject or build_context)
+
+ - `find_subject_head`
+ - `has_compound_subject`
+ - any endswith("ing") logic
+ - (optionally) insert_copula prep work
+
 
 ### Acceptance Criteria
-- Eating brains are nice → Eating brains is nice
-- Words with "ing" feature treated as singular subjects
-- No regression in plural noun handling
-- Works for both known and normalized forms
+
+ - Eating brains → singular subject ✅
+ - No endswith("ing") in core logic (except fallback)
+ - Uses `has_ing_suffix(token["features"])` when available
+ - All existing tests pass
 
 
-## 🟨 Story D (Optional) — Grammar: Copula Insertion for Progressive Forms
+## 🟨 Story D (Optional) — Grammar: Progressive Copula Support
 
 ### github issue https://github.com/tvrusso/zamgrh_translator/issues/26
 
 ### Goal
-Insert appropriate copulas for present participle constructions.
+Now that “-ing” is correctly understood, use it.
 
 ### User Story
 **As a** translator
@@ -103,10 +109,64 @@ Insert appropriate copulas for present participle constructions.
 **So that** output reads naturally in English
 
 ### Scope
-- Update insert_copula or related pipeline step
+
+ - `insert_copula`
+ - possibly reuse logic from `fix_am_progressive`
+
+Acceptance Criteria
+ -  I reporting → I am reporting
+ -  respects token features
+ -  does NOT conflict with:
+     -  `fix_am_progressive`
+     -   existing copula logic
+
+## 🟨 Story E: Replace Plural Heuristics with Morphology
+
+### github issue https://github.com/tvrusso/zamgrh_translator/issues/28
+
+### Goal
+
+Generalize work done for unknown word plural agreement
+
+### Scope
+
+ -  remove .endswith("s") from:
+    -   `handle_copula` (fully)
+    -   `classify_subject` (partially via wrapper)
+- rely on:
+    -   token features when available
+    -   fallback otherwise
 
 ### Acceptance Criteria
-- I reporting → I am reporting
-- Works with morphology-derived "ing" feature
-- Does not interfere with existing copula logic
-- No regressions in current pipeline tests
+
+   - No regression in:
+      -  pronouns
+      -  known nouns
+
+   - Unknown plurals behave correctly everywhere
+
+## 🟨 Story F: Token-Aware POS Cleanup
+
+### github issue https://github.com/tvrusso/zamgrh_translator/issues/29
+
+### Goal
+
+Stop patching POS with string tricks.
+
+### Scope
+
+  -  remove:
+```
+    if len(pos) == 0 and word.endswith("ing"):
+        pos = {"verb"}
+```
+
+  -  prefer:
+     -   token POS
+     -   fallback to lookup
+
+### Acceptance Criteria
+
+  - POS comes from tokens when available
+  - fallback still works for test harness
+  - no regressions
