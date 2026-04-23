@@ -47,6 +47,8 @@ Restore 1:1 token alignment with Zamgrh input words.
 
 ### github issue https://github.com/tvrusso/zamgrh_translator/issues/24
 
+### CLOSED as complete
+
 ### Goal
 Fix agreement for unknown plural subjects using morphology features.
 
