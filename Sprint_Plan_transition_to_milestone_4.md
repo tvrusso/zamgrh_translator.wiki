@@ -102,6 +102,8 @@ Unify all “-ing” handling using morphology instead of string hacks.
 
 ### github issue https://github.com/tvrusso/zamgrh_translator/issues/26
 
+### CLOSED as complete
+
 ### Goal
 Now that “-ing” is correctly understood, use it.
 
