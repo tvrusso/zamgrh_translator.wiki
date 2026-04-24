@@ -23,7 +23,7 @@ Here are the main categories and concrete resources you can actually use.
 
 The single most commonly used resource in your situation is:
 
-* WordNet
+* [WordNet](https://wordnet.princeton.edu/)
 
   * Machine-readable (various formats: plain text, Prolog, XML via wrappers)
   * Each entry is explicitly labeled with **part of speech (noun/verb/adj/adv)**
