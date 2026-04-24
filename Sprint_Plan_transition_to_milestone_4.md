@@ -128,6 +128,8 @@ Acceptance Criteria
 
 ### github issue https://github.com/tvrusso/zamgrh_translator/issues/28
 
+### CLOSED as complete
+
 ### Goal
 
 Generalize work done for unknown word plural agreement
