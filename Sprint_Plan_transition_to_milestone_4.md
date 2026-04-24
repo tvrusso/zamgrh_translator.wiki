@@ -155,6 +155,8 @@ Generalize work done for unknown word plural agreement
 
 ### github issue https://github.com/tvrusso/zamgrh_translator/issues/29
 
+### CLOSED as complete 
+
 ### Goal
 
 Stop patching POS with string tricks.
