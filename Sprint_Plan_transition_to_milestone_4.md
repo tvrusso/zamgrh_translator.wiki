@@ -178,3 +178,93 @@ Stop patching POS with string tricks.
   - POS comes from tokens when available
   - fallback still works for test harness
   - no regressions
+
+
+---
+# New stories pre-milestone 4
+
+## 🟨 Story 1 — Pipeline: Token Source of Truth (Phase 1)
+### Goal
+Ensure tokens are consistently available and used across the pipeline.
+
+### Scope
+- Audit pipeline functions for:
+  - direct `words` usage vs token usage
+- Ensure `build_context` always receives tokens
+- Remove any silent assumptions that tokens may be missing (except explicit test fallback)
+
+### Acceptance Criteria
+- All grammar pipeline steps receive `tokens` via context
+- No function *requires* reconstructing tokens internally
+- Existing behavior unchanged
+
+
+## 🟨 Story 2 — Pipeline: Eliminate Word-First Logic (Phase 2)
+### Goal
+Make tokens the authoritative source; words become derived.
+
+### Scope
+- Replace logic like:
+  - `word.endswith(...)`
+  - direct string-based POS assumptions
+- Prefer:
+  - token["features"]
+  - token["pos"]
+- Keep fallback ONLY where tokens are explicitly absent (test harness)
+
+### Acceptance Criteria
+- Core grammar logic no longer depends on string-shape heuristics
+- All morphology-aware decisions come from tokens when available
+- No regressions in existing tests
+
+
+## 🟨 Story 3 — Test Harness: Token-Aware Execution
+### Goal
+Ensure tests exercise real pipeline behavior, not fallback paths.
+
+### Scope
+- Update pipeline unit tests to:
+  - pass tokens into pipeline steps
+  - or run through full pipeline (preferred)
+- Remove reliance on `tokens=None` fallback in tests
+
+### Acceptance Criteria
+- Tests pass tokens into context where applicable
+- Behavior matches real runtime pipeline
+- No hidden reliance on fallback logic
+
+
+## 🟨 Story 4 — Grammar: Unknown Token Feature Respect
+### Goal
+Ensure unknown words with morphology features participate in agreement.
+
+### Scope
+- Review agreement logic:
+  - `handle_copula`
+  - `handle_copula_late`
+  - subject detection helpers
+- Ensure:
+  - token features are used even if word is unknown/bracketed
+
+### Acceptance Criteria
+- Unknown plural forms (via morphology) correctly influence agreement
+- No regression for known nouns/pronouns
+- Behavior consistent between known and unknown tokens
+
+
+## 🟨 Story 5 — Pipeline Contract: Stage Ordering Definition
+### Goal
+Stabilize execution order before introducing fuzzy/phonetic logic.
+
+### Scope
+- Document and enforce ordering of:
+  - morphology
+  - normalization
+  - copula insertion
+  - agreement fixes
+- Add lightweight assertions or comments where ordering matters
+
+### Acceptance Criteria
+- Pipeline stage order is explicitly defined and consistent
+- No stage relies on side effects from later stages
+- Safe foundation for Milestone 4 work
