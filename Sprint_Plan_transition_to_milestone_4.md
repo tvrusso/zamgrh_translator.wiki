@@ -184,6 +184,9 @@ Stop patching POS with string tricks.
 # New stories pre-milestone 4
 
 ## 🟨 Story 1 — Pipeline: Token Source of Truth (Phase 1)
+
+### github issue https://github.com/tvrusso/zamgrh_translator/issues/30
+
 ### Goal
 Ensure tokens are consistently available and used across the pipeline.
 
@@ -200,6 +203,9 @@ Ensure tokens are consistently available and used across the pipeline.
 
 
 ## 🟨 Story 2 — Pipeline: Eliminate Word-First Logic (Phase 2)
+
+### github issue https://github.com/tvrusso/zamgrh_translator/issues/31
+
 ### Goal
 Make tokens the authoritative source; words become derived.
 
@@ -219,6 +225,9 @@ Make tokens the authoritative source; words become derived.
 
 
 ## 🟨 Story 3 — Test Harness: Token-Aware Execution
+
+### github issue https://github.com/tvrusso/zamgrh_translator/issues/32
+
 ### Goal
 Ensure tests exercise real pipeline behavior, not fallback paths.
 
@@ -235,6 +244,9 @@ Ensure tests exercise real pipeline behavior, not fallback paths.
 
 
 ## 🟨 Story 4 — Grammar: Unknown Token Feature Respect
+
+### github issue https://github.com/tvrusso/zamgrh_translator/issues/33
+
 ### Goal
 Ensure unknown words with morphology features participate in agreement.
 
@@ -253,6 +265,9 @@ Ensure unknown words with morphology features participate in agreement.
 
 
 ## 🟨 Story 5 — Pipeline Contract: Stage Ordering Definition
+
+### github issue https://github.com/tvrusso/zamgrh_translator/issues/34
+
 ### Goal
 Stabilize execution order before introducing fuzzy/phonetic logic.
 
