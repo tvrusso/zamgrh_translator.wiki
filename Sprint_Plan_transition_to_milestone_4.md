@@ -187,6 +187,8 @@ Stop patching POS with string tricks.
 
 ### github issue https://github.com/tvrusso/zamgrh_translator/issues/30
 
+### CLOSED as complete
+
 ### Goal
 Ensure tokens are consistently available and used across the pipeline.
 
@@ -205,6 +207,8 @@ Ensure tokens are consistently available and used across the pipeline.
 ## 🟨 Story 2 — Pipeline: Eliminate Word-First Logic (Phase 2)
 
 ### github issue https://github.com/tvrusso/zamgrh_translator/issues/31
+
+### CLOSED as complete
 
 ### Goal
 Make tokens the authoritative source; words become derived.
