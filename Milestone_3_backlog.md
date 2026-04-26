@@ -8,21 +8,6 @@
   - mode-based behavior (strict vs permissive)
 - Not immediate work, but should guide future design decisions
 
-## Grammar Pipeline -> Subject Normalization / Agreement
-- "-ing" phrases incorrectly treated as plural subjects
-  - "Eating brains are nice" → should be "is nice"
-
-## grammar pipeline -> unknown plurals agreement
-
-- Unknown words ending in z are currently flagged by morphology as
-  plurals, but the grammar pipeline doesn't use these features and
-  does not make verbs agree with plural unknown word subjects
-
-## Grammar pipeline -> properly add copulas with present participles
-
-- "Mah zambah razbarh!ng bar bra!nz" should be "I am reporting for
-  brains", currently get "I reporting for brains"
-
 ## English Rendering Improvements (Post-M3 or M4)
 - Handle spelling adjustments for -ing forms:
   - "make" → "making"
@@ -166,17 +151,29 @@
 
 # Issues identified and backlogged between milestones 3 and 4
 
-## Verb Inflection Awareness
-- make `inflect_verb` aware of features (not just strings)
-
 ## Token-First Pipeline
 - words become derived, not primary
 
-# Testing issues
 
-## Pipeline unit tests do not currently support morphology-aware tokens
+# Fixed between milestones 3 and 4
+
+### Verb Inflection Awareness
+- make `inflect_verb` aware of features (not just strings)
+
+### Pipeline unit tests do not currently support morphology-aware tokens
 
 -  Now that we have morphology-aware tokens being passed in to the
 pipeline steps, our test harness for pipeline unit tests is relying on
 the fall-back behavior of those pipeline steps when no tokens are
 passed in.   We should fix that someday.
+
+### Grammar pipeline -> properly add copulas with present participles
+
+- "Mah zambah razbarh!ng bar bra!nz" should be "I am reporting for
+  brains", currently get "I reporting for brains"
+
+### grammar pipeline -> unknown plurals agreement
+
+- Unknown words ending in z are currently flagged by morphology as
+  plurals, but the grammar pipeline doesn't use these features and
+  does not make verbs agree with plural unknown word subjects

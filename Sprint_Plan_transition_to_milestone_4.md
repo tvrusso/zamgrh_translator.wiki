@@ -232,6 +232,8 @@ Make tokens the authoritative source; words become derived.
 
 ### github issue https://github.com/tvrusso/zamgrh_translator/issues/32
 
+### CLOSED as complete
+
 ### Goal
 Ensure tests exercise real pipeline behavior, not fallback paths.
 
