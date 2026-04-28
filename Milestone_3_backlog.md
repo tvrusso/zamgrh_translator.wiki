@@ -1,202 +1,185 @@
-# Backlog issues found during milestone 3
-
-## 🧠 Directional Notes
-- “Canon” should be treated as **historical reference, not absolute truth**
-- The `source` field will later support:
-  - translation weighting
-  - dialect handling
-  - mode-based behavior (strict vs permissive)
-- Not immediate work, but should guide future design decisions
-
-## English Rendering Improvements (Post-M3 or M4)
-- Handle spelling adjustments for -ing forms:
-  - "make" → "making"
-  - "embrace" → "embracing"
-  - "run" → "running" (doubling rules, if desired)
-
-## Zamgrh !ng morphology improvements
-- Handle doubling of final consonants:
-  - "ran"/"rann!ng"
-  - "g!b/"g!bbing"
-
-## Possessive pronoun "your" improvements
-
-- "gaa" means "you" and "gaarh" or "gaar" could be recognized as
-  "your" ("rh" and "r" are both in common use here)
-- "gaarh" was removed from the dictionary in anticipation of getting
-  this fixed, so is currently flagged as an unknown word.  Neither
-  "gaar" nor "gaarh" are in the "canon", but are in common use.
-
-## Dictionary Curation: check dictionary entry for "razbarh"
-
-- this looks questionable and doesn't really fit well with normal
-  zamgrh construction ("Report" would more likely be "rabarhz" or
-  even "r!hbarhz", using the "z" to approximate the "t" sound)
-- Word added in very early development, prior to creation of git repo,
-  perhaps AI-generated from dialog without manual review?
-- Currently in as "group_standard", probably should be "observed"?
-
-
-## Define and enforce normalization stage ordering across pipeline
-
-  -  “Discovered during morphology work (Sprint 1/2)”
-  -  “Affects interaction between morphology + normalization +
-     auxiliary handling”
-
-# Backlog items deferred from milestone 2
-
-## 🔴 High Priority
-### Preferred Word Behavior (EN → Zamgrh)
-- Define effect of `preferred` flag in reverse translation
-- Ensure deterministic selection
-- **Deferred until English → Zamgrh milestone**
+# Backlog
 
 ---
 
-## 🟡 Medium Priority
-### Audit Signal Refinement
-- Distinguish:
-  - Zamgrh tokens vs English pipeline tokens
-- Ignore English morphology noise
-- Improve gloss cluster classification
+# 🧠 Architectural / Directional
+
+## Token-First Pipeline Completion
+- Words should become derived, not primary
+- Move toward token-only pipeline
+
+## Token Alignment Issues
+- Pipeline steps can insert/remove/merge words
+- Must maintain 1:1 token:word alignment
+- Requires:
+  - token insertion (copula, etc.)
+  - token merging (e.g. `simplify_subject`)
+  - token deletion (`dedupe_function_words`)
 
 ---
 
-## 🟢 Low Priority
-### Dialect Handling
-- Map observed usage → canonical forms
-- Likely future milestone
+# 🧪 Test Harness & Infrastructure
 
-### Metadata Utilization
-- Use:
-  - `source`
-  - `confidence`
-- For translation prioritization
+## Test Harness vs Real Morphology Gap
+- build_tokens_from_words is a partial simulation
+- Does not fully replicate normalize_morphology
+- Decision:
+  - Keep lightweight
+  - Do NOT replicate full pipeline in tests
 
-### Output / UX Improvements
-- Audit verbosity modes
-- Output formatting improvements
-
-## 🔊 Phonetic Morphology (Milestone 4)
-- Examples:
-  - `"narz"` → `"narzaz"` (nurse → nurses)
-- Based on pronunciation, not spelling
-- Explicitly **out of scope for Milestone 3**
+## Pipeline Unit Tests and Token Support
+- Historically relied on fallback behavior
+- Now partially fixed, but still not fully token-native
 
 ---
 
-## 🧪 Auditor Gaps
-- Does not detect:
-  - plural forms as satisfying singular gloss coverage
-  - multi-word gloss usage (e.g., “at the”)
-- Does not account for singular/plural equivalence
+# 🧠 Core NLP / Grammar Limitations
+
+## Subject Detection Robustness
+- Sensitive to:
+  - missing POS
+  - missing morphology
+  - intervening adverbs ("not", "together")
+- Sometimes selects wrong subject
+- Needs focused rewrite
+
+## Unknown Words Without Morphology
+- Behavior inconsistent:
+  - sometimes treated plural
+  - sometimes singular
+- Currently falls back to detect_subject heuristics
+- Decision:
+  - Do NOT infer number without morphology
+  - Fix in detect_subject later
+
+## Fallback POS Lookup Inconsistency
+- System mixes:
+  - token POS
+  - eng_lookup POS
+- Can produce mismatches for derived/unknown forms
+- Decision:
+  - Leave for now
+  - Revisit consistency later
+
+## Gerund Subject Handling ("eating brains")
+- Works in real pipeline
+- Fragile in simplified/test contexts
+- Depends heavily on morphology + POS quality
+- Decision:
+  - Accept current behavior
+  - No deeper fix yet
 
 ---
 
-## ⚙️ Grammar Pipeline Issues (Not Milestone 3)
+# ⚙️ Grammar Pipeline Issues
 
-### Article Handling
-- Incorrect insertions:
-  - “give an me apple”
-  - “come a here human”
-- Missing articles:
-  - “make report” → should be “make a report”
+## Article Handling
+- Incorrect: “give an me apple”
+- Missing: “make report” → “make a report”
 
-### Pronoun Issues
-- Incorrect forms:
-  - “I happy group” vs “my happy group”
-- Object pronoun errors:
-  - “make I happy” vs “make me happy”
+## Pronoun Issues
+- Possessive vs subject confusion
+- Object pronoun errors
 
-### Sentence Structure Problems
+## Sentence Structure
 - Word order issues
-- Missing possessives
-- Poor handling of complex sentences
+- Complex sentence handling weak
+
+## Negation Handling
+- Over-simplistic replacements (“not” → “do not”)
+- Ignores agreement (“does not”)
+- Does not respect Zamgrh negation morphology (na-)
 
 ---
 
-## 🧾 Translation Quality Limitations
-- Multi-clause sentence handling is weak
-- Punctuation not preserved
-  - Punctuation is not just formatting, it has meaning and that is
-    being discarded.  "Let's eat, grandma" means something different
-    if the comma is removed.   This has downstream effects on our
-    grammar engine, making it difficult to correctly locate subjects
-    in complex sentences.
-- Negation handling is poor
-  - grammar_postprocess blindly replaces "not" with "do not" without
-    regard to singular/plural (e.g. never replaces with "does not"), and
-    this is far too restrictive in the first place.  "Mah zambah !z nah
-    habbah" should not turn into "I am do not happy"
-  - Many zamgrh words have a "na" prefix to indicate negation of a
-    base word, and double negatives are legal:
-      - "mrh" = "alive"
-      - "namrh" = "dead"
-      - "nah-namrh" = "undead"
-    We should recognize that.  Morphology?
-- Gloss selection:
-  - overly simplistic (first/highest weight)
-  - ambiguous words translated rigidly.  Example: "An" can mean "and"
-    (conjunction) or "a/an" (article) but we always translate as "and".
-- Repetition issues:
-  - “bang bang” → “shoot shoot”, should be "shoot"
-  - not all doubled words collapse
+# 🧾 Translation Quality
+
+## Multi-Clause Handling
+- Weak parsing of complex sentences
+
+## Punctuation Loss
+- Meaning lost when punctuation removed
+- Affects subject detection downstream
+
+## Gloss Selection
+- Too rigid (first/highest weight)
+- No contextual disambiguation
+
+## Repetition Handling
+- Not all duplicates collapse properly
 
 ---
 
-## 📝 Formatting Issues
+# 🔊 Morphology (Future Work)
+
+## English Rendering Improvements
+- spelling rules:
+  - make → making
+  - run → running
+
+## Zamgrh Morphology Improvements
+- consonant doubling rules
+
+## Phonetic Morphology (Milestone 4)
+- pronunciation-based pluralization
+
+---
+
+# 📚 Dictionary & Data Quality
+
+## Possessive Pronoun "your"
+- gaar / gaarh usage unclear
+- not in canon but common
+
+## Dictionary Entry Review: "razbarh"
+- Likely incorrect or inconsistent
+- Needs audit
+
+---
+
+# 🎯 Translation Behavior
+
+## Preferred Word Behavior (EN → Zamgrh)
+- Define effect of `preferred`
+- Ensure deterministic selection
+
+## Dialect Handling
+- Map observed → canonical forms
+
+## Metadata Utilization
+- Use source / confidence for weighting
+
+---
+
+# 🧾 UX / Output
+
+## Formatting Issues
 - Capitalization inconsistent
-  - over-aggressive downcasing discards capitalization of proper nouns
-- Output normalization too aggressive
+- Over-aggressive normalization
 
-# Issues identified and backlogged between milestones 3 and 4
+## Output Improvements
+- Audit verbosity
+- Formatting modes
 
-## Token-First Pipeline
-- words become derived, not primary
+---
 
-## Token alignment issues
-- pipeline steps can add words or replace several words with one word
-  (e.g. `insert_copula` can insert "am", "are", or "is",
-  `fix_am_progressive` can insert "am", `simplify_subject` can replace
-  "my zombie" with "I")
-- This causes misalingment between word list and token list,
-  complicating the location of tokens for words in subsequent steps.
-- These steps must be able to insert or merge tokens as appropriate to
-  maintain 1:1 token:word alignment.
-  - insertion of words like "am", "are", "is" shouldn't be much of a
-    challenge, one inserts an appropriate token.
-  - merging of tokens could be more challenging, although the case of 
-    `simplify_subject` is probably trivial --- replace the "my" and
-    "zombie" token with a single "I" token and set its POS to pronoun.
-  - `dedupe_function_words` simply deletes words when they're
-    repeated.   The same thing has to be done to the tokens associated
-    with them
-  - Going to a "token-only" pipeline could make this an easier task.
+# 🧠 Historical / Directional Notes
 
-# FIXED between milestones 3 and 4
+- “Canon” is reference, not truth
+- `source` will support:
+  - dialects
+  - weighting
+  - translation modes
 
-### Verb Inflection Awareness
-- make `inflect_verb` aware of features (not just strings)
+---
 
-### Pipeline unit tests do not currently support morphology-aware tokens
+# ✅ Recently Fixed (Keep for reference, optional to prune)
 
--  Now that we have morphology-aware tokens being passed in to the
-pipeline steps, our test harness for pipeline unit tests is relying on
-the fall-back behavior of those pipeline steps when no tokens are
-passed in.   We should fix that someday.
-
-### Grammar pipeline -> properly add copulas with present participles
-
-- "Mah zambah razbarh!ng bar bra!nz" should be "I am reporting for
-  brains", currently get "I reporting for brains"
-
-### grammar pipeline -> unknown plurals agreement
-
-- Unknown words ending in z are currently flagged by morphology as
-  plurals, but the grammar pipeline doesn't use these features and
-  does not make verbs agree with plural unknown word subjects
-
-### grammar pipeline : Subject detection incorrectly prefers noun over governing gerund phrase
-
-"Eating brains is nice" incorrectly changed to "eating brains are
-nice" by `fix_verb_agreement` in test harness unit tests.
+- Removed `prev_pos` / `prev2_pos`
+- Token-first agreement logic
+- Copula handling improvements
+- Morphology-aware test tokens (partial)
+- Override semantics fixed (replace vs merge)
+- Unknown plural agreement improvements
+- Copula insertion with participles
+- Subject detection vs gerund (partial fix)
