@@ -154,8 +154,26 @@
 ## Token-First Pipeline
 - words become derived, not primary
 
+## Token alignment issues
+- pipeline steps can add words or replace several words with one word
+  (e.g. `insert_copula` can insert "am", "are", or "is",
+  `fix_am_progressive` can insert "am", `simplify_subject` can replace
+  "my zombie" with "I")
+- This causes misalingment between word list and token list,
+  complicating the location of tokens for words in subsequent steps.
+- These steps must be able to insert or merge tokens as appropriate to
+  maintain 1:1 token:word alignment.
+  - insertion of words like "am", "are", "is" shouldn't be much of a
+    challenge, one inserts an appropriate token.
+  - merging of tokens could be more challenging, although the case of 
+    `simplify_subject` is probably trivial --- replace the "my" and
+    "zombie" token with a single "I" token and set its POS to pronoun.
+  - `dedupe_function_words` simply deletes words when they're
+    repeated.   The same thing has to be done to the tokens associated
+    with them
+  - Going to a "token-only" pipeline could make this an easier task.
 
-# Fixed between milestones 3 and 4
+# FIXED between milestones 3 and 4
 
 ### Verb Inflection Awareness
 - make `inflect_verb` aware of features (not just strings)
@@ -177,3 +195,8 @@ passed in.   We should fix that someday.
 - Unknown words ending in z are currently flagged by morphology as
   plurals, but the grammar pipeline doesn't use these features and
   does not make verbs agree with plural unknown word subjects
+
+### grammar pipeline : Subject detection incorrectly prefers noun over governing gerund phrase
+
+"Eating brains is nice" incorrectly changed to "eating brains are
+nice" by `fix_verb_agreement` in test harness unit tests.

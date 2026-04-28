@@ -253,6 +253,8 @@ Ensure tests exercise real pipeline behavior, not fallback paths.
 
 ### github issue https://github.com/tvrusso/zamgrh_translator/issues/33
 
+### CLOSED as complete
+
 ### Goal
 Ensure unknown words with morphology features participate in agreement.
 
