@@ -1,3 +1,15 @@
+# New tasks pre-milestone 4
+
+
+## Harden subject detection
+
+## Make agreement strictly morphology-driven
+
+# COMPLETED stories
+## Fix token alignment
+- guarantee word/token alignment from all pipeline stages
+- remove hacks that worked around misalignment.
+
 ## 🟩 Story A — Pipeline: Introduce Token Objects (Non-Breaking)
 
 ### github issue https://github.com/tvrusso/zamgrh_translator/issues/23
@@ -293,3 +305,4 @@ Stabilize execution order before introducing fuzzy/phonetic logic.
 - Pipeline stage order is explicitly defined and consistent
 - No stage relies on side effects from later stages
 - Safe foundation for Milestone 4 work
+

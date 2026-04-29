@@ -8,13 +8,6 @@
 - Words should become derived, not primary
 - Move toward token-only pipeline
 
-## Token Alignment Issues
-- Pipeline steps can insert/remove/merge words
-- Must maintain 1:1 token:word alignment
-- Requires:
-  - token insertion (copula, etc.)
-  - token merging (e.g. `simplify_subject`)
-  - token deletion (`dedupe_function_words`)
 
 ---
 
@@ -183,3 +176,10 @@
 - Unknown plural agreement improvements
 - Copula insertion with participles
 - Subject detection vs gerund (partial fix)
+## Token Alignment Issues
+- Pipeline steps can insert/remove/merge words
+- Must maintain 1:1 token:word alignment
+- Requires:
+  - token insertion (copula, etc.)
+  - token merging (e.g. `simplify_subject`)
+  - token deletion (`dedupe_function_words`)
