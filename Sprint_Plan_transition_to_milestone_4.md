@@ -276,6 +276,8 @@ Ensure unknown words with morphology features participate in agreement.
 
 ### github issue https://github.com/tvrusso/zamgrh_translator/issues/34
 
+### CLOSED as complete
+
 ### Goal
 Stabilize execution order before introducing fuzzy/phonetic logic.
 
