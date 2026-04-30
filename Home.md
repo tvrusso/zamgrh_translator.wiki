@@ -15,4 +15,4 @@ dictionary structure.
 development of the translator.  We are currently between milestones 3
 and 4.
 
-[[Our current sprint plan|Sprint_Plan_transition_to_milestone_4]]
+[[Our current sprint plan|Subject_Detection_Hardening.md]]
