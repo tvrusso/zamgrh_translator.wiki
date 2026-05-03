@@ -77,9 +77,12 @@ Returns:
 ## Task 2.1 — Formalize backward scan behavior
 
 ### Rules
-- Stop on:
-  - finite verb
-  - auxiliary
+- Stop only on definite boundaries, not ambiguous ones
+  - Stop if:
+    - POS contains aux and NOT noun
+    - POS contains verb and NOT noun
+  - Do NOT stop if:
+    - token is ambiguous ({"noun", "verb"} or {"noun", "aux"})
 - Skip:
   - determiners
   - conjunctions
@@ -92,20 +95,34 @@ Returns:
 ### Acceptance Tests
 ("the big dog runs", subject="dog")
 ("the eating zombies run", subject="zombies")
-("eating zombies run", subject="eating")
+("eating zombies run", subject="zombies")
 
 ---
 
-## Task 2.2 — Stabilize gerund handling
+## Task 2.2 — Stabilize "ing" word handling
 
 ### Goal
 Disambiguate:
-- gerund as modifier
-- gerund as subject
+- word as modifier ("ing" word is participle (adjective))
+- gerund as subject ("ing" word is gerund (noun))
 
 ### Acceptance Tests
+("eating is fun", subject="eating")
+("eating brains is fun", subject="eating")
 ("the eating zombies run", subject="zombies")
-("eating zombies run", subject="eating")
+("eating zombies run", subject="zombies")
+
+### CAUTION
+
+Problem may not be well defined:
+ - "eating zombies are happy" --> "eating" is modifier
+ - "eating brains is nice"    --> "eating" is subject
+
+Both are `"eating" <plural noun> <copula> <adjective>`
+
+Cannot determine this from surface cues!
+Do not attempt to "fix" this with shallow fixes, better to leave it
+"wrong" for some and "right" for others and address properly later!
 
 ---
 

@@ -68,6 +68,11 @@ Deliverable:
 
 ---
 
+Milestone 4+ feature: morphological decomposition / compositional
+semantics
+
+---
+
 MILESTONE 5 — Structural Robustness
 Goal: Improve grammatical reasoning
 
