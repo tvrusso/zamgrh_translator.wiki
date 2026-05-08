@@ -110,7 +110,7 @@ Disambiguate:
 ("eating is fun", subject="eating")
 ("eating brains is fun", subject="eating")
 ("the eating zombies run", subject="zombies")
-("eating zombies run", subject="zombies")
+("eating zombies run", subject="zombies")   << NO!
 
 ### CAUTION
 
@@ -124,6 +124,16 @@ Cannot determine this from surface cues!
 Do not attempt to "fix" this with shallow fixes, better to leave it
 "wrong" for some and "right" for others and address properly later!
 
+### Gerund Handling Constraint
+Gerund interpretation (subject vs modifier) is not reliably
+determinable from local surface structure.
+
+Therefore:
+- Prefer noun heads over gerunds when both are present
+- Only promote gerunds when:
+  -  no noun candidate exists to the right, and
+  -  the gerund is not clearly acting as a modifier (e.g. after a determiner)
+- Do not introduce heuristics that attempt semantic disambiguation
 ---
 
 # 🔹 Phase 3 — Compound subject handling
@@ -131,7 +141,12 @@ Do not attempt to "fix" this with shallow fixes, better to leave it
 ## Task 3.1 — Improve compound detection
 
 ### Goal
-Detect coordinated subjects reliably
+Detect:
+ - X and Y where X or Y is the subject head
+Do NOT attempt:
+ - long-range coordination
+ - list parsing
+ - punctuation handling
 
 ### Acceptance Tests
 ("dogs and cats run", has_subject=True, third_person=False)
