@@ -1,6 +1,7 @@
 # Milsetone 4, Sprint 1
 
 ## 1: Define Unknown Word Representation (core contract)
+### COMPLETE
 
 Before any matching logic, lock this down.
 
