@@ -67,7 +67,9 @@ matching
 Your first “intelligence” layer.
    - Implement:
      -   Levenshtein (or use a library if allowed)
-         - consider https://pypi.org/project/python-Levenshtein/
+         - consider https://pypi.org/project/python-Levenshtein/ (GPL)
+         - consider https://pypi.org/project/RapidFuzz/ (MIT license)
+         - prefer rapidfuzz just to keep our choice of license open
    - Add constraints:
      -   max distance (e.g. ≤2)
      -   length-aware thresholds
