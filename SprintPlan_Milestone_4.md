@@ -1,20 +1,35 @@
 # Milsetone 4, Sprint 1
 
-## 1:  Define Unknown Word Representation (core contract)
+## 1: Define Unknown Word Representation (core contract)
+
 Before any matching logic, lock this down.
- -   Decide:
-     -  How unknown words appear in tokens (pos, features, flags?)
-     -  Whether they carry metadata like:
-        -    "unknown": True
-        -    "confidence": 0
-        -    "candidates": []
- -   Define how they flow through:
-     -   subject detection
-     -   verb agreement
-     -   rendering
+
+- Decide:
+  - How unknown words appear in tokens (pos, features, flags?)
+  - Whether they carry metadata like:
+    - "unknown": True
+    - "confidence": 0 (future)
+    - "candidates": None (reserved)
+
+- Define how they flow through:
+  - subject detection
+  - verb agreement
+  - rendering
 
 👉 Goal: unknowns don’t break invariants (like tokens always existing)
 
+### Implementation notes
+- Add unknown: bool and candidates: None to all tokens
+- Set unknown explicitly during token creation
+- Replace POS-based unknown detection with token["unknown"] where equivalent
+- Do not modify pipeline structure, word handling, or token usage patterns
+
+### Acceptance criteria:
+- No behavior change in existing tests (strict)
+- No reliance on len(pos)==0 for unknown detection
+- Tokens carry explicit unknown state
+
+---
 
 ## 2. Implement Basic Pass-Through + Marking
 
@@ -28,6 +43,7 @@ Start simple, not smart.
 👉 This gives you graceful degradation immediately, even before
 matching
 
+---
 
 ## 3. Add Edit Distance Matching (bounded + ranked)
 
@@ -42,6 +58,8 @@ Your first “intelligence” layer.
      -   ranked candidate list (not just best match)
 
 👉 Important: don’t auto-replace yet—just surface candidates in token
+
+---
 
 ## 4. Integrate Dictionary Lookup Pipeline for Candidates
 
@@ -58,6 +76,8 @@ Bridge matching → system behavior.
 
 👉 This lets later stages optionally use candidates without committing
 
+---
+
 ## 5. Define Fallback Resolution Strategy (decision layer)
 
 This is where behavior becomes coherent.
@@ -73,6 +93,8 @@ Example policy:
     - low → pass-through
 
 👉 Keep this separate from matching (important design boundary)
+
+---
 
 ## (Optional but high-value) 6. Add Logging / Debug Trace for Unknown Handling
 
