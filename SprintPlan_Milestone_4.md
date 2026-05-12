@@ -34,11 +34,11 @@ Before any matching logic, lock this down.
 ## 2. Implement Basic Pass-Through + Marking
 
 Start simple, not smart.
-    - Behavior:
-     -   Unknown words pass through unchanged
-     -   Optionally marked (e.g. [flargh])
-    - Configurable:
-     -   raw pass-through vs marked output
+   - Behavior:
+   - Unknown words pass through unchanged
+   - Optionally marked (e.g. [flargh])
+   - Configurable:
+   - raw pass-through vs marked output
 
 👉 This gives you graceful degradation immediately, even before
 matching
