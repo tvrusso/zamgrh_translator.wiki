@@ -34,6 +34,8 @@ Before any matching logic, lock this down.
 
 ## 2. Implement Basic Pass-Through + Marking
 
+### COMPLETE
+
 Start simple, not smart.
    - Behavior:
      - Unknown words pass through unchanged
@@ -43,6 +45,20 @@ Start simple, not smart.
 
 👉 This gives you graceful degradation immediately, even before
 matching
+
+### Unknown Rendering Policy (Phase 1)
+
+- Unknown tokens are rendered using their raw surface form
+- Morphological analysis of unknown tokens is retained internally
+  but does NOT affect rendering
+- Example:
+  - Input: flarghz
+  - Token:
+      raw: "flarghz"
+      base: "flargh"
+      features: {"form": ["s"]}
+      unknown: True
+  - Output: [flarghz]
 
 ---
 
