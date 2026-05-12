@@ -1,5 +1,7 @@
 # 🧱 Epic: Harden Subject Detection
 
+## All phases of this epic completed as of 11 May 2026
+
 ---
 
 # 🔹 Phase 0 — Test Harness (must come first)
