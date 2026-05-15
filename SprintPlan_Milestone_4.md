@@ -1,4 +1,4 @@
-# Milsetone 4, Sprint 1
+# Milestone 4, Sprint 1
 
 ## 1: Define Unknown Word Representation (core contract)
 ### COMPLETE
@@ -64,6 +64,8 @@ matching
 
 ## 3. Add Edit Distance Matching (bounded + ranked)
 
+### COMPLETE!
+
 Your first “intelligence” layer.
    - Implement:
      -   Levenshtein (or use a library if allowed)
@@ -82,6 +84,8 @@ Your first “intelligence” layer.
 
 ## 4. Integrate Dictionary Lookup Pipeline for Candidates
 
+### COMPLETE!
+
 Bridge matching → system behavior.
   -  For each candidate:
      -   attach dictionary entry (POS, features, etc.)
@@ -98,6 +102,8 @@ Bridge matching → system behavior.
 ---
 
 ## 5. Define Fallback Resolution Strategy (decision layer)
+
+### COMPLETE!
 
 This is where behavior becomes coherent.
 Decide rules like:
@@ -117,8 +123,100 @@ Example policy:
 
 ## (Optional but high-value) 6. Add Logging / Debug Trace for Unknown Handling
 
+### COMPLETE (minimal)
+
 You’ll want visibility early.
   -  For each unknown:
      -   show candidates
      -   show chosen action
   -  Integrate into existing debug pipeline
+
+# Milestone 4, Sprint 2
+
+## 1. POS-Aware Candidate Filtering (high priority)
+
+Right now, resolution is blind to grammar context.
+
+Goal: Use surrounding tokens to bias or filter candidates.
+ -   Prefer candidates whose POS fits context:
+     -   After determiner → noun
+     -   After subject → verb
+
+    Don’t hard-reject initially—just re-rank
+
+👉 This will dramatically improve correctness without touching scoring yet.
+
+## 2. Candidate Re-ranking Layer (before resolution)
+
+Separate finding from choosing more cleanly.
+
+Goal: Introduce a scoring adjustment step before choose_resolution.
+   - Inputs:
+     -   edit distance score
+     -   POS compatibility (from task 1)
+     -   maybe word frequency later
+   - Output:
+     -   adjusted score or ordering
+
+👉 Keeps choose_resolution simple while making results smarter.
+
+## 3. Resolution Policy Tuning Framework
+
+You already hit the “zambh vs zamb!h” issue.
+
+Goal: Make policy tunable without code edits.
+  -  Move thresholds into config:
+    - high_confidence = 0.9
+    - medium_confidence = 0.75
+
+    Add test cases specifically for boundary behavior
+
+👉 Sets you up for later experimentation without breaking things.
+
+## 4. Unknown Token Lifecycle Audit
+
+Right now unknowns behave well, but the rules are implicit.
+
+Goal: Make unknown handling explicitly consistent across pipeline.
+   - Verify:
+     -   subject detection
+     -   verb agreement
+     -   article insertion
+
+   - Decide:
+     -   Should unknown nouns be treated as nouns?
+     -   Should unknown verbs ever exist?
+
+👉 This avoids subtle grammar corruption later.
+
+## 5. Multi-Token Gloss Handling (alignment safety)
+
+You already noticed this risk—good catch.
+
+Goal: Make multi-word glosses explicit and safe.
+
+Options:
+  -  Mark tokens with word: "look up" but also:
+     -   word_parts: ["look", "up"]
+     OR introduce a “composite token” concept
+
+👉 This prevents future bugs in:
+  -  invariants
+  -  grammar steps
+  -  alignment assumptions
+
+## 6. Enhanced Debug Trace (structured, not verbose)
+
+What you have is good—but you’ll soon want targeted insight.
+
+Goal: Make debug output more composable.
+
+Add:
+   - token ID or index
+   - before/after snapshot (minimal diff)
+   - optional “reason” field in decisions:
+     ```
+     decision: replace (score=0.92, pos_match=True)
+     ```
+
+👉 Helps when POS-awareness and re-ranking land.
