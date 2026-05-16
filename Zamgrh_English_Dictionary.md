@@ -471,7 +471,7 @@ _Generated from dictionary JSON_
 
 ### gan
 
-**Part of speech:** aux, noun
+**Part of speech:** aux
 
 **Meaning:** will
 

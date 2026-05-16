@@ -12,7 +12,7 @@ dictionary, providing guidelines for dictionary addition and rules for
 dictionary structure.
 
 [[Our milestone plan|MilestonePlan]]: how we are approaching
-development of the translator.  We are currently beginning milestone 4.
+development of the translator.  We are currently working on milestone 4.
 
 
 [[Our current sprint plan|SprintPlan_Milestone_4]]
