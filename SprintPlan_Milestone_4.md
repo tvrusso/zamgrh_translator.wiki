@@ -166,6 +166,8 @@ Goal: Introduce a scoring adjustment step before choose_resolution.
 
 ## 3. Resolution Policy Tuning Framework
 
+### COMPLETE
+
 You already hit the “zambh vs zamb!h” issue.
 
 Goal: Make policy tunable without code edits.
