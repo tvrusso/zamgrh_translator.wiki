@@ -135,6 +135,8 @@ You’ll want visibility early.
 
 ## 1. POS-Aware Candidate Filtering (high priority)
 
+### COMPLETE
+
 Right now, resolution is blind to grammar context.
 
 Goal: Use surrounding tokens to bias or filter candidates.
