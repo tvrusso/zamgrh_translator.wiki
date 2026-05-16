@@ -150,6 +150,8 @@ Goal: Use surrounding tokens to bias or filter candidates.
 
 ## 2. Candidate Re-ranking Layer (before resolution)
 
+### COMPLETE
+
 Separate finding from choosing more cleanly.
 
 Goal: Introduce a scoring adjustment step before choose_resolution.
