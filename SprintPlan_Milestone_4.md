@@ -181,6 +181,8 @@ Goal: Make policy tunable without code edits.
 
 ## 4. Unknown Token Lifecycle Audit
 
+### COMPLETE
+
 Right now unknowns behave well, but the rules are implicit.
 
 Goal: Make unknown handling explicitly consistent across pipeline.
@@ -197,6 +199,8 @@ Goal: Make unknown handling explicitly consistent across pipeline.
 
 ## 5. Multi-Token Gloss Handling (alignment safety)
 
+### COMPLETE
+
 You already noticed this risk—good catch.
 
 Goal: Make multi-word glosses explicit and safe.
@@ -212,6 +216,8 @@ Options:
   -  alignment assumptions
 
 ## 6. Enhanced Debug Trace (structured, not verbose)
+
+### COMPLETE
 
 What you have is good—but you’ll soon want targeted insight.
 

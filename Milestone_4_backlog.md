@@ -98,3 +98,9 @@ code and should be removed.
 When unknowns are selected as potential subjects, should we flag them
 so that downstream can determine how much that potential subject
 marking can influence agreement?
+
+## Multi-word gloss structural ambiguity
+Multi-word glosses currently store a single POS set on the token,
+which may not accurately reflect the POS of individual components
+(e.g., "going to" = verb + particle).
+Future work: consider per-part POS or composite POS handling.
