@@ -232,3 +232,265 @@ Add:
      ```
 
 👉 Helps when POS-awareness and re-ranking land.
+
+# Sprint 3 Plan — Unknown Policy & Grammar Alignment
+
+## 🎯 Sprint Goal
+Make unknown token behavior **explicit, consistent, and policy-driven** across the grammar pipeline.
+
+Shift from:
+- implicit / emergent behavior
+
+To:
+- defined, testable rules governing how unknowns influence grammar
+
+---
+
+## 1. Define Unknown Token Policy (FOUNDATIONAL)
+
+### Goal
+Create a single, explicit specification for how unknown tokens behave.
+
+### Tasks
+- Define unknown token categories:
+  - fully unknown (no candidates)
+  - medium-confidence (annotated)
+  - high-confidence (replaced → no longer unknown)
+
+- Decide and document:
+  - Do unknown tokens participate in:
+    - subject detection?
+    - verb agreement?
+    - article insertion?
+    - copula insertion?
+  - Should unknown tokens have:
+    - no POS (current)
+    - fallback POS (e.g., noun?)
+    - context-derived POS?
+
+- Define confidence-aware behavior:
+  - high-confidence → treated as normal tokens
+  - medium-confidence → weak signal or ignored?
+  - unknown → ignored or fallback?
+
+### Deliverable
+- “Unknown Policy” section in docs
+- No code changes yet (design first)
+
+---
+
+## 2. Add Confidence Signal to Tokens
+
+### Goal
+Make resolution confidence visible to downstream grammar steps.
+
+### Tasks
+- Extend token structure:
+  - add `confidence` field (float or enum)
+    - e.g.:
+      - 1.0 for known words
+      - candidate score for replacements
+      - 0 or None for unknown
+
+- Ensure:
+  - replace → inherits candidate confidence
+  - annotate → retains candidate scores
+  - pass-through → marked low/none
+
+### Deliverable
+- Tokens carry explicit confidence signal
+- No behavior change yet
+
+---
+
+## 3. Align Subject Detection with Policy
+
+### Goal
+Make `find_subject_head` consistent with Unknown Policy.
+
+### Tasks
+- Decide:
+  - should unknown tokens be:
+    - fallback subjects (current)?
+    - ignored entirely?
+    - allowed only if no better candidate?
+
+- Update logic accordingly:
+  - remove implicit fallback behavior if needed
+  - or formalize it using confidence
+
+- Optional:
+  - flag low-confidence subjects in context:
+    - e.g. `subject_confidence: low`
+
+### Tests
+- unknown subject vs known subject precedence
+- medium-confidence subject behavior
+- no-subject scenarios
+
+---
+
+## 4. Align Verb Agreement with Policy
+
+### Goal
+Ensure unknowns influence agreement *intentionally*, not accidentally.
+
+### Tasks
+- Update `detect_subject` / `classify_subject_with_context`:
+  - respect confidence if present
+  - avoid treating unknowns as strong third-person signals by default
+
+- Decide:
+  - should low-confidence subjects drive agreement?
+    - yes → weakly?
+    - no → skip agreement?
+
+- Remove dead fallback:
+  - string-based `"endswith('s')"` logic
+
+### Tests
+- unknown subject → agreement behavior
+- medium-confidence subject → agreement behavior
+- no subject → no agreement
+
+---
+
+## 5. Normalize Copula Insertion Behavior
+
+### Goal
+Make `insert_copula` consistent with Unknown Policy.
+
+### Tasks
+- Remove dead `is_unknown` logic
+- Decide:
+  - should unknown tokens ever trigger copula insertion?
+    - probably no (safe default)
+    - or only if confidence ≥ threshold
+
+- Add debug signal:
+    if debug >= 2 and token["unknown"]:
+        print("  [copula skipped: unknown token]")
+
+### Tests
+- unknown + adjective → behavior defined
+- known noun + unknown adj → behavior defined
+
+---
+
+## 6. Standardize Unknown Handling Across Grammar Steps
+
+### Goal
+Eliminate inconsistent handling of unknowns across pipeline.
+
+### Tasks
+Audit and align:
+- `insert_articles`
+- `fix_determiners`
+- `fix_object_pronouns`
+- `fix_prepositions`
+
+For each:
+- explicitly decide:
+  - ignore unknowns
+  - treat as fallback POS
+  - or use confidence
+
+- remove implicit reliance on:
+  - empty POS
+  - string-only heuristics
+
+### Deliverable
+- Consistent pattern across all steps
+
+---
+
+## 7. Introduce Optional Fallback POS (EXPERIMENTAL)
+
+### Goal
+Test whether assigning a fallback POS improves grammar.
+
+### Tasks
+- Add optional mechanism:
+  - e.g. unknown → `{pos: {"noun"}}` (configurable)
+
+- Gate behind flag:
+  - `use_fallback_pos_for_unknowns = False`
+
+- Evaluate impact on:
+  - article insertion
+  - agreement
+  - copula
+
+### Deliverable
+- Experimental toggle, not default behavior
+
+---
+
+## 8. Morphology Policy Alignment
+
+### Goal
+Make morphology consistent with grammar expectations.
+
+### Tasks
+- Decide:
+  - should unknowns support `!ng` like they do `z`?
+- Option:
+  - allow `!ng` → `form: ["ing"]` without requiring known verb
+
+- Ensure:
+  - grammar steps relying on morphology behave consistently
+
+### Tests
+- unknown `!ng` tokens in progressive contexts
+
+---
+
+## 9. Add Targeted Tests for Unknown Behavior
+
+### Goal
+Lock in policy with explicit test coverage.
+
+### Add tests for:
+- unknown subject handling
+- unknown object handling
+- medium-confidence vs high-confidence behavior
+- unknown + grammar step interactions:
+  - agreement
+  - articles
+  - copula
+
+- confidence-aware scenarios:
+  - same sentence, different thresholds → different grammar outcomes
+
+---
+
+## 🚫 Explicitly Deferred (NOT Sprint 3)
+
+- Phonetic matching
+- Dictionary expansion
+- Deep syntax / parsing
+- Major grammar rewrites
+
+---
+
+## ✅ Definition of Done
+
+- Unknown behavior is:
+  - documented
+  - consistent across pipeline
+  - test-covered
+
+- No pipeline step:
+  - relies on accidental properties (e.g. empty POS)
+  - contradicts another step’s handling of unknowns
+
+- Debug output remains clear and interpretable
+
+---
+
+## 💡 Expected Outcome
+
+After Sprint 3:
+- The system will behave **predictably** with unknown inputs
+- Grammar decisions will be **intentional, not emergent**
+- Future improvements (phonetics, better scoring) will plug into a **stable framework**
