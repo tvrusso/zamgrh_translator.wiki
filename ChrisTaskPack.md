@@ -102,6 +102,7 @@ Look for:
 ---
 
 ### Output Format
+```
 input: baarg!ng
 observed:
   base: baarg!ng
@@ -116,6 +117,7 @@ issue:
 impact:
   prevents fuzzy matching and downstream resolution
 confidence: high
+```
 
 ---
 
@@ -132,18 +134,26 @@ Generate sentences that stress unknown handling
 Create inputs like:
 
 A. Unknown subject cases
+```
   unknown verb adj
+```
 
 B. Mixed confidence
+```
   known unknown known
   unknown known unknown
+```
 
 C. Ambiguity traps
+```
   harman bangbangmanz !z bah
+```
 
 D. Morphology edge cases
+```
   graamz
   graam!ng
+```
 
 For each:
   - expected meaning
@@ -158,8 +168,10 @@ Understand how different confidence levels should behave
 
 ### Task
 Use inputs like:
+```
   zamba
   graam
+```
 
 For each:
   - decide expected behavior:
@@ -167,10 +179,12 @@ For each:
   - compare to actual result
 
 ### Output
+```
 input: graam
 expected: annotate (medium confidence)
 actual: replaced
 issue: threshold too aggressive
+```
 
 ---
 
@@ -180,10 +194,11 @@ Turn findings into structured test cases
 
 ### Task
 For interesting cases, record:
-
+```
   input: ...
   expected: ...
   category: subject ambiguity / unknown handling / morphology / etc
+```
 
 No code required
 
