@@ -248,6 +248,8 @@ To:
 
 ## 1. Define Unknown Token Policy (FOUNDATIONAL)
 
+### COMPLETE
+
 ### Goal
 Create a single, explicit specification for how unknown tokens behave.
 
