@@ -281,18 +281,19 @@ Create a single, explicit specification for how unknown tokens behave.
 
 ---
 
-## 2. Add Confidence Signal to Tokens
+## 2. Add Resolution Confidence Signal to Tokens
 
+### COMPLETE
 ### Goal
 Make resolution confidence visible to downstream grammar steps.
 
 ### Tasks
 - Extend token structure:
-  - add `confidence` field (float or enum)
+  - add `resolution_confidence` field (float or enum)
     - e.g.:
       - 1.0 for known words
       - candidate score for replacements
-      - 0 or None for unknown
+      - 0.0  for unknown and annotated unknowns
 
 - Ensure:
   - replace → inherits candidate confidence
