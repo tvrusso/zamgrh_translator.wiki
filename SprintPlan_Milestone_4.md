@@ -308,6 +308,8 @@ Make resolution confidence visible to downstream grammar steps.
 
 ## 3. Align Subject Detection with Policy
 
+### COMPLETE
+
 ### Goal
 Make `find_subject_head` consistent with Unknown Policy.
 
